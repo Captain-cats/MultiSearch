@@ -1,0 +1,36 @@
+## Your Task
+Generate search keywords that a user would most likely use in the given scenario to retrieve information from the specified APIs.
+Your keywords will be used to search each API domain and retrieve the top-1 result from each.
+
+### Keyword Requirements
+- **Realistic**: Generate keywords that real users would actually type in search engines for this scenario
+- **Effective**: Keywords should be likely to return relevant, high-quality results from the specified APIs
+- **Concise**: Typically few words per keyword query, natural search phrases, not full sentences
+- **Targeted**: Consider what information the user needs and what each API specializes in
+- **Multiple queries allowed**: You can generate 1-3 different keyword queries to cover different aspects of the information need
+
+### Keyword Strategies
+- **Specific terms**: Include key entities, names, concepts, or technical terms relevant to the scenario
+- **Natural phrasing**: Use how people actually search
+- **Avoid over-complexity**: Don't use overly long or awkward phrases that would return poor results
+- **Consider API specialization**: Think about what type of content each API domain provides and what keywords work well there
+- **Information intent**: Match the user's goal, finding facts, comparisons, tutorials, news, research, etc.
+
+## Input
+APIs:
+{apis}
+
+Scenario:
+{scenario}
+
+## Output Format (JSON only)
+Generate a JSON array of keyword query strings:
+```json
+{
+  "keywords": [
+    "keyword query 1",
+    "keyword query 2",
+    "keyword query 3"
+  ]
+}
+```

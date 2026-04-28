@@ -1,0 +1,2554 @@
+[
+    {
+        "category": "Academic & Research",
+        "subcategory": "Astrophysics & Physics",
+        "name": "Astrophysics Data System",
+        "domain": "ui.adsabs.harvard.edu",
+        "description": "The SAO/NASA Astrophysics Data System (ADS) is a digital library portal for researchers on astronomy and physics, operated for NASA by the Smithsonian Astrophysical Observatory. ADS maintains three bibliographic collections containing over 15 million records, including all arXiv e-prints. Abstracts and full-text of major astronomy and physics publications are indexed and searchable through the portal.",
+        "url": "https://ui.adsabs.harvard.edu/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Computer Science & Tech Research",
+        "name": "ACM Digital Library",
+        "domain": "dl.acm.org",
+        "description": "The Association for Computing Machinery (ACM) is an international learned society for computing founded on September 15, 1947, and headquartered in New York City. The ACM is a non-profit professional membership group, reporting nearly 110,000 student and professional members as of 2024.",
+        "url": "https://dl.acm.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Computer Science & Tech Research",
+        "name": "CiteSeerX",
+        "domain": "citeseerx.ist.psu.edu",
+        "description": "CiteSeerX is a public search engine and digital library for scientific and academic papers, primarily in the fields of computer and information science.",
+        "url": "https://citeseerx.ist.psu.edu/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Computer Science & Tech Research",
+        "name": "DBLP",
+        "domain": "dblp.org",
+        "description": "DBLP is a computer science bibliography website. Starting in 1993 at Universität Trier in Germany, it grew from a small collection of HTML files and became an organization hosting a database and logic programming bibliography site. Since November 2018, DBLP is a branch of Schloss Dagstuhl – Leibniz-Zentrum für Informatik (LZI). DBLP listed more than 5.4 million journal articles, conference papers, and other publications on computer science in December 2020, up from about 14,000 in 1995 and 3.66 million in July 2016. All important journals on computer science are tracked. Proceedings papers of many conferences are also tracked. It is mirrored at three sites across the Internet.",
+        "url": "https://dblp.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Computer Science & Tech Research",
+        "name": "IEEE Xplore",
+        "domain": "ieeexplore.ieee.org",
+        "description": "IEEE Xplore digital library is a research database for discovery and access to journal articles, conference proceedings, technical standards, and related materials on computer science, electrical engineering and electronics, and allied fields. It contains material published mainly by the Institute of Electrical and Electronics Engineers (IEEE) and other partner publishers. IEEE Xplore provides web access to more than 5 million documents from publications in computer science, electrical engineering, electronics and allied fields. Its documents and other materials comprise more than 300 peer-reviewed journals, more than 1,900 global conferences, more than 11,000 technical standards, almost 5,000 ebooks, and over 500 online courses. Approximately 20,000 new documents are added each month. Anyone can search IEEE Xplore and find bibliographic records and abstracts for its contents, while access to full-text documents may require an individual or institutional subscription.",
+        "url": "https://ieeexplore.ieee.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Economics & Social Sciences",
+        "name": "EconBiz",
+        "domain": "www.econbiz.de",
+        "description": "EconBiz is an academic search portal for journals, working papers, and conferences in business studies and economics. It is provided by the ZBW - German National Library of Economics, Leibniz Information Centre for Economics. The portal was started in 2002 as the Virtual Library for Economics and Business Studies.",
+        "url": "https://www.econbiz.de/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Economics & Social Sciences",
+        "name": "ProQuest",
+        "domain": "www.proquest.com",
+        "description": "ProQuest LLC is an Ann Arbor, Michigan-based global information-content and technology company, founded in 1938 as University Microfilms by Eugene Power.",
+        "url": "https://www.proquest.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "General Academic",
+        "name": "Academia.edu",
+        "domain": "www.academia.edu",
+        "description": "Academia.edu is a commercial platform for sharing academic research that is uploaded and distributed by researchers from around the world. All academic articles are free to read by visitors, however uploading and downloading articles is restricted to registered users, with additional features accessible only as a paid subscription.",
+        "url": "https://www.academia.edu/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "General Academic",
+        "name": "Google Scholar",
+        "domain": "scholar.google.com",
+        "description": "Google Scholar is a freely accessible web search engine that indexes the full text or metadata of scholarly literature across an array of publishing formats and disciplines. Released in beta in November 2004, the Google Scholar index includes peer-reviewed online academic journals and books, conference papers, theses and dissertations, preprints, abstracts, technical reports, and other scholarly literature, including court opinions and patents.",
+        "url": "https://scholar.google.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "General Academic",
+        "name": "JSTOR",
+        "domain": "www.jstor.org",
+        "description": "JSTOR is a digital library of academic journals, books, and primary sources founded in 1994. Originally containing digitized back issues of academic journals, it now encompasses books and other primary sources as well as current issues of journals in the humanities and social sciences. It provides full-text searches of almost 2,000 journals. Most access is by subscription but some of the site is public domain, and open access content is available free of charge.  JSTOR is part of the non-profit US academic digital library and learning platform provider, Ithaka Harbors, Inc.",
+        "url": "https://www.jstor.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "General Academic",
+        "name": "Project MUSE",
+        "domain": "muse.jhu.edu",
+        "description": "Project Muse, a non-profit collaboration between libraries and publishers, is an online database of peer-reviewed academic journals and electronic books. As of 2024, Project Muse hosts over 800 journals and 100,000 books in digital humanities and social sciences, sourced from approximately 400 university presses and scholarly societies worldwide. It is an aggregator of digital versions of academic journals, all of which are free of digital rights management (DRM). It operates as a third-party acquisition service like EBSCO, JSTOR, OverDrive, and ProQuest. Project Muse's online journal collections are available on a subscription basis to academic, public, special, and school libraries.",
+        "url": "https://muse.jhu.edu/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "General Academic",
+        "name": "Semantic Scholar",
+        "domain": "www.semanticscholar.org",
+        "description": "Semantic Scholar is a research tool for scientific literature. It is developed at the Allen Institute for AI and was publicly released in November 2015. Semantic Scholar uses modern techniques in natural language processing to support the research process, for example by providing automatically generated summaries of scholarly papers. The Semantic Scholar team is actively researching the use of artificial intelligence in natural language processing, machine learning, human–computer interaction, and information retrieval.",
+        "url": "https://www.semanticscholar.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Life Sciences & Medicine",
+        "name": "BMJ",
+        "domain": "www.bmj.com",
+        "description": "The BMJ is a fortnightly peer-reviewed medical journal, published by BMJ Publishing Group Ltd, which in turn is wholly owned by the British Medical Association (BMA). The BMJ has editorial freedom from the BMA. It is one of the world's oldest general medical journals. Previously called the British Medical Journal, the title was officially shortened to BMJ in 1988, and then changed to The BMJ in 2014. The current editor-in-chief of The BMJ is Kamran Abbasi, who was appointed in January 2022.",
+        "url": "https://www.bmj.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Life Sciences & Medicine",
+        "name": "JAMA Network",
+        "domain": "jamanetwork.com",
+        "description": "There are thirteen medical journals published by the JAMA Network, a division of the American Medical Association (AMA). The Journal of the American Medical Association (JAMA), along with JAMA Network Open and eleven specialty journals, compose the JAMA Network family of journals. The journals share a common website, archives and other means of access, have common policies on publishing and public relations, and pool their editorial resources in producing the AMA Manual of Style.",
+        "url": "https://jamanetwork.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Life Sciences & Medicine",
+        "name": "Nature",
+        "domain": "www.nature.com",
+        "description": "Nature is an inherent character or constitution, particularly of the ecosphere or the universe as a whole. In this general sense nature refers to the laws, elements and phenomena of the physical world, including life. Although humans are part of nature, human activity or humans as a whole are often described as at times at odds, or outright separate and even superior to nature.",
+        "url": "https://www.nature.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Life Sciences & Medicine",
+        "name": "PubMed",
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "description": "PubMed is an openly accessible, free database which includes primarily the MEDLINE database of references and abstracts on life sciences and biomedical topics. The United States National Library of Medicine (NLM) at the National Institutes of Health maintains the database as part of the Entrez system of information retrieval.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Life Sciences & Medicine",
+        "name": "The Lancet",
+        "domain": "thelancet.com",
+        "description": "The Lancet is a weekly peer-reviewed general medical journal, founded in England in 1823. It is one of the world's highest-impact academic journals and also one of the oldest medical journals still in publication.",
+        "url": "https://thelancet.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Mathematics",
+        "name": "MathSciNet",
+        "domain": "mathscinet.ams.org",
+        "description": "MathSciNet is a searchable online bibliographic database created by the American Mathematical Society in 1996. It contains all of the contents of the journal Mathematical Reviews (MR) since 1940 along with an extensive author database, links to other MR entries, citations, full journal entries, and links to original articles. It contains almost 3.6 million items and over 2.3 million links to original articles.",
+        "url": "https://mathscinet.ams.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Mathematics",
+        "name": "zbMATH",
+        "domain": "zbmath.org",
+        "description": "zbMATH Open, formerly Zentralblatt MATH, is a major reviewing service providing reviews and abstracts for articles in pure and applied mathematics, produced by the Berlin office of FIZ Karlsruhe – Leibniz Institute for Information Infrastructure GmbH. Editors are the European Mathematical Society, FIZ Karlsruhe, and the Heidelberg Academy of Sciences. zbMATH is distributed by Springer Science+Business Media. It uses the Mathematics Subject Classification codes for organising reviews by topic.",
+        "url": "https://zbmath.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Multidisciplinary Databases",
+        "name": "ScienceDirect",
+        "domain": "www.sciencedirect.com",
+        "description": "ScienceDirect is a searchable web-based bibliographic database, which provides access to full texts of scientific and medical publications of the Dutch publisher Elsevier as well of several small academic publishers. It hosts over 18 million publications from more than 4,000 academic journals and 30,000 e-books. The access to the full-text requires subscription, while the bibliographic metadata are free to read. ScienceDirect was launched by Elsevier in March 1997.",
+        "url": "https://www.sciencedirect.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Multidisciplinary Databases",
+        "name": "Scopus",
+        "domain": "scopus.com",
+        "description": "Scopus is a scientific abstract and citation database, launched by the academic publisher Elsevier as a competitor to older Web of Science in 2004. The ensuing competition between the two databases has been characterized as \"intense\" and is considered to significantly benefit their users in terms of continuous improvement in coverage, search/analysis capabilities, but not in price. Free database The Lens completes the triad of main universal academic research databases.",
+        "url": "https://scopus.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Multidisciplinary Databases",
+        "name": "SpringerLink",
+        "domain": "link.springer.com",
+        "description": "Springer Science+Business Media, commonly known as Springer, is a German multinational publishing company of books, e-books and peer-reviewed journals in science, humanities, technical and medical (STM) publishing.",
+        "url": "https://link.springer.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Multidisciplinary Databases",
+        "name": "Wiley Online Library",
+        "domain": "onlinelibrary.wiley.com",
+        "description": "John Wiley & Sons, Inc., commonly known as Wiley, is an American multinational publishing company which focuses on academic publishing and instructional materials. The company was founded in 1807 and produces books, journals, and encyclopedias, in print and electronically, as well as online products and services, training materials, and educational materials for undergraduate, graduate, and continuing education students.",
+        "url": "https://onlinelibrary.wiley.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Preprints & Open Access",
+        "name": "CORE",
+        "domain": "core.ac.uk",
+        "description": "Aggregator of open access research papers from repositories and journals worldwide.",
+        "url": "https://core.ac.uk/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Preprints & Open Access",
+        "name": "Directory of Open Access Journals",
+        "domain": "doaj.org",
+        "description": "The Directory of Open Access Journals (DOAJ) is a website that hosts a community-curated list of open access journals, maintained by Infrastructure Services for Open Access (IS4OA). It was launched in 2003 with 300 open access journals.",
+        "url": "https://doaj.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Preprints & Open Access",
+        "name": "SSRN",
+        "domain": "www.ssrn.com",
+        "description": "SSRN is an open access research platform that functions as a repository for sharing early-stage research and preprints. It facilitates the rapid dissemination of scholarly research in the social sciences, humanities, life sciences, and health sciences, among others. It was formerly called Social Science Research Network, now called SSRN to reflect that it hosts content not only in social sciences but also in a wide range of disciplines including economics, law, business and engineering. Elsevier bought SSRN from Social Science Electronic Publishing Inc. in May 2016. It is not an electronic journal, but rather an electronic library and search engine.",
+        "url": "https://www.ssrn.com/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Preprints & Open Access",
+        "name": "Zenodo",
+        "domain": "zenodo.org",
+        "description": "Zenodo is a general-purpose open repository developed under the European OpenAIRE program and operated by CERN. It allows researchers to deposit research papers, data sets, research software, reports, and any other research related digital artefacts. For each submission, a persistent digital object identifier (DOI) is minted, which makes the stored items easily citeable.",
+        "url": "https://zenodo.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Preprints & Open Access",
+        "name": "arXiv",
+        "domain": "arxiv.org",
+        "description": "arXiv is an open-access repository of electronic preprints and postprints approved for posting after moderation, but not peer reviewed. It consists of scientific papers in the fields of mathematics, physics, astronomy, electrical engineering, computer science, quantitative biology, statistics, mathematical finance, and economics, which can be accessed online. In many fields of mathematics and physics, almost all scientific papers are self-archived on the arXiv repository before publication in a peer-reviewed journal. Some publishers also grant permission for authors to archive the peer-reviewed postprint. Begun on August 14, 1991, arXiv.org passed the half-million-article milestone on October 3, 2008, had hit a million by the end of 2014 and two million by the end of 2021. As of November 2024, the submission rate is about 24,000 articles per month.",
+        "url": "https://arxiv.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Preprints & Open Access",
+        "name": "bioRxiv",
+        "domain": "www.biorxiv.org",
+        "description": "bioRxiv is an open access preprint repository for the biological sciences co-founded by John Inglis and Richard Sever in November 2013. It was hosted by Cold Spring Harbor Laboratory (CSHL) until March 11, 2025, when ownership transferred to the newly formed non-profit openRxiv, dedicated to bioRxiv and medRxiv.",
+        "url": "https://www.biorxiv.org/"
+    },
+    {
+        "category": "Academic & Research",
+        "subcategory": "Preprints & Open Access",
+        "name": "medRxiv",
+        "domain": "www.medrxiv.org",
+        "description": "medRxiv is an online disciplinary repository publishing preprints in all disciplines of the health sciences. It distributes papers in the areas of medicine and clinical research without charge to the reader.",
+        "url": "https://www.medrxiv.org/"
+    },
+    {
+        "category": "Automotive",
+        "subcategory": "Car Reviews & News",
+        "name": "Autotrader",
+        "domain": "autotrader.com",
+        "description": "Car marketplace for buying and selling new and used vehicles.",
+        "url": "https://autotrader.com/"
+    },
+    {
+        "category": "Automotive",
+        "subcategory": "Car Reviews & News",
+        "name": "Car and Driver",
+        "domain": "www.caranddriver.com",
+        "description": "Car and Driver is an American automotive enthusiast magazine first published in 1955. In 2006 its total circulation was 1.23 million. It is owned by Hearst Magazines, who purchased it from its prior owner Hachette Filipacchi Media U.S. in 2011. It was founded as Sports Cars Illustrated. The magazine is based in Ann Arbor, Michigan.",
+        "url": "https://www.caranddriver.com/"
+    },
+    {
+        "category": "Automotive",
+        "subcategory": "Car Reviews & News",
+        "name": "Cars.com",
+        "domain": "www.cars.com",
+        "description": "Cars.com is an automotive classified website focused on the United States that launched in June 1998 and now is the second largest automotive classified site. It is also known for being the most expensive domain ever sold. It was sold in 2014 for 872 million USD Its headquarters are located in Chicago, Illinois. Cars.com also offers expert car reviews, news and research from its dedicated Editorial team.",
+        "url": "https://www.cars.com/"
+    },
+    {
+        "category": "Automotive",
+        "subcategory": "Car Reviews & News",
+        "name": "Kelley Blue Book",
+        "domain": "kbb.com",
+        "description": "Kelley Blue Book Co., Inc. (KBB) is an American vehicle valuation and automotive research company. Based in Irvine, California, the company is owned by the Cox Automotive subsidiary of Cox Enterprises.",
+        "url": "https://kbb.com/"
+    },
+    {
+        "category": "Automotive",
+        "subcategory": "Car Reviews & News",
+        "name": "Motor Trend",
+        "domain": "www.motortrend.com",
+        "description": "Motor Trend is an American automobile magazine. It first appeared in September 1949, and designated the first Car of the Year, also in 1949.",
+        "url": "https://www.motortrend.com/"
+    },
+    {
+        "category": "DIY & Home Improvement",
+        "subcategory": "Home Decor",
+        "name": "Apartment Therapy",
+        "domain": "www.apartmenttherapy.com",
+        "description": "Apartment Therapy is a lifestyle blog and publishing company focused on home design and decor. The website was founded in 2004 and is currently led by Maxwell Ryan. A companion blog, The Kitchn, is dedicated to home cooking, kitchen design, and entertaining.",
+        "url": "https://www.apartmenttherapy.com/"
+    },
+    {
+        "category": "DIY & Home Improvement",
+        "subcategory": "Home Decor",
+        "name": "Architectural Digest",
+        "domain": "www.architecturaldigest.com",
+        "description": "Architectural Digest is an American monthly magazine founded in 1920. Its principal subjects are interior design and landscaping, rather than pure external architecture. The magazine is published by Condé Nast, which also publishes international editions of Architectural Digest in China, France, Germany, India, Italy, Mexico/Latin America, the Middle East, Poland, and Spain.",
+        "url": "https://www.architecturaldigest.com/"
+    },
+    {
+        "category": "DIY & Home Improvement",
+        "subcategory": "Home Decor",
+        "name": "Houzz",
+        "domain": "www.houzz.com",
+        "description": "Houzz is an American website, online community and business management software for architecture; interior design and decorating; landscape design and home improvement. It was founded in 2009 and is based in Palo Alto, California.",
+        "url": "https://www.houzz.com/"
+    },
+    {
+        "category": "DIY & Home Improvement",
+        "subcategory": "Home Improvement",
+        "name": "Bob Vila",
+        "domain": "www.bobvila.com",
+        "description": "Robert Joseph Vila is an American home improvement television show host known for This Old House (1979–1989), Bob Vila's Home Again (1990–2005), and Bob Vila (2005–2007).",
+        "url": "https://www.bobvila.com/"
+    },
+    {
+        "category": "DIY & Home Improvement",
+        "subcategory": "Home Improvement",
+        "name": "Family Handyman",
+        "domain": "www.familyhandyman.com",
+        "description": "The Family Handyman is an American home-improvement magazine, owned by Trusted Media Brands, Inc.",
+        "url": "https://www.familyhandyman.com/"
+    },
+    {
+        "category": "DIY & Home Improvement",
+        "subcategory": "Home Improvement",
+        "name": "HGTV",
+        "domain": "www.hgtv.com",
+        "description": "HGTV is an American basic cable channel owned by Warner Bros. Discovery. The network primarily broadcasts reality programming related to home improvement and real estate. HGTV Dream Home is an annual event on the channel. Its former owner was the E. W. Scripps Company, who spun its cable networks off into an entirely new company. As of November 2023, HGTV is available to approximately 72,000,000 pay television households in the United States-down from its 2011 peak of 100,000,000 households.",
+        "url": "https://www.hgtv.com/"
+    },
+    {
+        "category": "DIY & Home Improvement",
+        "subcategory": "Home Improvement",
+        "name": "This Old House",
+        "domain": "www.thisoldhouse.com",
+        "description": "This Old House is an American home improvement media brand with television shows, a magazine, and a website. The brand is headquartered in Stamford, Connecticut. The television series airs on the Public Broadcasting Service (PBS) television network and follows remodeling projects of houses over a series of weekly episodes.",
+        "url": "https://www.thisoldhouse.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Fashion & Apparel",
+        "name": "ASOS",
+        "domain": "www.asos.com",
+        "description": "Online fashion retailer selling clothing, shoes, and accessories.",
+        "url": "https://www.asos.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Fashion & Apparel",
+        "name": "H&M",
+        "domain": "www2.hm.com",
+        "description": "H & M Hennes & Mauritz AB, commonly known by its brand name H&M, is a Swedish multinational fast fashion retailer headquartered in Stockholm. Known for its fast fashion business model, H&M sells clothing, accessories, and homeware. The company has a significant global presence, operating thousands of stores across 75 geographical markets and employing over 171,000 people worldwide.",
+        "url": "https://www2.hm.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Fashion & Apparel",
+        "name": "Nike",
+        "domain": "www.nike.com.cn",
+        "description": "Nike often refers to:Nike, Inc., a major American producer of athletic shoes, apparel, and sports equipment Nike (mythology), a Greek goddess who personifies victory",
+        "url": "https://www.nike.com.cn/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Online Marketplaces",
+        "name": "AliExpress",
+        "domain": "aliexpress.com",
+        "description": "AliExpress is an online retail service based in China and owned by the Alibaba Group. Launched in 2010, it is made up of small businesses in China and other locations, such as Singapore, that offer products to international online buyers. It was the most visited e-commerce website in Russia and was the 10th most popular website in Brazil. It facilitates small businesses to sell to customers all over the world. AliExpress has drawn comparison to eBay, as sellers are independent and use the platform to offer products to buyers. As of March 2024, the number of global users of the AliExpress mobile app reached 8.18 million, a 130% year-on-year increase, setting the highest record since statistics began in 2016.",
+        "url": "https://aliexpress.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Online Marketplaces",
+        "name": "Alibaba",
+        "domain": "www.alibaba.com",
+        "description": "Ali Baba is a character from the folk tale \"Ali Baba and the Forty Thieves\".",
+        "url": "https://www.alibaba.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Online Marketplaces",
+        "name": "Amazon",
+        "domain": "www.amazon.com",
+        "description": "Amazon most often refers to:Amazon River, in South America Amazon rainforest, a rainforest covering most of the Amazon basin Amazon (company), an American multinational technology company Amazons, a tribe of female warriors in Greek mythology",
+        "url": "https://www.amazon.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Online Marketplaces",
+        "name": "Etsy",
+        "domain": "www.etsy.com",
+        "description": "Etsy, Inc. is an American e-commerce company with an emphasis on the selling of handmade or vintage items and craft supplies. These items fall under a wide range of categories, including jewelry, bags, clothing, home decor, religious items, furniture, toys, art, music and books as well as craft supplies and tools. Items described as vintage must be at least 20 years old. The site follows in the tradition of open craft fairs, giving sellers personal storefronts where they list their goods for a fee of US$0.20 per item. Beginning in 2013, Etsy allowed sellers to sell mass-manufactured items.",
+        "url": "https://www.etsy.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Online Marketplaces",
+        "name": "Target",
+        "domain": "www.target.com",
+        "description": "Retail website selling clothing, electronics, home goods, and groceries.",
+        "url": "https://www.target.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Online Marketplaces",
+        "name": "Walmart",
+        "domain": "www.walmart.com",
+        "description": "Walmart Inc. is an American multinational retail corporation that operates a chain of hypermarkets, discount department stores, and grocery stores in the United States and 23 other countries. It is headquartered in Bentonville, Arkansas. The company was founded in 1962 by brothers Sam Walton and James \"Bud\" Walton in nearby Rogers, Arkansas. It also owns and operates Sam's Club retail warehouses.",
+        "url": "https://www.walmart.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Online Marketplaces",
+        "name": "eBay",
+        "domain": "www.ebay.com",
+        "description": "eBay Inc. is an American multinational e-commerce company based in San Jose, California, that allows users to buy or view items via retail sales through online marketplaces and websites in 190 markets worldwide. Sales occur either via online auctions or \"buy it now\" instant sales, and the company charges commissions to sellers upon sales. eBay was founded by Pierre Omidyar in September 1995. It has 132 million yearly active buyers worldwide and handled $73 billion in transactions in 2023, 48% of which were in the United States. In 2023, the company had a take rate of 13.81%. The company is listed on the Nasdaq Global Select Market and is a component of the S&P 500 and formerly the Nasdaq-100.",
+        "url": "https://www.ebay.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Price Comparison & Reviews",
+        "name": "CamelCamelCamel",
+        "domain": "camelcamelcamel.com",
+        "description": "Camelcamelcamel is a website that tracks prices of products sold on Amazon. Founded by Daniel Green in 2008 and developed by Cosmic Shovel Inc.",
+        "url": "https://camelcamelcamel.com/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Price Comparison & Reviews",
+        "name": "Consumer Reports",
+        "domain": "www.consumerreports.org",
+        "description": "Consumer Reports (CR), formerly Consumers Union (CU), is an American nonprofit consumer organization dedicated to independent product testing, investigative journalism, consumer-oriented research, public education, and consumer advocacy.",
+        "url": "https://www.consumerreports.org/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Price Comparison & Reviews",
+        "name": "Slickdeals",
+        "domain": "slickdeals.net",
+        "description": "Slickdeals is a mobile app and online platform where community members report and upvote the best deals on the internet each day. It is based in Las Vegas, Nevada.",
+        "url": "https://slickdeals.net/"
+    },
+    {
+        "category": "E-commerce & Shopping",
+        "subcategory": "Price Comparison & Reviews",
+        "name": "Trustpilot",
+        "domain": "www.trustpilot.com",
+        "description": "Trustpilot Group plc, is a Danish consumer business operating a review website founded in Denmark in 2007 that hosts reviews of businesses worldwide. Nearly one-million new reviews are posted each month. The site offers freemium services to businesses. It has been criticised for the publication of fake reviews, and allowing companies to remove negative reviews. Trustpilot is listed on the London Stock Exchange and is a constituent of the FTSE 250 Index.",
+        "url": "https://www.trustpilot.com/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Online Learning Platforms",
+        "name": "Codecademy",
+        "domain": "www.codecademy.com",
+        "description": "Codecademy is an American online interactive platform that offers free coding classes in 13 different programming languages including Python, Java, Go, JavaScript, Ruby, SQL, C++, C#, Lua, and Swift, as well as markup languages HTML and CSS. The site also offers a paid \"Pro\" option that gives users access to personalized learning plans, quizzes, and realistic projects.",
+        "url": "https://www.codecademy.com/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Online Learning Platforms",
+        "name": "Coursera",
+        "domain": "www.coursera.org",
+        "description": "Coursera Inc. is an American global massive open online course provider. It was founded in 2012 by Stanford University computer science professors Andrew Ng and Daphne Koller. Coursera works with universities and other organizations to offer online courses, certifications, and degrees in a variety of subjects.",
+        "url": "https://www.coursera.org/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Online Learning Platforms",
+        "name": "Khan Academy",
+        "domain": "www.khanacademy.org",
+        "description": "Khan Academy is an American educational nonprofit created in 2008 by Sal Khan. Its goal is to create a set of online tools that help educate students. The organization produces short video lessons. Its website also includes supplementary practice exercises and materials for educators. It has produced over 10,000 video lessons teaching a wide spectrum of academic subjects, including mathematics, sciences, literature, history, and computer science. All resources are available free to users of the website and application.",
+        "url": "https://www.khanacademy.org/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Online Learning Platforms",
+        "name": "Skillshare",
+        "domain": "www.skillshare.com",
+        "description": "Skillshare is an online learning community based in the United States that provides educational videos. The courses are unaccredited and are only available through a paid subscription.",
+        "url": "https://www.skillshare.com/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Online Learning Platforms",
+        "name": "Udemy",
+        "domain": "www.udemy.com",
+        "description": "Udemy is an American Web-based learning platform. Founded as a massive open online course (MOOC) provider, in May 2010, by Eren Bali, Gagan Biyani, and Oktay Caglar; the company is based in San Francisco, California, with offices across the United States, and in Australia, India, Ireland, Mexico and Turkey. Its online ecosystem facilitates creation and sharing of courses covering a wide range of subjects. By early 2025, Udemy claimed to have millions of individual users worldwide. Courses are typically video-based and available for on-demand learning.",
+        "url": "https://www.udemy.com/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Online Learning Platforms",
+        "name": "edX",
+        "domain": "www.edx.org",
+        "description": "edX is an American for-profit massive open online course provider. It was founded by MIT and Harvard. It is a subsidiary of 2U.",
+        "url": "https://www.edx.org/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Test Prep",
+        "name": "ACT",
+        "domain": "www.act.org",
+        "description": "College readiness assessment provider offering test information and preparation resources.",
+        "url": "https://www.act.org/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Test Prep",
+        "name": "College Board",
+        "domain": "www.collegeboard.org",
+        "description": "The College Board, styled as CollegeBoard, is an American not-for-profit organization that was formed in December 1899 as the College Entrance Examination Board (CEEB) to expand access to higher education. While the College Board is not an association of colleges, it runs a membership association of institutions, including over 6,000 schools, colleges, universities, and other educational organizations.",
+        "url": "https://www.collegeboard.org/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Test Prep",
+        "name": "Educational Testing Service",
+        "domain": "www.kr.ets.org",
+        "description": "The Educational Testing Service (ETS), founded in 1947, is the world's largest private educational testing and assessment organization. It is headquartered in Lawrence Township, New Jersey, but has a Princeton address.",
+        "url": "https://www.kr.ets.org/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "Test Prep",
+        "name": "Magoosh",
+        "domain": "magoosh.com",
+        "description": "Magoosh is an American online test preparation and study abroad counselling company based in Berkeley, California. It offers instruction for students through audio/video lessons, practice test questions, and online email support.",
+        "url": "https://magoosh.com/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "University Rankings",
+        "name": "QS World University Rankings",
+        "domain": "www.topuniversities.com",
+        "description": "The QS World University Rankings is a portfolio of comparative college and university rankings compiled by Quacquarelli Symonds, a higher education analytics firm. Its first and earliest edition was published in collaboration with Times Higher Education (THE) magazine as Times Higher Education–QS World University Rankings, inaugurated in 2004 to provide an independent source of comparative data about university performance. In 2009, the two organizations parted ways to produce independent university rankings, the QS World University Rankings and THE World University Rankings.",
+        "url": "https://www.topuniversities.com/"
+    },
+    {
+        "category": "Education & Learning",
+        "subcategory": "University Rankings",
+        "name": "Times Higher Education",
+        "domain": "www.timeshighereducation.com",
+        "description": "Times Higher Education (THE), formerly The Times Higher Education Supplement, is a British magazine reporting specifically on news and issues related to higher education.",
+        "url": "https://www.timeshighereducation.com/"
+    },
+    {
+        "category": "Employment & Jobs",
+        "subcategory": "Job Search",
+        "name": "AngelList",
+        "domain": "wellfound.com",
+        "description": "AngelList is an American software company for fundraising and connecting startups, angel investors, and limited partners. Founded in 2010, it started as an online introduction board for tech startups that needed seed funding. Since 2015, the site allows startups to raise money from angel investors free of charge. Created by serial entrepreneur Naval Ravikant and Babak Nivi in 2010, Avlok Kohli has been leading AngelList as its CEO since 2019.",
+        "url": "https://wellfound.com/"
+    },
+    {
+        "category": "Employment & Jobs",
+        "subcategory": "Job Search",
+        "name": "CareerBuilder",
+        "domain": "www.careerbuilder.com",
+        "description": "CareerBuilder is an American employment website founded in 1995 that operates in the United States, Canada, Europe, and Asia. CareerBuilder provides talent management software and other recruitment related services. The company is majority-owned by Apollo Global Management.",
+        "url": "https://www.careerbuilder.com/"
+    },
+    {
+        "category": "Employment & Jobs",
+        "subcategory": "Job Search",
+        "name": "Glassdoor",
+        "domain": "glassdoor.com",
+        "description": "Glassdoor is an American website where current and former employees anonymously review companies, operated by the company of the same name.",
+        "url": "https://glassdoor.com/"
+    },
+    {
+        "category": "Employment & Jobs",
+        "subcategory": "Job Search",
+        "name": "Indeed",
+        "domain": "indeed.com",
+        "description": "Indeed, Inc. is an American multinational employment website for job listings launched in November 2004. It is an independent subsidiary of Japan-based company Recruit Holdings. It is headquartered in Austin, Texas, and Stamford, Connecticut, with additional offices around the world. Indeed is currently available in over 60 countries and 28 languages. In October 2010, Indeed.com surpassed Monster.com to become the highest-traffic job website in the United States.",
+        "url": "https://indeed.com/"
+    },
+    {
+        "category": "Employment & Jobs",
+        "subcategory": "Job Search",
+        "name": "LinkedIn",
+        "domain": "www.linkedin.com",
+        "description": "LinkedIn is an American business and employment-oriented social networking service. The platform is primarily used for professional networking and career development, as it allows jobseekers to post their CVs and employers to post their job listings. As of 2024, LinkedIn has more than 1 billion registered members from over 200 countries and territories. It was launched on May 5, 2003 by Reid Hoffman and Eric Ly, receiving financing from numerous venture capital firms, including Sequoia Capital, in the years following its inception. Users can invite other people to become connections on the platform, regardless of whether the invitees are already members of LinkedIn. LinkedIn can also be used to organize offline events, create and join groups, write articles, and post photos and videos.",
+        "url": "https://www.linkedin.com/"
+    },
+    {
+        "category": "Employment & Jobs",
+        "subcategory": "Job Search",
+        "name": "ZipRecruiter",
+        "domain": "www.ziprecruiter.com",
+        "description": "ZipRecruiter, Inc. is an American employment marketplace for job seekers and employers.",
+        "url": "https://www.ziprecruiter.com/"
+    },
+    {
+        "category": "Employment & Jobs",
+        "subcategory": "Salary Information",
+        "name": "PayScale",
+        "domain": "www.payscale.com",
+        "description": "Payscale is an American compensation software and data company which helps employers manage employee pay effectively and employees understand their value in the job market.",
+        "url": "https://www.payscale.com/"
+    },
+    {
+        "category": "Employment & Jobs",
+        "subcategory": "Salary Information",
+        "name": "Salary.com",
+        "domain": "www.salary.com",
+        "description": "Kenexa, an IBM Company, provides employment and retention services. This includes recruitment process outsourcing onboarding tools, employee assessment, abilities assessment for employment candidates ; and Kenexa Interview Builder, a structured interview archive with example questions.",
+        "url": "https://www.salary.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Books & Literature",
+        "name": "Goodreads",
+        "domain": "www.goodreads.com",
+        "description": "Goodreads is an American social cataloging website operated by Goodreads, Inc., a subsidiary of Amazon. Users can search its database of books, annotations, quotes, and reviews and expand the database by registering books to generate library catalogs and reading lists. They can also create their own groups of book suggestions, surveys, polls, blogs, and discussions. The website's offices are located in San Francisco.",
+        "url": "https://www.goodreads.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Movie & TV",
+        "name": "Deadline",
+        "domain": "deadline.com",
+        "description": "Entertainment news site covering Hollywood, TV, and streaming industry developments.",
+        "url": "https://deadline.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Movie & TV",
+        "name": "IMDb",
+        "domain": "www.imdb.com",
+        "description": "IMDb, historically known as the Internet Movie Database, is an online database of information related to films, television series, podcasts, video games, and streaming content online – including cast, production crew and biographies, plot summaries, trivia, ratings, and fan and critical reviews. As of September 2025, IMDb ranks as the 40th most visited website in the world and the 35th in the United States.",
+        "url": "https://www.imdb.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Movie & TV",
+        "name": "Metacritic",
+        "domain": "www.metacritic.com",
+        "description": "Metacritic is an American website that aggregates reviews of films, television shows, music albums, video games, and formerly books. For each product, the scores from each review are averaged. Metacritic was created by Jason Dietz, Marc Doyle, and Julie Doyle Roberts in 1999, and was acquired by Fandom, Inc. in 2022.",
+        "url": "https://www.metacritic.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Movie & TV",
+        "name": "Rotten Tomatoes",
+        "domain": "www.rottentomatoes.com",
+        "description": "Rotten Tomatoes is an American review-aggregation website for film and television. The company was launched in August 1998 by three undergraduate students at the University of California, Berkeley: Senh Duong, Patrick Y. Lee, and Stephen Wang. Although the name \"Rotten Tomatoes\" connects to the practice of audiences throwing rotten tomatoes in disapproval of a poor stage performance, the direct inspiration for the name from Duong, Lee, and Wang came from an equivalent scene in the 1992 Canadian film Léolo.",
+        "url": "https://www.rottentomatoes.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Movie & TV",
+        "name": "The Hollywood Reporter",
+        "domain": "www.hollywoodreporter.com",
+        "description": "The Hollywood Reporter (THR) is an American digital and print magazine which focuses on the film, television, theatre, and entertainment industries. It was founded in 1930 as a daily trade paper, and in 2010 switched to a weekly large-format print magazine with a revamped website. As of 2020, the day-to-day operations of the company are handled by Penske Media Corporation through a joint venture with Eldridge Industries.",
+        "url": "https://www.hollywoodreporter.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Movie & TV",
+        "name": "Variety",
+        "domain": "variety.com",
+        "description": "Entertainment industry magazine covering film, TV, music, and media business news.",
+        "url": "https://variety.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Streaming Platforms",
+        "name": "Amazon Prime Video",
+        "domain": "www.primevideo.com",
+        "description": "Amazon Prime Video, known simply as Prime Video or Prime, is an American subscription video on-demand over-the-top streaming television service owned by Amazon. The service primarily distributes films and television series produced or co-produced by Amazon MGM Studios or licensed to Amazon, as Amazon Originals, with the service also hosting content from other providers, content add-ons, live sporting events, and video rental and purchasing services. Prime Video is offered both as a stand-alone service and as part of Amazon's Prime subscription. Amazon Prime Video is the second-most-subscribed video on demand streaming media service in the United States, after Netflix. The service has around 205 million paid memberships worldwide.",
+        "url": "https://www.primevideo.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Streaming Platforms",
+        "name": "Disney+",
+        "domain": "www.disneyplus.com",
+        "description": "Disney+ is an American subscription video on-demand over-the-top streaming media service owned and operated by Disney Streaming, the streaming division of Disney Entertainment, a major business segment of the Walt Disney Company. The service primarily distributes films and television shows produced by Walt Disney Studios and Disney Television Studios, with dedicated content hubs for Disney's flagship brands; Disney, Pixar, Marvel, Star Wars, National Geographic, ESPN and Hulu as well as showcasing original and exclusive films and television shows. Disney+ is the third most-subscribed video on demand streaming media service after Amazon Prime Video and Netflix, with 127.8 million paid memberships.",
+        "url": "https://www.disneyplus.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Streaming Platforms",
+        "name": "Hulu",
+        "domain": "hulu.com",
+        "description": "Hulu is an American subscription streaming media service owned by Disney Streaming, a subsidiary of the Disney Entertainment segment of the Walt Disney Company. It is one of the most-subscribed video on demand streaming media services, with 55.5 million paid memberships. Its headquarters are located in Los Angeles, California, with offices in Santa Monica, California, New York City, and Seattle, Washington. Hulu was launched on October 29, 2007, initially as a joint venture between News Corporation and NBC Universal; Providence Equity Disney, and Time Warner later made investments in the service.",
+        "url": "http://hulu.com/"
+    },
+    {
+        "category": "Entertainment & Media",
+        "subcategory": "Streaming Platforms",
+        "name": "Netflix",
+        "domain": "www.netflix.com",
+        "description": "Netflix is an American subscription video on-demand over-the-top streaming service. The service primarily distributes original and acquired films and television shows from various genres, and it is available internationally in multiple languages.",
+        "url": "https://www.netflix.com/"
+    },
+    {
+        "category": "Fashion & Beauty",
+        "subcategory": "Beauty & Cosmetics",
+        "name": "Beautypedia",
+        "domain": "www.paulaschoice.com",
+        "description": "Paula Beth Begoun, also known as \"The Cosmetics Cop\", is an American talk radio host, author, and businesswoman. She is the founder of Paula's Choice and Beginning Press Publishing.",
+        "url": "https://www.paulaschoice.com/"
+    },
+    {
+        "category": "Fashion & Beauty",
+        "subcategory": "Beauty & Cosmetics",
+        "name": "Sephora",
+        "domain": "www.sephora.com",
+        "description": "Sephora SA is a French multinational retailer of personal care and beauty products, offering nearly 340 brands alongside its own private label, Sephora Collection. Its product range includes cosmetics, skincare products, fragrances, nail polishes, beauty tools, body products, and hair care items.",
+        "url": "https://www.sephora.com/"
+    },
+    {
+        "category": "Fashion & Beauty",
+        "subcategory": "Beauty & Cosmetics",
+        "name": "Ulta",
+        "domain": "www.ulta.com",
+        "description": "Beauty retailer offering makeup, skincare, haircare, and salon services.",
+        "url": "https://www.ulta.com/"
+    },
+    {
+        "category": "Fashion & Beauty",
+        "subcategory": "Fashion News",
+        "name": "Elle",
+        "domain": "www.elle.com",
+        "description": "Fashion magazine featuring style trends, beauty tips, and celebrity fashion.",
+        "url": "https://www.elle.com/"
+    },
+    {
+        "category": "Fashion & Beauty",
+        "subcategory": "Fashion News",
+        "name": "GQ",
+        "domain": "www.gq.com",
+        "description": "GQ is an international monthly men's fashion magazine based in New York City and founded in 1931. The publication focuses on fashion, style, and culture for men, though articles on food, movies, fitness, sex, music, travel, celebrities' sports, technology, and books are also featured.",
+        "url": "https://www.gq.com/"
+    },
+    {
+        "category": "Fashion & Beauty",
+        "subcategory": "Fashion News",
+        "name": "Harper's Bazaar",
+        "domain": "www.harpersbazaar.com",
+        "description": "Harper's Bazaar is an American monthly women's fashion magazine. Bazaar has been published in New York City since November 2, 1867, originally as a weekly publication entitled Harper's Bazar. Originally published by Harper & Brothers, since 1913, the magazine has been owned and published by Hearst.",
+        "url": "https://www.harpersbazaar.com/"
+    },
+    {
+        "category": "Fashion & Beauty",
+        "subcategory": "Fashion News",
+        "name": "Vogue",
+        "domain": "www.vogue.com",
+        "description": "Fashion magazine covering runway shows, trends, beauty, and celebrity style.",
+        "url": "https://www.vogue.com/"
+    },
+    {
+        "category": "Fashion & Beauty",
+        "subcategory": "Fashion News",
+        "name": "WWD",
+        "domain": "wwd.com",
+        "description": "Fashion industry publication covering business news, runway shows, and trends.",
+        "url": "https://wwd.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Business News & Analysis",
+        "name": "Business Insider",
+        "domain": "www.businessinsider.com",
+        "description": "Business Insider is a New York City–based multinational financial and business news website founded in 2007. Since 2015, a majority stake in Business Insider's parent company Insider Inc. has been owned by the German publishing house Axel Springer. It operates several international editions, including one in the United Kingdom.",
+        "url": "https://www.businessinsider.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Business News & Analysis",
+        "name": "CNBC",
+        "domain": "www.cnbc.com",
+        "description": "CNBC is an American business news channel formally owned by the NBCUniversal News Group, a unit of Comcast's NBCUniversal. The network broadcasts live business news and analysis programming during the morning, daytime trading day, and early-evening hours, with the remaining hours filled by business-related documentaries and reality television programming, as well as occasional NBC Sports presentations. CNBC operates an accompanying financial news website, CNBC.com, which includes news articles, video and podcast content, as well as subscription-based services. CNBC's headquarters and main studios are located in Englewood Cliffs, New Jersey, while it also maintains a studio at the Nasdaq MarketSite in Times Square, New York City.",
+        "url": "https://www.cnbc.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Business News & Analysis",
+        "name": "Fast Company",
+        "domain": "fastcompany.com",
+        "description": "Fast Company is an American business magazine published monthly in print and online, focusing on technology, business, and design. It releases six print issues annually, in addition to various ranking lists, podcasts, and newsletters.",
+        "url": "https://fastcompany.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Business News & Analysis",
+        "name": "Forbes",
+        "domain": "www.forbes.com",
+        "description": "Forbes is an American business magazine founded by B. C. Forbes in 1917. It has been owned by the Hong Kong-based investment group Integrated Whale Media Investments since 2014. Its chairman and editor-in-chief is Steve Forbes, while Sherry Phillips has served as CEO since January 1, 2025. The company is headquartered in Jersey City, New Jersey.",
+        "url": "https://www.forbes.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Business News & Analysis",
+        "name": "Fortune",
+        "domain": "fortune.com",
+        "description": "Business magazine focusing on Fortune 500 companies, leadership, investing, and corporate strategy.",
+        "url": "https://fortune.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Business News & Analysis",
+        "name": "Harvard Business Review",
+        "domain": "hbr.org",
+        "description": "Harvard Business Review (HBR) is a general management magazine published by Harvard Business Publishing, a not-for-profit, independent corporation that is an affiliate of Harvard Business School. HBR is published six times a year and is headquartered in Brighton, Massachusetts.",
+        "url": "https://hbr.org/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Business News & Analysis",
+        "name": "Inc.com",
+        "domain": "inc.com",
+        "description": "Inc. is an American business media company founded in 1979 and based in New York City. Inc. publishes several print magazine issues per year, and is anchored by journalistic content online and on social media, focused on entrepreneurship and related news. Inc. also produces several live and virtual events yearly, including the Inc. 5000 conference.",
+        "url": "https://inc.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Business News & Analysis",
+        "name": "The Economist",
+        "domain": "www.economist.com",
+        "description": "The Economist is a British news and current affairs journal published in a weekly print magazine format and daily on digital platforms. Variously referred to as a magazine and a newspaper, it publishes stories on topics that include economics, business, geopolitics, technology and culture. Mostly written and edited in London, it has other editorial offices in the United States and in major cities in continental Europe, Asia, and the Middle East. The publication prominently features data journalism, and has a focus on interpretive analysis over original reporting, to both criticism and acclaim.",
+        "url": "https://www.economist.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Cryptocurrency",
+        "name": "CoinDesk",
+        "domain": "www.coindesk.com",
+        "description": "CoinDesk is a news site specializing in bitcoin and digital currencies. Founded by Shakil Khan, the firm also provides guides to bitcoin for those new to digital currencies.",
+        "url": "https://www.coindesk.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Cryptocurrency",
+        "name": "CoinMarketCap",
+        "domain": "coinmarketcap.com",
+        "description": "CoinMarketCap is a website that provides information and data such as prices, trade volumes, market capitalization on cryptocurrencies. It was founded in 2013 in New York City by Brandon Chez.",
+        "url": "https://coinmarketcap.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Financial News & Data",
+        "name": "Barron's",
+        "domain": "www.barrons.com",
+        "description": "Barron's is an American weekly magazine and newspaper published by Dow Jones & Company, a division of News Corp, since 1921.",
+        "url": "https://www.barrons.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Financial News & Data",
+        "name": "Bloomberg",
+        "domain": "www.bloomberg.com",
+        "description": "Financial news and data provider covering markets, business, politics, and economic analysis globally.",
+        "url": "https://www.bloomberg.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Financial News & Data",
+        "name": "Financial Times",
+        "domain": "www.ft.com",
+        "description": "The Financial Times (FT) is a British daily newspaper printed in broadsheet and also published digitally that focuses on business and economic current affairs. Based in London, the paper is owned by a Japanese holding company, Nikkei, with core editorial offices across Britain, the United States and continental Europe. In July 2015, Pearson sold the publication to Nikkei for £844 million after owning it since 1957. In 2019, it reported one million paying subscriptions, three-quarters of which were digital subscriptions. In 2023, it was reported to have 1.3 million subscribers of which 1.2 million were digital. The newspaper has a prominent focus on financial journalism and economic analysis rather than generalist reporting, drawing both criticism and acclaim. It sponsors an annual book award and publishes a \"Person of the Year\" feature.",
+        "url": "https://www.ft.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Financial News & Data",
+        "name": "Investor's Business Daily",
+        "domain": "www.investors.com",
+        "description": "Investor's Business Daily (IBD) is an American newspaper and website covering the stock market, international business, finance, and economics. Founded in 1984 by William O'Neil as a print newspaper, it is owned by News Corp and headquartered in Los Angeles, California. Holding a right-leaning editorial stance, IBD provides news and analysis on stocks, mutual funds, exchange-traded funds, commodities, and other financial instruments aimed at individual investors and financial professionals. It also provides tools for financial literacy. The publication focuses on “The IBD Methodology,” an investment strategy developed by O'Neil.",
+        "url": "https://www.investors.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Financial News & Data",
+        "name": "MarketWatch",
+        "domain": "www.marketwatch.com",
+        "description": "MarketWatch is a website that provides financial information, business news, analysis, and stock market data. It is a subsidiary of Dow Jones & Company, a property of News Corp, along with The Wall Street Journal and Barron's.",
+        "url": "https://www.marketwatch.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Financial News & Data",
+        "name": "Reuters",
+        "domain": "www.reuters.com",
+        "description": "Reuters is a news agency owned by Thomson Reuters. It employs around 2,500 journalists and 600 photojournalists in about 200 locations worldwide writing in 16 languages. Reuters is one of the largest news agencies in the world.",
+        "url": "https://www.reuters.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Financial News & Data",
+        "name": "The Wall Street Journal",
+        "domain": "www.wsj.com",
+        "description": "The Wall Street Journal is an American newspaper based in New York City. The newspaper provides extensive coverage of news, especially business and finance. It operates on a subscription model, requiring readers to pay for access to most of its articles and content. The Journal is published six days a week by Dow Jones & Company, a division of News Corp.",
+        "url": "https://www.wsj.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Financial News & Data",
+        "name": "Yahoo Finance",
+        "domain": "finance.yahoo.com",
+        "description": "Yahoo Finance is a media property that is part of the Yahoo network. It provides financial news, data and commentary including stock quotes, press releases, financial reports, and original content. It also offers online tools for personal finance management, including portfolio tracking, interactive charts, and stock screening. In addition to posting paid partner content from other web sites, it posts original stories by its team of staff journalists. Comscore ranked Yahoo Finance as the number 1 most popular financial news and research site in 2008, a ranking it has continued to maintain as of May 2024. As of April 2024, the site had approximately 150 million monthly active users.",
+        "url": "https://finance.yahoo.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Market Data & Tools",
+        "name": "Morningstar",
+        "domain": "www.morningstar.com",
+        "description": "Investment research platform providing analysis, ratings, and data on stocks, funds, and portfolios.",
+        "url": "https://www.morningstar.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Market Data & Tools",
+        "name": "NYSE",
+        "domain": "www.nyse.com",
+        "description": "The New York Stock Exchange is an American stock exchange headquartered at the New York Stock Exchange Building in the Financial District of Lower Manhattan in New York City. It is the largest stock exchange in the world by market capitalization, exceeding $25 trillion in July 2024. The NYSE is owned by Intercontinental Exchange, an American holding company that it also lists. Previously, it was part of NYSE Euronext (NYX), which was formed by the NYSE's 2007 merger with Euronext. According to a Gallup poll conducted in 2022, approximately 58% of American adults reported having money invested in the stock market, either through individual stocks, mutual funds, or retirement accounts.",
+        "url": "https://www.nyse.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Market Data & Tools",
+        "name": "Nasdaq",
+        "domain": "www.nasdaq.com",
+        "description": "The Nasdaq Stock Market is an American stock exchange, the second-largest by market capitalization on the list of stock exchanges, and the first fully electronic stock market. The exchange is based in New York City and is the most active stock trading venue in the U.S. by volume.",
+        "url": "https://www.nasdaq.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Market Data & Tools",
+        "name": "Seeking Alpha",
+        "domain": "seekingalpha.com",
+        "description": "Seeking Alpha is a crowd-sourced content service that publishes news on financial markets. It is accessible via a website and mobile app and offers both free and paid subscriptions. Independent contributors, mostly from the buy side, write almost all of the articles published by the service and are paid based on how many subscribers access their articles.",
+        "url": "https://seekingalpha.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Market Data & Tools",
+        "name": "TradingView",
+        "domain": "www.tradingview.com",
+        "description": "TradingView is an American-British social media network, social trading network, financial analysis platform and mobile app for traders and investors. The company was founded in 2011 and has offices in New York, Málaga, Tbilisi and London. As of 2020, the company ranks in the top 130 websites globally according to Alexa.",
+        "url": "https://www.tradingview.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Personal Finance",
+        "name": "Bankrate",
+        "domain": "www.bankrate.com",
+        "description": "Bankrate, LLC is a consumer financial services company based in New York City. Bankrate.com, perhaps its best-known brand, is a personal finance website. As of November 8, 2017, it became a subsidiary of Red Ventures through an acquisition. Bankrate contains AI-generated articles, and is included on Wikipedia's spam blacklist due to its lack of credibility.",
+        "url": "https://www.bankrate.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Personal Finance",
+        "name": "Credit Karma",
+        "domain": "www.creditkarma.com",
+        "description": "Credit Karma is an American multinational personal finance company founded in 2007. It has been a brand of Intuit since December 2020. It is best known as a free credit and financial management platform, but its features also include monitoring of unclaimed property databases and a tool to identify and dispute credit report errors. The company operates in the United States, Canada and the United Kingdom.",
+        "url": "https://www.creditkarma.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Personal Finance",
+        "name": "Investopedia",
+        "domain": "www.investopedia.com",
+        "description": "Investopedia is a global financial media website headquartered in New York City. Founded in 1999, Investopedia provides investment dictionaries, advice, reviews, ratings, and comparisons of financial products, such as securities accounts. It is part of the People Inc. family of brands owned by IAC.",
+        "url": "https://www.investopedia.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Personal Finance",
+        "name": "NerdWallet",
+        "domain": "www.nerdwallet.com",
+        "description": "NerdWallet is an American personal finance company, founded in 2009 by Tim Chen and Jacob Gibson. It has a website and app that earns money by promoting financial products to its users.",
+        "url": "https://www.nerdwallet.com/"
+    },
+    {
+        "category": "Finance & Business",
+        "subcategory": "Personal Finance",
+        "name": "The Motley Fool",
+        "domain": "www.fool.com",
+        "description": "The Motley Fool is a private financial and investing advice company based in Alexandria, Virginia. It was founded in July 1993 by co-chairmen and brothers David Gardner and Tom Gardner, and Todd Etter and Erik Rydholm. The company employs over 300 people worldwide.",
+        "url": "https://www.fool.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Recipe Sites",
+        "name": "Allrecipes",
+        "domain": "www.allrecipes.com",
+        "description": "Allrecipes.com, Inc. is a food-focused online social networking service headquartered in Seattle, Washington. The company was founded by University of Washington archaeology students Tim Hunt, Carl Lipo, Mark Madsen, Michael Pfeffer, David Quinn, and Dan Shepherd.",
+        "url": "https://www.allrecipes.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Recipe Sites",
+        "name": "Bon Appétit",
+        "domain": "www.bonappetit.com",
+        "description": "Bon Appétit is a monthly American food and entertaining magazine, that typically contains recipes, entertaining ideas, restaurant recommendations, and wine reviews. Owned by Condé Nast, it is headquartered at the One World Trade Center in Manhattan, New York, and has been in publication since 1956. Bon Appétit has been recognized for increasing its online presence in recent years through the use of social media, publishing recipes on their website, and maintaining a popular YouTube channel.",
+        "url": "https://www.bonappetit.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Recipe Sites",
+        "name": "Epicurious",
+        "domain": "www.epicurious.com",
+        "description": "Epicurious is an American digital brand that focuses on food- and cooking-related topics. Created by Condé Nast in 1995, it is headquartered at the One World Trade Center in Manhattan, New York City, where it is part of the publisher's Food Innovation Group that also includes Bon Appétit, with significant overlap in staff between the two companies.",
+        "url": "https://www.epicurious.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Recipe Sites",
+        "name": "Food Network",
+        "domain": "www.foodnetwork.com",
+        "description": "Food Network is an American basic cable channel owned by Television Food Network, G.P., a unit of Warner Bros. Discovery, who manages and operates it as a division of the Warner Bros. Discovery U.S. Networks Group. The channel airs both special and regular episodic programs about food and cooking. Cooking Channel, a network launched in 2002, is a spin-off of Food Network. In addition to its headquarters in New York City, Food Network has offices in Atlanta, Los Angeles, San Francisco, Chicago, Detroit, Jersey City, Cincinnati, and Knoxville.",
+        "url": "https://www.foodnetwork.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Recipe Sites",
+        "name": "NYT Cooking",
+        "domain": "cooking.nytimes.com",
+        "description": "The New York Times (NYT) is a newspaper based in Manhattan, New York City. The New York Times covers domestic, national, and international news, and publishes opinion pieces and reviews. As one of the longest-running newspapers in the United States, the Times serves as one of the country's newspapers of record. As of August 2025, The New York Times had 11.88 million total and 11.3 million online subscribers, both by significant margins the highest numbers for any newspaper in the United States; the total also included 580,000 print subscribers. The New York Times is published by the New York Times Company; since 1896, the company has been chaired by the Ochs-Sulzberger family, whose current chairman and the paper's publisher is A. G. Sulzberger. The Times is headquartered at The New York Times Building in Midtown Manhattan.",
+        "url": "https://cooking.nytimes.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Recipe Sites",
+        "name": "Serious Eats",
+        "domain": "www.seriouseats.com",
+        "description": "Serious Eats is a website and blog focused on food enthusiasts, created by food critic and author Ed Levine. A Serious Eats book was published by Levine in 2011. Serious Eats was acquired by Fexy Media in 2015 and then by Dotdash in late 2020.",
+        "url": "https://www.seriouseats.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Recipe Sites",
+        "name": "Tasty",
+        "domain": "tasty.co",
+        "description": "Recipe website with short video recipes and easy cooking instructions.",
+        "url": "https://tasty.co/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Restaurant Reviews",
+        "name": "Eater",
+        "domain": "www.eater.com",
+        "description": "Food and dining news website covering restaurants, chefs, and food culture.",
+        "url": "https://www.eater.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Restaurant Reviews",
+        "name": "Michelin Guide",
+        "domain": "guide.michelin.com",
+        "description": "The Michelin Guides are a series of guide books that have been published by the French tyre company Michelin since 1900. The Guide awards up to three Michelin stars for excellence to a select few restaurants in certain geographic areas. Michelin also publishes the Green Guides, a series of general guides to cities, regions, and countries.",
+        "url": "https://guide.michelin.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Restaurant Reviews",
+        "name": "OpenTable",
+        "domain": "www.opentable.com",
+        "description": "OpenTable is an online restaurant-reservation service company founded by Sid Gorham, Eric Moe and Chuck Templeton on July 2, 1998, and based in San Francisco, California.",
+        "url": "https://www.opentable.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Restaurant Reviews",
+        "name": "Yelp",
+        "domain": "www.yelp.com",
+        "description": "Yelp Inc. is an American company that develops the Yelp.com website and the Yelp mobile app, which publishes crowd-sourced reviews about businesses. It also operates Yelp Guest Manager, a table reservation service. It is headquartered in San Francisco.",
+        "url": "https://www.yelp.com/"
+    },
+    {
+        "category": "Food & Cooking",
+        "subcategory": "Restaurant Reviews",
+        "name": "Zomato",
+        "domain": "www.zomato.com",
+        "description": "Zomato is an Indian online food ordering and delivery service owned by Eternal Limited. Created in 2008 by Deepinder Goyal and Pankaj Chaddah, it began as a restaurant aggregator, providing menu information, user reviews, and recommendations, and expanding to more than 20 countries. In 2015, Zomato entered the food delivery market in India, which soon after became its core business. As of 2023, it provides food delivery and table reservation options in more than 800 Indian cities, and restaurant discovery services in the UAE.",
+        "url": "https://www.zomato.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming Communities",
+        "name": "Discord",
+        "domain": "discord.com",
+        "description": "Discord is an instant messaging and VoIP social platform that allows communication through voice calls, video calls, text messaging, and media. Communication can be private or in virtual communities called \"servers\". A server is a collection of persistent chat rooms and voice channels accessed by invitation links. Discord runs on Windows, macOS, Android, iOS, iPadOS, Linux, and in web browsers.",
+        "url": "https://discord.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming Communities",
+        "name": "Twitch",
+        "domain": "www.twitch.tv",
+        "description": "Live streaming platform focused on gaming, esports, and creative content.",
+        "url": "https://www.twitch.tv/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming News",
+        "name": "Eurogamer",
+        "domain": "www.eurogamer.net",
+        "description": "Eurogamer is a British video game journalism website launched in 1999 alongside parent company Gamer Network.",
+        "url": "https://www.eurogamer.net/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming News",
+        "name": "GameSpot",
+        "domain": "www.gamespot.com",
+        "description": "GameSpot is an American video gaming website that provides news, reviews, previews, downloads, and other information on video games. The site was launched on May 1, 1996, created by Pete Deemer, Vince Broady, and Jon Epstein. In addition to the information produced by GameSpot staff, the site also allows users to write their own reviews, blogs, and post on the site's forums. It has been owned by Fandom, Inc. since October 2022.",
+        "url": "https://www.gamespot.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming News",
+        "name": "IGN",
+        "domain": "www.ign.com",
+        "description": "IGN is an American video gaming and entertainment media website operated by IGN Entertainment Inc., a subsidiary of Ziff Davis, Inc. The company's headquarters is located in San Francisco's SoMa district and is headed by its former editor-in-chief, Peer Schneider. The IGN website was the brainchild of media entrepreneur Chris Anderson and launched on September 29, 1996. IGN features articles on games, films, anime, television, comics, technology, and other media. Originally a network of desktop websites, IGN is also distributed on mobile platforms, console programs available on the Xbox and PlayStation, Nintendo Switch, PC, Mobile, FireTV, Roku, and via YouTube, Twitch, Hulu, and Snapchat.",
+        "url": "https://www.ign.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming News",
+        "name": "Kotaku",
+        "domain": "kotaku.com",
+        "description": "Kotaku is a video game website and blog that was originally launched in 2004 as part of the Gawker Media network. Notable former contributors to the site include Luke Smith, Cecilia D'Anastasio, Tim Rogers, and Jason Schreier.",
+        "url": "https://kotaku.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming News",
+        "name": "PC Gamer",
+        "domain": "www.pcgamer.com",
+        "description": "PC Gamer is a magazine and website founded in the United Kingdom in 1993 devoted to PC gaming and published monthly by Future plc. The magazine has several regional editions, with the UK and US editions becoming the best selling PC games magazines in their respective countries. The magazine features news on developments in the video game industry, previews of new games, and reviews of the latest popular PC games, along with other features relating to hardware, mods, \"classic\" games and various other topics. PC Gamer and parent Future began digital PC Gaming Show at E3 2015.",
+        "url": "https://www.pcgamer.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming News",
+        "name": "Polygon",
+        "domain": "www.polygon.com",
+        "description": "In geometry, a polygon is a plane figure made up of line segments connected to form a closed polygonal chain.",
+        "url": "https://www.polygon.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming Platforms",
+        "name": "Epic Games Store",
+        "domain": "www.epicgames.com",
+        "description": "The Epic Games Store is a video game digital distribution service and storefront operated by Epic Games. It launched in December 2018 as a software client, for Microsoft Windows and macOS, and online storefront. Android and iOS versions of the store launched in August 2024, with the iOS version only available for European users. The service provides friends list management, game matchmaking, and other features. Epic Games has further plans to expand the feature set of the storefront but it does not plan to add as many features as other digital distribution platforms, such as discussion boards or user reviews, instead using existing social media platforms to support these.",
+        "url": "https://www.epicgames.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming Platforms",
+        "name": "GOG",
+        "domain": "www.gog.com",
+        "description": "Digital distribution platform specializing in DRM-free games.",
+        "url": "https://www.gog.com/"
+    },
+    {
+        "category": "Gaming",
+        "subcategory": "Gaming Platforms",
+        "name": "Steam",
+        "domain": "store.steampowered.com",
+        "description": "Steam is water vapor, often mixed with air or an aerosol of liquid water droplets. This may occur due to evaporation or due to boiling, where heat is applied until water reaches the enthalpy of vaporization. Superheated or saturated steam is invisible; however, wet steam, a visible mist or aerosol of water droplets, is often referred to as \"steam\".",
+        "url": "https://store.steampowered.com/"
+    },
+    {
+        "category": "Government & Public Data",
+        "subcategory": "International Organizations",
+        "name": "OECD",
+        "domain": "www.oecd.org",
+        "description": "The Organisation for Economic Co-operation and Development is an intergovernmental organisation with 38 member countries, founded in 1961 to stimulate economic progress and world trade. It is a forum whose member countries describe themselves as committed to democracy and the market economy, providing a platform to compare policy experiences, seek answers to common problems, identify good practices, and coordinate domestic and international policies of its members.",
+        "url": "https://www.oecd.org/"
+    },
+    {
+        "category": "Government & Public Data",
+        "subcategory": "International Organizations",
+        "name": "UNdata",
+        "domain": "data.un.org",
+        "description": "UNdata is an Internet search engine, retrieving data series from statistical databases provided by the UN System. UNdata was launched in February 2008. It is a product of the United Nations Statistics Division (UNSD) developed in partnership with Statistics Sweden and the Swedish International Development Cooperation Agency (SIDA).",
+        "url": "https://data.un.org/"
+    },
+    {
+        "category": "Government & Public Data",
+        "subcategory": "U.S. Government",
+        "name": "Data.gov",
+        "domain": "data.gov",
+        "description": "Data.gov is a U.S. government website launched in late May 2009 by the federal chief information officer of the United States, Vivek Kundra. Data.gov aims to improve public access to high value, machine-readable datasets generated by the Executive Branch of the federal government. The site is a repository for federal, state, local, and tribal government information made available to the public.",
+        "url": "https://data.gov/"
+    },
+    {
+        "category": "Government & Public Data",
+        "subcategory": "U.S. Government",
+        "name": "Securities Exchange Commission",
+        "domain": "www.sec.gov",
+        "description": "The United States Securities and Exchange Commission (SEC) is an independent agency of the United States federal government, created in the aftermath of the Wall Street crash of 1929. Its primary purpose is to enforce laws against market manipulation.",
+        "url": "https://www.sec.gov/"
+    },
+    {
+        "category": "Government & Public Data",
+        "subcategory": "U.S. Government",
+        "name": "USA.gov",
+        "domain": "www.usa.gov",
+        "description": "USA.gov is the official web portal of the United States. It is designed to improve the public's interaction with the United States government by quickly directing website visitors to the services or information they are seeking, and by inviting the public to share ideas to improve government. USA.gov links to every federal agency and to state, local, and tribal governments, and is the most comprehensive site in—and about—the United States government. While the primary target audience of USA.gov is the American public, about 25 percent of USA.gov's visitors come from outside the United States.",
+        "url": "https://www.usa.gov/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Drug Information",
+        "name": "Drugs.com",
+        "domain": "www.drugs.com",
+        "description": "Drugs.com is an online pharmaceutical encyclopedia that provides drug information for consumers and healthcare professionals, primarily in the United States. It self-describes its information as \"accurate and independent\" yet limited to being \"for educational purposes only and is not intended for medical advice, diagnosis or treatment.\"",
+        "url": "https://www.drugs.com/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Drug Information",
+        "name": "FDA",
+        "domain": "www.fda.gov",
+        "description": "The Food and Drug Administration (FDA) is a federal agency of the United States Department of Health and Human Services. The FDA is responsible for protecting and promoting public health through the control and supervision of food safety, tobacco products, caffeine products, dietary supplements, prescription and over-the-counter pharmaceutical drugs (medications), vaccines, biopharmaceuticals, blood transfusions, medical devices, electromagnetic radiation emitting devices (ERED), cosmetics, animal foods & feed, and veterinary products.",
+        "url": "https://www.fda.gov/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Drug Information",
+        "name": "RxList",
+        "domain": "www.rxlist.com",
+        "description": "RxList is an online medical resource of US prescription medications providing full prescribing information and patient education. It was founded in 1995 by Neil Sandow, Pharm.D.",
+        "url": "https://www.rxlist.com/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Medical Information",
+        "name": "Cleveland Clinic",
+        "domain": "my.clevelandclinic.org",
+        "description": "Cleveland Clinic is an American nonprofit academic medical center based in Cleveland, Ohio. Owned and operated by the Cleveland Clinic Foundation, an Ohio nonprofit corporation, Cleveland Clinic was founded in 1921 by a group of faculty and alumni from the Case Western Reserve University School of Medicine. Cleveland Clinic is consistently ranked as one of the best hospitals in the United States. For the past twenty years in the fields of cardiology, heart, and vascular surgery, Cleveland Clinic has been ranked and regarded as the best and highest-performing hospital in the world. In 2018–2019, the U.S. News & World Report ranked Cleveland Clinic as the number 2 hospital in the Best Hospitals Honor Roll, as it was nationally ranked in 14 adult and 10 pediatric specialties.",
+        "url": "https://my.clevelandclinic.org/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Medical Information",
+        "name": "Healthline",
+        "domain": "www.healthline.com",
+        "description": "Healthline Media, Inc. is an American website and provider of health information headquartered in San Francisco, California. It was founded in 1999, and purchased by Red Ventures in 2019. Healthline contains AI-generated articles, and is included on Wikipedia's spam blacklist due to its publication of misinformation.",
+        "url": "https://www.healthline.com/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Medical Information",
+        "name": "Johns Hopkins Medicine",
+        "domain": "www.hopkinsmedicine.org",
+        "description": "The Johns Hopkins University School of Medicine (JHUSOM) is the medical school of Johns Hopkins University, a private research university in Baltimore, Maryland. Established in 1893 following the construction of the Johns Hopkins Hospital, Hopkins became a model for modern medical education. The school is recognized as a major center of biomedical research and is consistently ranked as one of the top medical schools in the United States.",
+        "url": "https://www.hopkinsmedicine.org/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Medical Information",
+        "name": "Mayo Clinic",
+        "domain": "www.mayoclinic.org",
+        "description": "Mayo Clinic is a private American academic medical center focused on integrated healthcare, education, and research. It maintains three major campuses in Rochester, Minnesota; Jacksonville, Florida; and Phoenix/Scottsdale, Arizona.",
+        "url": "https://www.mayoclinic.org/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Medical Information",
+        "name": "Medical News Today",
+        "domain": "www.medicalnewstoday.com",
+        "description": "Medical News Today is a web-based outlet for medical information and news, targeted at both the general public and physicians. All posted content is available online, and the earliest available article dates from May 2003. The website was founded in 2003 by Alastair Hazell and Christian Nordqvist. It was acquired by Healthline Media in April 2016.",
+        "url": "https://www.medicalnewstoday.com/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Medical Information",
+        "name": "MedlinePlus",
+        "domain": "medlineplus.gov",
+        "description": "MedlinePlus is an online information service produced by the United States National Library of Medicine. The service provides curated consumer health information in English and Spanish with select content in additional languages. The site brings together information from the National Library of Medicine (NLM), the National Institutes of Health (NIH), other U.S. government agencies, and health-related organizations. There is also a site optimized for display on mobile devices, in both English and Spanish. In 2015, about 400 million people from around the world used MedlinePlus. The service is funded by the NLM and is free to users.",
+        "url": "https://medlineplus.gov/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Medical Information",
+        "name": "WebMD",
+        "domain": "www.webmd.com",
+        "description": "WebMD is an American corporation which publishes online news and information about human health and well-being. The WebMD website also includes information about drugs and is an important healthcare information website and the most popular consumer-oriented health site.",
+        "url": "https://www.webmd.com/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Mental Health",
+        "name": "NAMI",
+        "domain": "nami.org",
+        "description": "Mental health advocacy organization providing education, support, and resources for mental illness.",
+        "url": "https://nami.org/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Mental Health",
+        "name": "Psychology Today",
+        "domain": "www.psychologytoday.com",
+        "description": "Psychology Today is an American media organization with a focus on psychology and human behavior.",
+        "url": "https://www.psychologytoday.com/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Public Health",
+        "name": "Centers for Disease Control",
+        "domain": "www.cdc.gov",
+        "description": "The Centers for Disease Control and Prevention (CDC) is the national public health agency of the United States. It is a United States federal agency under the Department of Health and Human Services (HHS), and is headquartered in Atlanta, Georgia.",
+        "url": "https://www.cdc.gov/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Public Health",
+        "name": "National Institutes of Health",
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "description": "The National Institutes of Health (NIH) is the primary agency of the United States federal government responsible for biomedical and public health research. It was founded in 1887 and is part of the United States Department of Health and Human Services (HHS). Many NIH facilities are located in Bethesda, Maryland, and other nearby suburbs of the Washington metropolitan area, with other primary facilities in Research Triangle Park in North Carolina and smaller satellite facilities located around the United States.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+        "category": "Health & Medicine",
+        "subcategory": "Public Health",
+        "name": "World Health Organization",
+        "domain": "www.who.int",
+        "description": "The World Health Organization (WHO) is a specialized agency of the United Nations which coordinates responses to international public health issues and emergencies. It is headquartered in Geneva, Switzerland, and has six regional offices and 150 field offices worldwide. Only sovereign states are eligible to join, and it is the largest intergovernmental health organization at the international level.",
+        "url": "https://www.who.int/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Government & Courts",
+        "name": "Congress.gov",
+        "domain": "congress.gov",
+        "description": "Congress.gov is the online database of United States Congress legislative information. Congress.gov is a joint project of the Library of Congress, the House, the Senate and the Government Publishing Office.",
+        "url": "https://congress.gov/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Government & Courts",
+        "name": "PACER",
+        "domain": "pacer.uscourts.gov",
+        "description": "Electronic public access service for U.S. federal court documents and case information.",
+        "url": "https://pacer.uscourts.gov/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Government & Courts",
+        "name": "Supreme Court",
+        "domain": "www.supremecourt.gov",
+        "description": "In most legal jurisdictions, a supreme court, also known as a court of last resort, apex court, high court of appeal, and court of final appeal, is the highest court within the hierarchy of courts. Broadly speaking, the decisions of a supreme court are binding on all other courts in a nation and are not subject to further review by any other court. Supreme courts typically function primarily as appellate courts, hearing appeals from decisions of lower trial courts, or from intermediate-level appellate courts. A supreme court can also, in certain circumstances, act as a court of original jurisdiction.",
+        "url": "https://www.supremecourt.gov/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Legal News",
+        "name": "ABA Journal",
+        "domain": "www.abajournal.com",
+        "description": "The ABA Journal is a monthly legal trade magazine and the flagship publication of the American Bar Association. It is complemented by a full-featured website, abajournal.com and its various e-newsletters and apps.",
+        "url": "https://www.abajournal.com/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Legal News",
+        "name": "Law360",
+        "domain": "www.law360.com",
+        "description": "Law360 is a subscription-based, legal news service based in New York City. It is operated by Portfolio Media, Inc., a subsidiary of LexisNexis and delivers breaking news and analysis to more than 2 million U.S. legal professionals across 60 practice areas, industries and topics, including a free section dedicated to Access to Justice, which reports on \"access of individuals and disadvantaged populations to adequate, equitable, and essential criminal and civil justice systems as well as the noteworthy initiatives and individuals who promote such a cause.\"",
+        "url": "https://www.law360.com/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Legal News",
+        "name": "The National Law Journal",
+        "domain": "www.westlaw.com",
+        "description": "The National Law Journal (NLJ) is an American legal periodical founded in 1978. The NLJ was created by Jerry Finkelstein, who envisioned it as a \"sibling newspaper\" of the New York Law Journal.",
+        "url": "https://www.westlaw.com/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Legal Research",
+        "name": "Cornell Legal Information Institute",
+        "domain": "www.law.cornell.edu",
+        "description": "The Legal Information Institute (LII) is a non-profit public service of Cornell Law School that provides no-cost access to current American and international legal research sources online. Founded in 1992 by Peter Martin and Tom Bruce, LII was the first law site developed on the internet. LII electronically publishes on the Web the U.S. Code, U.S. Supreme Court opinions, Uniform Commercial Code, the US Code of Federal Regulations, several Federal Rules, and a variety of other American primary law materials. LII also provides access to other national and international sources, such as treaties and United Nations materials. According to its website, the LII serves over 40 million unique visitors per year.",
+        "url": "https://www.law.cornell.edu/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Legal Research",
+        "name": "FindLaw",
+        "domain": "www.findlaw.com",
+        "description": "FindLaw is a business of Internet Brands that provides online legal information in the form of state laws, case law and codes, legal blogs and articles, a lawyer directory, DIY legal services and products, and other legal resources. The company also provides online marketing services for law firms. FindLaw was created by Stacy Stern, Martin Roscheisen, and Tim Stanley in 1995, and was acquired by Thomson West in 2001.",
+        "url": "https://www.findlaw.com/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Legal Research",
+        "name": "Justia",
+        "domain": "www.justia.com",
+        "description": "Justia is an American website specializing in legal information retrieval. It was founded in 2003 by Tim Stanley, formerly of FindLaw, and is one of the largest online databases of legal cases. The company is headquartered in Mountain View, California. The website offers free case law, codes, opinion summaries, and other basic legal texts, with paid services for its attorney directory and webhosting.",
+        "url": "https://www.justia.com/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Legal Research",
+        "name": "LexisNexis",
+        "domain": "www.lexisnexis.com",
+        "description": "LexisNexis is an American data analytics company headquartered in New York, New York. Its products are various databases that are accessed through online portals, including portals for computer-assisted legal research (CALR), newspaper search, and consumer information. During the 1970s, LexisNexis began to make legal and journalistic documents more accessible electronically. As of 2006, the company had the world's largest electronic database for legal and public-records–related information. The company is a subsidiary of RELX.",
+        "url": "https://www.lexisnexis.com/"
+    },
+    {
+        "category": "Legal & Law",
+        "subcategory": "Legal Research",
+        "name": "Westlaw",
+        "domain": "www.westlaw.com",
+        "description": "Westlaw is an online legal research service and proprietary database for lawyers and legal professionals available in over 60 countries. Information resources on Westlaw include more than 40,000 databases of case law, state and federal statutes, administrative codes, newspaper and magazine articles, public records, law journals, law reviews, treatises, legal forms and other information resources.",
+        "url": "https://www.westlaw.com/"
+    },
+    {
+        "category": "Maps & Navigation",
+        "subcategory": "Mapping Services",
+        "name": "Mapbox",
+        "domain": "www.mapbox.com",
+        "description": "Mapbox is an American provider of custom online maps for websites and applications such as Foursquare, Lonely Planet, the Financial Times, The Weather Channel, Instacart, and Strava. Since 2010, it has rapidly expanded the niche of custom maps, as a response to the limited choice offered by map providers such as Google Maps.",
+        "url": "https://www.mapbox.com/"
+    },
+    {
+        "category": "Maps & Navigation",
+        "subcategory": "Mapping Services",
+        "name": "OpenStreetMap",
+        "domain": "www.openstreetmap.org",
+        "description": "OpenStreetMap (OSM) is a map database maintained by a community of volunteers via open collaboration. Contributors collect data from surveys, trace from aerial photo imagery or satellite imagery, and import from other freely licensed geodata sources. OpenStreetMap is freely licensed under the Open Database License and is commonly used to make electronic maps, inform turn-by-turn navigation, and assist in humanitarian aid and data visualisation. OpenStreetMap uses its own data model to store geographical features which can then be exported into other GIS file formats. The OpenStreetMap website itself is an online map, geodata search engine, and editor.",
+        "url": "https://www.openstreetmap.org/"
+    },
+    {
+        "category": "Maps & Navigation",
+        "subcategory": "Mapping Services",
+        "name": "Waze",
+        "domain": "www.waze.com",
+        "description": "Waze Mobile Ltd, doing business as Waze (ווייז), formerly FreeMap Israel, is a subsidiary company of Google that provides satellite navigation software on smartphones and other computers that support the Global Positioning System (GPS). In addition to turn-by-turn navigation, it incorporates user-submitted travel times and route details while downloading location-dependent information over a cellular network. Waze describes its application as a community-driven initiative that is free to download and use.",
+        "url": "https://www.waze.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music Information",
+        "name": "AllMusic",
+        "domain": "www.allmusic.com",
+        "description": "AllMusic is an American online music database. It catalogs more than three million album entries and 30 million tracks, as well as information on musicians and bands. Initiated in 1991, the database was first made available on the Internet in 1994. AllMusic has been owned by RhythmOne since 2015.",
+        "url": "https://www.allmusic.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music Information",
+        "name": "Discogs",
+        "domain": "discogs.com",
+        "description": "Discogs is an online database and marketplace for audio recordings, including commercial releases, promotional releases, and bootleg or off-label releases. Database contents are user-generated, and described in The New York Times as \"Wikipedia-like\", and users can purchase vinyl records, CDs, cassette tapes, and other music formats from online sellers. Its specialty and innovation is to distinguish the specific releases of music.",
+        "url": "http://discogs.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music News & Reviews",
+        "name": "Billboard",
+        "domain": "www.billboard.com",
+        "description": "A billboard is a large outdoor advertising structure, typically found in high-traffic areas such as alongside busy roads. Billboards present large advertisements to passing pedestrians and drivers. Typically brands use billboards to build their brands or to push for their new products.",
+        "url": "https://www.billboard.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music News & Reviews",
+        "name": "NME",
+        "domain": "www.nme.com",
+        "description": "New Musical Express (NME) is a British music, film, gaming and culture website, bimonthly magazine, and brand. Founded as a newspaper in 1952, with the publication being referred to as a \"rock inkie\", the NME would become a magazine that ended up as a free publication as well as a webzine, and the brand has also been used for their NME Awards show, the NME Tours and the former NME Radio station.",
+        "url": "https://www.nme.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music News & Reviews",
+        "name": "Pitchfork",
+        "domain": "pitchfork.com",
+        "description": "A pitchfork or hay fork is an agricultural tool used to pitch loose material, such as hay, straw, manure, or leaves. It has a long handle and usually two to five thin tines designed to efficiently move such materials.",
+        "url": "https://pitchfork.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music News & Reviews",
+        "name": "Rolling Stone",
+        "domain": "www.rollingstone.com",
+        "description": "Rolling Stone is an American monthly magazine that focuses on music, politics, and popular culture. It was founded in San Francisco, California, in 1967 by Jann Wenner and the music critic Ralph J. Gleason.",
+        "url": "https://www.rollingstone.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music Streaming",
+        "name": "Apple Music",
+        "domain": "music.apple.com",
+        "description": "Apple Music is an audio and video streaming service developed by Apple. Users can select music to stream to their device on-demand, or listen to existing playlists. The service also includes the sister internet radio stations Apple Music 1, Apple Music Hits, Apple Music Country, Apple Música Uno, Apple Music Club, and Apple Music Chill which are broadcast live to over 200 countries 24 hours a day. The service was announced on June 8, 2015, and launched on June 30, 2015. New subscribers get a one-month free or six months free trial with the purchase of select products before the service requires a monthly subscription.",
+        "url": "https://music.apple.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music Streaming",
+        "name": "Bandcamp",
+        "domain": "bandcamp.com",
+        "description": "Bandcamp is an American online music distribution platform founded in 2008 by Oddpost co-founder Ethan Diamond and programmers Shawn Grunberger, Joe Holt and Neal Tucker, with an office and record store in Oakland, California. It was acquired by Epic Games in March 2022 and sold to the music-licensing company Songtradr in October 2023; about half of Bandcamp staff did not receive offers to continue under the new owner.",
+        "url": "https://bandcamp.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music Streaming",
+        "name": "SoundCloud",
+        "domain": "soundcloud.com",
+        "description": "SoundCloud is a German audio streaming service owned and operated by SoundCloud Global Limited & Co. KG. The service allows its users to upload, promote, and share audio. Founded in 2007 by Alexander Ljung and Eric Wahlforss, SoundCloud is one of the largest music streaming services in the world and is available in 190 countries and territories. The service has upwards of 76 million active monthly users and over 200 million audio tracks as of November 2021. SoundCloud offers both free and paid memberships on the platform, available for mobile, desktop and Xbox devices. SoundCloud has evolved from a traditional online streaming platform to an entertainment company.",
+        "url": "https://soundcloud.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music Streaming",
+        "name": "Spotify",
+        "domain": "open.spotify.com",
+        "description": "Spotify is a Swedish audio streaming and media service provider founded on 23 April 2006 by Daniel Ek and Martin Lorentzon. As of June 2025, it is one of the largest providers of music streaming services, with over 696 million monthly active users comprising 276 million paying subscribers. Spotify is listed on the New York Stock Exchange in the form of American depositary receipts.",
+        "url": "https://open.spotify.com/"
+    },
+    {
+        "category": "Music",
+        "subcategory": "Music Streaming",
+        "name": "YouTube Music",
+        "domain": "music.youtube.com",
+        "description": "YouTube Music is a music streaming service developed by the American video platform YouTube, a subsidiary of Google. The service is designed with an interface that allows users to simultaneously explore music audios and music videos from YouTube-based genres, playlists and recommendations. On December 1, 2020, YouTube Music replaced Google Play Music as Google's primary brand for music streaming. In April 2023, the service expanded its offerings to include support for podcasts shortly before Google Podcasts was shut down.",
+        "url": "https://music.youtube.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "Al Jazeera",
+        "domain": "www.aljazeera.com",
+        "description": "Al Jazeera Media Network is a private-media conglomerate headquartered in Wadi Al Sail, Doha, funded in part by the government of Qatar. The network's flagship channels include Al Jazeera Arabic and Al Jazeera English, which provide coverage of regional and international news, along with analysis, documentaries, and talk shows. In addition to its television channels, Al Jazeera has expanded its digital presence with platforms such as AJ+, catering to younger audiences with formats and content tailored for online consumption. Al Jazeera broadcasts in over 150 countries and territories, and has a large global audience of over 430 million people.",
+        "url": "https://www.aljazeera.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "Associated Press",
+        "domain": "apnews.com",
+        "description": "The Associated Press (AP) is an American not-for-profit news agency headquartered in New York City. Founded in 1846, it operates as a cooperative, unincorporated association, and produces news reports that are distributed to its members, major U.S. daily newspapers and radio and television broadcasters. Since the Pulitzer Prize was established in 1917, the AP has earned 59 of them, including 36 for photography. The AP distributes its widely used AP Stylebook, its AP polls tracking NCAA sports, and its election polls and results during U.S. elections. It sponsors the National Football League's annual awards.",
+        "url": "https://apnews.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "BBC News",
+        "domain": "www.bbc.com",
+        "description": "BBC News is an operational business division of the British Broadcasting Corporation (BBC) responsible for the gathering and broadcasting of news and current affairs in the UK and around the world. The department is the world's largest broadcast news organisation and generates about 120 hours of radio and television output each day, as well as online news coverage. The service has over 5,500 journalists working across its output including in 50 foreign news bureaus where more than 250 foreign correspondents are stationed. Deborah Turness has been the CEO of news and current affairs since September 2022.",
+        "url": "https://www.bbc.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "CNN",
+        "domain": "www.cnn.com",
+        "description": "Cable News Network (CNN) is an American multinational news media company and the flagship namesake property of CNN Worldwide, a division of Warner Bros. Discovery (WBD). Founded on June 1, 1980, by American media proprietor Ted Turner and Reese Schonfeld as a 24-hour cable news channel and headquartered in Atlanta, Georgia, CNN is the first television channel to provide 24-hour news coverage and the first all-news television channel in the United States.",
+        "url": "https://www.cnn.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "NPR",
+        "domain": "www.npr.org",
+        "description": "National Public Radio (NPR) is an American public broadcasting organization headquartered in Washington, D.C., with its NPR West headquarters in Culver City, California. It serves as a national syndicator to a network of more than 1,000 public radio stations in the United States.",
+        "url": "https://www.npr.org/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "The Guardian",
+        "domain": "www.theguardian.com",
+        "description": "The Guardian is a British daily newspaper. It was founded in Manchester in 1821 as The Manchester Guardian and changed its name in 1959, followed by a move to London. Along with its sister paper, The Guardian Weekly, The Guardian is part of the Guardian Media Group, owned by the Scott Trust Limited. The trust was created in 1936 to \"secure the financial and editorial independence of The Guardian in perpetuity and to safeguard the journalistic freedom and liberal values of The Guardian free from commercial or political interference\". The trust was converted into a limited company in 2008, with a constitution written so as to maintain for The Guardian the same protections as were built into the structure of the Scott Trust by its creators. Profits are reinvested in its journalism rather than distributed to owners or shareholders. It is considered a newspaper of record in the UK.",
+        "url": "https://www.theguardian.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "The New York Times",
+        "domain": "www.nytimes.com",
+        "description": "The New York Times (NYT) is a newspaper based in New York City. The New York Times covers domestic, national, and international news, and publishes opinion pieces and reviews. As one of the longest-running newspapers in the United States, the Times serves as one of the country's newspapers of record. As of August 2025, The New York Times had 11.88 million total and 11.3 million online subscribers, both by significant margins the highest numbers for any newspaper in the United States; the total also included 580,000 print subscribers. The New York Times is published by the New York Times Company; since 1896, the company has been chaired by the Ochs-Sulzberger family, whose current chairman and the paper's publisher is A. G. Sulzberger. The Times is headquartered at The New York Times Building in Midtown Manhattan.",
+        "url": "https://www.nytimes.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "The Telegraph",
+        "domain": "www.telegraph.co.uk",
+        "description": " The Telegraph, Daily Telegraph, Sunday Telegraph and other variant names are often names for newspapers. Newspapers with these titles include:",
+        "url": "https://www.telegraph.co.uk/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "The Times",
+        "domain": "www.thetimes.com",
+        "description": "The Times is a British daily national newspaper based in London. It began in 1785 under the title The Daily Universal Register, adopting its modern name on 1 January 1788. The Times and its sister paper The Sunday Times, are published by Times Media, since 1981 a subsidiary of News UK, in turn wholly owned by News Corp. The Times and The Sunday Times were founded independently and have had common ownership only since 1966. It is considered a newspaper of record in the UK.",
+        "url": "https://www.thetimes.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "International News",
+        "name": "The Washington Post",
+        "domain": "www.washingtonpost.com",
+        "description": "The Washington Post is an American daily newspaper published in Washington, D.C., the national capital. It is the most widely circulated newspaper in the Washington metropolitan area and has a national audience. In 2023, the Post had 130,000 print subscribers and 2.5 million digital subscribers, both of which were the third-largest among American newspapers after The New York Times and The Wall Street Journal. In 2025, the number of print subscribers had declined to below 100,000 for the first time in 55 years.",
+        "url": "https://www.washingtonpost.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "Investigative Journalism",
+        "name": "BuzzFeed News",
+        "domain": "www.buzzfeednews.com",
+        "description": "BuzzFeed News was an American news website published by BuzzFeed beginning in 2011. It ceased posting new hard news content in May 2023. It published a number of high-profile scoops, including the Steele dossier, for which it was strongly criticized, and the FinCEN Files. It won the George Polk Award, The Sidney Award, the National Magazine Award, the National Press Foundation award, and the Pulitzer Prize for International Reporting.",
+        "url": "https://www.buzzfeednews.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "Investigative Journalism",
+        "name": "ProPublica",
+        "domain": "www.propublica.org",
+        "description": "ProPublica, Inc., is a nonprofit investigative journalism organization based in New York City. ProPublica's investigations are conducted by its staff of full-time reporters, and the resulting stories are distributed to news partners for publication or broadcast. In some cases, reporters from both ProPublica and its partners work together on a story. ProPublica has partnered with more than 90 different news organizations and has won several Pulitzer Prizes.",
+        "url": "https://www.propublica.org/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "Investigative Journalism",
+        "name": "The Intercept",
+        "domain": "theintercept.com",
+        "description": "The Intercept is an American progressive or left-wing nonprofit news organization that publishes articles and podcasts online. The Intercept has published in English since its founding in 2014, and in Portuguese since the 2016 launch of the Brazilian edition staffed by a local team of Brazilian journalists.",
+        "url": "https://theintercept.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "News Aggregators",
+        "name": "Flipboard",
+        "domain": "flipboard.com",
+        "description": "Flipboard is a news aggregator and social network aggregation company based in Palo Alto, California, with offices in New York, Vancouver, and Beijing. Its software, also known as Flipboard, was first released in July 2010. It aggregates content from social media, news feeds, photo sharing sites, and other websites, presents it in magazine format, and allows users to \"flip\" through the articles, images, and videos being shared. Readers can also save stories into Flipboard magazines. As of March 2016 the company claims there have been 28 million magazines created by users on Flipboard. The service can be accessed via web browser, or by a Flipboard application for Microsoft Windows and macOS, and via mobile apps for iOS and Android. The client software is available at no charge and is localized in 21 languages.",
+        "url": "https://flipboard.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "News Aggregators",
+        "name": "Google News",
+        "domain": "news.google.com",
+        "description": "Google News is a news aggregator service developed by Google. It presents a continuous flow of links to articles organized from thousands of publishers and magazines.",
+        "url": "https://news.google.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "News Aggregators",
+        "name": "MSN News",
+        "domain": "www.msn.cn",
+        "description": "MSN is a web portal and related collection of Internet services and apps provided by Microsoft. The main home page provides news, weather, sports, finance and other content curated from hundreds of different sources that Microsoft has partnered with. MSN is based in the United States and offers international versions of its portal for dozens of countries around the world. Its dedicated app is currently available for iOS and Android systems.",
+        "url": "https://www.msn.cn/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "News Aggregators",
+        "name": "Medium",
+        "domain": "medium.com",
+        "description": "Online publishing platform featuring articles, essays, and stories from writers and publications across diverse topics.",
+        "url": "https://medium.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "News Aggregators",
+        "name": "Yahoo News",
+        "domain": "news.yahoo.com",
+        "description": "Yahoo News is a news website that originated as an internet-based news aggregator by Yahoo.",
+        "url": "https://news.yahoo.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "Political Analysis",
+        "name": "Politico",
+        "domain": "www.politico.com",
+        "description": "Politico, known originally as The Politico, is an American political digital newspaper company founded by American banker and media executive Robert Allbritton in 2007. It covers politics and policy in the United States and internationally, with publications dedicated to politics in the U.S., European Union, United Kingdom, and Canada, among others. Primarily providing distributed news, analysis and opinion online, it also produces printed newspapers, radio, and podcasts. Its coverage focuses on topics such as the federal government, lobbying and the media.",
+        "url": "https://www.politico.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "Political Analysis",
+        "name": "RealClearPolitics",
+        "domain": "www.realclearpolitics.com",
+        "description": "RealClearPolitics (RCP) is an American conservative political news website and polling data aggregator. It was founded in 2000 by former options trader John McIntyre and former advertising agency account executive Tom Bevan. It features selected political news stories and op-eds from various news publications in addition to commentary and original content from its own contributors. RCP receives its most traffic during election season and is known for its aggregation of polling data.",
+        "url": "https://www.realclearpolitics.com/"
+    },
+    {
+        "category": "News & Media",
+        "subcategory": "Political Analysis",
+        "name": "The Hill",
+        "domain": "thehill.com",
+        "description": "The Hill most frequently refers to Capitol Hill, Washington, D.C., and entities named after it, including:United States Congress, by metonymy The Hill (newspaper), a U.S. political newspaper and digital news channel named after the metonym",
+        "url": "https://thehill.com/"
+    },
+    {
+        "category": "Non-Profit & Humanitarian",
+        "subcategory": "International Organizations",
+        "name": "Doctors Without Borders",
+        "domain": "msf.org",
+        "description": "Médecins Sans Frontières, sometimes known as Doctors Without Borders, is a charity that provides humanitarian medical care. It is a non-governmental organisation (NGO) of French origin known for its projects in conflict zones and in countries affected by endemic diseases. The organisation provides care for diabetes, drug-resistant infections, HIV/AIDS, hepatitis C, tropical and neglected diseases, tuberculosis, vaccines and COVID-19. In 2019, the charity was active in 70 countries with over 35,000 personnel; mostly local doctors, nurses and other medical professionals, logistical experts, water and sanitation engineers, and administrators. Private donors provide about 90% of the organisation's funding, while corporate donations provide the rest, giving MSF an annual budget of approximately US$1.63 billion.",
+        "url": "https://msf.org/"
+    },
+    {
+        "category": "Non-Profit & Humanitarian",
+        "subcategory": "International Organizations",
+        "name": "Oxfam",
+        "domain": "www.oxfam.org",
+        "description": "Oxfam is a British-founded confederation of 21 independent non-governmental organizations (NGOs), focusing on the alleviation of global poverty, founded in 1942 and led by Oxfam International. It began as the Oxford Committee for Famine Relief in Oxford, UK, in 1942, to alleviate World War Two related hunger and continued in the aftermath of the war. Oxfam has an international presence with operations in 79 countries and 21 members in the Oxfam Confederation in Australia, Asia, Europe, the Middle East, North and Latin America and the Caribbean.",
+        "url": "https://www.oxfam.org/"
+    },
+    {
+        "category": "Non-Profit & Humanitarian",
+        "subcategory": "International Organizations",
+        "name": "Red Cross",
+        "domain": "www.redcross.org",
+        "description": "The organized International Red Cross and Red Crescent Movement is a humanitarian movement with approximately 16 million volunteers, members, and staff worldwide. It was founded to protect human life and health, to ensure respect for all human beings, and to prevent and alleviate human suffering.",
+        "url": "https://www.redcross.org/"
+    },
+    {
+        "category": "Non-Profit & Humanitarian",
+        "subcategory": "International Organizations",
+        "name": "UNICEF",
+        "domain": "www.unicef.org",
+        "description": "UNICEF, originally the United Nations International Children's Emergency Fund, officially  United Nations Children's Fund since 1953, is an agency of the United Nations responsible for providing humanitarian and developmental aid to children worldwide. The organization is one of the most widely known and visible social welfare entities globally, operating in 192 countries and territories. UNICEF's activities include providing immunizations and disease prevention, administering treatment for children and mothers with HIV, enhancing childhood and maternal nutrition, improving sanitation, promoting education, and providing emergency relief in response to disasters.",
+        "url": "https://www.unicef.org/"
+    },
+    {
+        "category": "Non-Profit & Humanitarian",
+        "subcategory": "International Organizations",
+        "name": "United Nations",
+        "domain": "data.un.org",
+        "description": "The United Nations (UN) is a global intergovernmental organization established by the signing of the UN Charter on 26 June 1945 with the articulated mission of maintaining international peace and security, to develop friendly relations among states, to promote international cooperation, and to serve as a centre for harmonizing the actions of states in achieving those goals.",
+        "url": "https://data.un.org/"
+    },
+    {
+        "category": "Parenting & Family",
+        "subcategory": "Parenting Resources",
+        "name": "BabyCenter",
+        "domain": "www.babycenter.com",
+        "description": "BabyCenter is an online media company based in San Francisco, New York City, Chicago, and Los Angeles that provides information on conception, pregnancy, birth, and early childhood development for parents and expecting parents. BabyCenter operates 8 country and region specific properties including websites, apps, emails, print publications, and an online community where parents can connect on a variety of topics. The visitors of website and the users of the app can sign up for free weekly email newsletters that guide them through pregnancy and their child's development.",
+        "url": "https://www.babycenter.com/"
+    },
+    {
+        "category": "Parenting & Family",
+        "subcategory": "Parenting Resources",
+        "name": "Parents",
+        "domain": "www.parents.com",
+        "description": "A parent is either the progenitor of a child or, in humans, it can refer to a caregiver or legal guardian, generally called an adoptive parent or step-parent. Parents who are progenitors are first-degree relatives and have 50% genetic meet. A female can also become a parent through surrogacy. Some parents may be adoptive parents, who nurture and raise an offspring, but are not related to the child. Orphans without adoptive parents can be raised by their grandparents or other family members.",
+        "url": "https://www.parents.com/"
+    },
+    {
+        "category": "Parenting & Family",
+        "subcategory": "Parenting Resources",
+        "name": "The Bump",
+        "domain": "thebump.com",
+        "description": "Pregnancy and parenting website with tools, articles, and baby product registry.",
+        "url": "https://thebump.com/"
+    },
+    {
+        "category": "Patents & Intellectual Property",
+        "subcategory": "Patent Databases",
+        "name": "Espacenet",
+        "domain": "worldwide.espacenet.com",
+        "description": " Espacenet is a free online service for searching patents and patent applications. Espacenet was developed by the European Patent Office (EPO) together with the member states of the European Patent Organisation. Most member states have an Espacenet service in their national language, and access to the EPO's worldwide database, most of which is in English. In 2022, the Espacenet worldwide service claimed to have records on more than 140 million patent publications.",
+        "url": "https://worldwide.espacenet.com/"
+    },
+    {
+        "category": "Patents & Intellectual Property",
+        "subcategory": "Patent Databases",
+        "name": "European Patent Office",
+        "domain": "www.epo.org",
+        "description": "The European Patent Office (EPO) is one of the two organs of the European Patent Organisation (EPOrg), the other being the Administrative Council. The EPO acts as executive body for the organisation while the Administrative Council acts as its supervisory body as well as, to a limited extent, its legislative body. The actual legislative power to revise the European Patent Convention lies with the Contracting States themselves when meeting at a Conference of the Contracting States.",
+        "url": "https://www.epo.org/"
+    },
+    {
+        "category": "Patents & Intellectual Property",
+        "subcategory": "Patent Databases",
+        "name": "Google Patents",
+        "domain": "patents.google.com",
+        "description": "Google Patents is a search engine from Google that indexes patents and patent applications.",
+        "url": "https://patents.google.com/"
+    },
+    {
+        "category": "Patents & Intellectual Property",
+        "subcategory": "Patent Databases",
+        "name": "USPTO",
+        "domain": "www.uspto.gov",
+        "description": "The United States Patent and Trademark Office (USPTO) is an agency in the U.S. Department of Commerce that serves as the national patent office and trademark registration authority for the United States. The USPTO's headquarters are in Alexandria, Virginia, after a 2005 move from the Crystal City area of neighboring Arlington, Virginia.",
+        "url": "https://www.uspto.gov/"
+    },
+    {
+        "category": "Patents & Intellectual Property",
+        "subcategory": "Patent Databases",
+        "name": "WIPO",
+        "domain": "www.wipo.int",
+        "description": "The World Intellectual Property Organization is one of the 15 specialized agencies of the United Nations (UN). Pursuant to the 1967 Convention Establishing the World Intellectual Property Organization, WIPO was created to promote and protect intellectual property (IP) across the world by cooperating with countries as well as international organizations. It began operations on 26 April 1970 when the convention entered into force. The current Director General is Singaporean Daren Tang, former head of the Intellectual Property Office of Singapore, who began his term on 1 October 2020.",
+        "url": "https://www.wipo.int/"
+    },
+    {
+        "category": "Photography",
+        "subcategory": "Photography Communities",
+        "name": "500px",
+        "domain": "500px.com",
+        "description": "500px is a global online photo-sharing platform that is a subsidiary of Visual China Group. It is based in Toronto, Ontario, Canada. It was co-founded by Oleg Gutsol and Evgeny Tchebotarev on October 31, 2009.",
+        "url": "https://500px.com/"
+    },
+    {
+        "category": "Photography",
+        "subcategory": "Photography Communities",
+        "name": "Flickr",
+        "domain": "flickr.com",
+        "description": "Flickr is an image and video hosting service, as well as an online community, founded in Canada and headquartered in the United States. It was created by Ludicorp in 2004 and was for a time a common way for amateur and professional photographers to host high-resolution photos. Flickr was owned by Yahoo! from 2005 and has been owned by SmugMug since 2018.",
+        "url": "https://flickr.com/"
+    },
+    {
+        "category": "Photography",
+        "subcategory": "Photography Communities",
+        "name": "Getty Images",
+        "domain": "www.gettyimages.com",
+        "description": "Getty Images Holdings, Inc. is a visual media company and supplier of stock images, editorial photography, video, and music for business and consumers, with a library of over 477 million assets. It targets three markets—creative professionals, the media, and corporate.",
+        "url": "https://www.gettyimages.com/"
+    },
+    {
+        "category": "Photography",
+        "subcategory": "Photography Communities",
+        "name": "Pexels",
+        "domain": "www.pexels.com",
+        "description": "Pexels is a provider of stock photography and stock footage. It was founded in Germany in 2014 and maintains a library with over 3.2 million free stock photos and videos.",
+        "url": "https://www.pexels.com/"
+    },
+    {
+        "category": "Photography",
+        "subcategory": "Photography Communities",
+        "name": "Unsplash",
+        "domain": "unsplash.com",
+        "description": "Unsplash is a website dedicated to proprietary stock photography. Since 2021, it has been owned by Getty Images. The website claims over 330,000 contributing photographers and generates more than 13 billion photo impressions per month on their growing library of over 5 million photos. Unsplash has been cited as one of the world's leading photography websites by Forbes, Design Hub, CNET, Medium and The Next Web.",
+        "url": "https://unsplash.com/"
+    },
+    {
+        "category": "Photography",
+        "subcategory": "Photography Resources",
+        "name": "Digital Photography Review",
+        "domain": "dpreview.com",
+        "description": "Digital Photography Review, also known as DPReview, is a website about digital cameras and digital photography, established in November 1998. The website provides comprehensive reviews of digital cameras, lenses and accessories, buying guides, user reviews, and forums for individual cameras, as well as general photography forums. The website also has a database with information about individual digital cameras, lenses, printers and imaging applications. Originally based in London, Digital Photography Review and most of its team relocated to Seattle, Washington, in 2010. It was owned by Amazon from 2007 to 2023.",
+        "url": "https://dpreview.com/"
+    },
+    {
+        "category": "Photography",
+        "subcategory": "Photography Resources",
+        "name": "PetaPixel",
+        "domain": "petapixel.com",
+        "description": "PetaPixel is a website dedicated to digital photography and cameras, including blog posts, news, guides and reviews. Additionally, they have interviewed award-winning photographers such as Camille Lepage, with that work being referenced by broader media organizations. It was founded in May 2009.",
+        "url": "https://petapixel.com/"
+    },
+    {
+        "category": "Real Estate & Housing",
+        "subcategory": "Real Estate Listings",
+        "name": "Apartments.com",
+        "domain": "www.apartments.com",
+        "description": "CoStar Group, Inc. is an American provider of information, analytics, and marketing services to the commercial property industry in North America and Europe. Founded in 1987 by Andrew C. Florance and based in Arlington, Virginia, the company operates the CoStar online database and news website and several online marketplaces, including Apartments.com and Homes.com.",
+        "url": "https://www.apartments.com/"
+    },
+    {
+        "category": "Real Estate & Housing",
+        "subcategory": "Real Estate Listings",
+        "name": "Redfin",
+        "domain": "www.redfin.com",
+        "description": "Redfin, a subsidiary of Rocket Companies, is a real estate brokerage and technology company that operates an online platform and provides brokerage services for buying, selling, and renting homes. It was founded in 2004.",
+        "url": "https://www.redfin.com/"
+    },
+    {
+        "category": "Real Estate & Housing",
+        "subcategory": "Real Estate Listings",
+        "name": "Rightmove",
+        "domain": "www.rightmove.co.uk",
+        "description": "Rightmove plc is a British company which runs rightmove.co.uk and the rightmove app. It is the UK's largest online real estate property portal. Rightmove is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+        "url": "https://www.rightmove.co.uk/"
+    },
+    {
+        "category": "Real Estate & Housing",
+        "subcategory": "Real Estate Listings",
+        "name": "Trulia",
+        "domain": "www.trulia.com",
+        "description": "Trulia is an American online real estate marketplace which is a subsidiary of Zillow. It facilitates buyers and renters to find homes and neighborhoods across the United States through recommendations, local insights, and map overlays that offer details on commute, schools, churches and nearby businesses.",
+        "url": "https://www.trulia.com/"
+    },
+    {
+        "category": "Real Estate & Housing",
+        "subcategory": "Real Estate Listings",
+        "name": "Zillow",
+        "domain": "www.zillow.com",
+        "description": "Zillow Group, Inc., or simply Zillow, is an American tech real-estate marketplace company that was founded in 2006 by co-executive chairmen Rich Barton and Lloyd Frink, former Microsoft executives and founders of Microsoft spin-off Expedia; Spencer Rascoff, a co-founder of Hotwire.com; David Beitel, Zillow's current chief technology officer; and Kristin Acker, Zillow's current technology leadership advisor.",
+        "url": "https://www.zillow.com/"
+    },
+    {
+        "category": "Real Estate & Housing",
+        "subcategory": "Real Estate Listings",
+        "name": "Zoopla",
+        "domain": "www.zoopla.co.uk",
+        "description": "Houseful Limited is a British residential property software, data, and insight company based in London, England, owned by Silver Lake Partners.",
+        "url": "https://www.zoopla.co.uk/"
+    },
+    {
+        "category": "Reference & Knowledge",
+        "subcategory": "Dictionaries & Thesaurus",
+        "name": "Dictionary.com",
+        "domain": "www.dictionary.com",
+        "description": "Dictionary.com is an online dictionary whose domain was first registered on May 14, 1995. The primary content on Dictionary.com is a proprietary dictionary based on the Random House Unabridged Dictionary, with editors for the site providing new and updated definitions. Supplementary content comes from the Collins English Dictionary, American Heritage Dictionary and others. It is owned by IXL Learning.",
+        "url": "https://www.dictionary.com/"
+    },
+    {
+        "category": "Reference & Knowledge",
+        "subcategory": "Dictionaries & Thesaurus",
+        "name": "Merriam-Webster",
+        "domain": "www.merriam-webster.com",
+        "description": "Merriam-Webster, Incorporated is an American company that publishes reference books and is mostly known for its dictionaries. It is the oldest dictionary publisher in the United States.",
+        "url": "https://www.merriam-webster.com/"
+    },
+    {
+        "category": "Reference & Knowledge",
+        "subcategory": "Dictionaries & Thesaurus",
+        "name": "Oxford English Dictionary",
+        "domain": "www.oed.com",
+        "description": "The Oxford English Dictionary (OED) is the principal historical dictionary of the English language, published by Oxford University Press (OUP), a University of Oxford publishing house. The dictionary, which began publication in 1884, traces the historical development of the English language, providing a comprehensive resource to scholars and academic researchers, and provides ongoing descriptions of English language usage in its variations around the world.",
+        "url": "https://www.oed.com/"
+    },
+    {
+        "category": "Reference & Knowledge",
+        "subcategory": "Dictionaries & Thesaurus",
+        "name": "Thesaurus.com",
+        "domain": "www.thesaurus.com",
+        "description": "Reference.com is an online encyclopedia that organizes content that uses a question-and-answer format. Articles are organized into hierarchical categories.",
+        "url": "https://www.thesaurus.com/"
+    },
+    {
+        "category": "Reference & Knowledge",
+        "subcategory": "Encyclopedias",
+        "name": "Encyclopedia.com",
+        "domain": "www.encyclopedia.com",
+        "description": "Encyclopedia.com is an online encyclopedia. It aggregates information, images, and videos from other published dictionaries, encyclopedias, and reference works.",
+        "url": "https://www.encyclopedia.com/"
+    },
+    {
+        "category": "Reference & Knowledge",
+        "subcategory": "Encyclopedias",
+        "name": "Wikipedia",
+        "domain": "en.wikipedia.org",
+        "description": "Wikipedia is a free online encyclopedia written and maintained by a community of volunteers, known as Wikipedians, through open collaboration and the wiki software MediaWiki. Founded by Jimmy Wales and Larry Sanger in 2001, Wikipedia has been hosted since 2003 by the Wikimedia Foundation, an American nonprofit organization funded mainly by donations from readers. Wikipedia is the largest and most-read reference work in history.",
+        "url": "https://en.wikipedia.org/"
+    },
+    {
+        "category": "Reference & Knowledge",
+        "subcategory": "Q&A Communities",
+        "name": "Quora",
+        "domain": "www.quora.com",
+        "description": "Quora is an American social question-and-answer website and online knowledge market headquartered in Mountain View, California. It was founded on June 25, 2009, and made available to the public on June 21, 2010. Users can post questions, answer questions, and comment on answers that have been submitted by other users. As of 2020, the website was visited by 300 million users a month.",
+        "url": "https://www.quora.com/"
+    },
+    {
+        "category": "Religion & Spirituality",
+        "subcategory": "Religious Texts & Resources",
+        "name": "Bible Gateway",
+        "domain": "www.biblegateway.com",
+        "description": "BibleGateway is an evangelical Christian website designed to allow easy reading, listening, studying, searching, and sharing of the Bible in many different versions and translations, including English, French, Spanish, and other languages. Its mission statement is \"To honor Christ by equipping people to read and understand the Bible, wherever they are\". The website is free to use, but also offers Bible Gateway Plus, a membership program with enhanced services. It is currently owned by Zondervan.",
+        "url": "https://www.biblegateway.com/"
+    },
+    {
+        "category": "Religion & Spirituality",
+        "subcategory": "Religious Texts & Resources",
+        "name": "Chabad",
+        "domain": "chabad.org",
+        "description": "Chabad, also known as Lubavitch, Habad and Chabad-Lubavitch, is a dynasty in Hasidic Judaism. Belonging to the Haredi (ultra-Orthodox) branch of Orthodox Judaism, it is one of the world's best-known Hasidic movements, as well as one of the largest Jewish religious organizations. Unlike most Haredi groups, which are self-segregating, Chabad mainly operates in the wider world and caters to nonobservant Jews.",
+        "url": "https://chabad.org/"
+    },
+    {
+        "category": "Religion & Spirituality",
+        "subcategory": "Religious Texts & Resources",
+        "name": "Quran",
+        "domain": "quran.com",
+        "description": "The Quran, also romanized Qur'an or Koran, is the central religious text of Islam, believed by Muslims to be a revelation directly from God (Allāh). It is organized in 114 chapters which consist of individual verses. Besides its religious significance, it is widely regarded as the finest work in Arabic literature, and has significantly influenced the Arabic language. It is the object of a modern field of academic research known as Quranic studies.",
+        "url": "https://quran.com/"
+    },
+    {
+        "category": "Religion & Spirituality",
+        "subcategory": "Religious Texts & Resources",
+        "name": "Vatican",
+        "domain": "www.vatican.va",
+        "description": "Official website of the Holy See with papal documents and Catholic Church information.",
+        "url": "https://www.vatican.va/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "Environment",
+        "name": "EPA",
+        "domain": "www.epa.gov",
+        "description": "The Environmental Protection Agency (EPA) is an independent agency of the United States government tasked with environmental protection matters. President Richard Nixon proposed the establishment of EPA on July 9, 1970; it began operation on December 2, 1970, after Nixon signed an executive order. The order establishing the EPA was ratified by committee hearings in the House and Senate.",
+        "url": "https://www.epa.gov/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "Environment",
+        "name": "Greenpeace",
+        "domain": "www.greenpeace.org",
+        "description": "Greenpeace is an independent global campaigning network, founded in Canada in 1971 by a group of environmental activists. Greenpeace states its goal is to \"ensure the ability of the Earth to nurture life in all its diversity\", and focuses its campaigning on worldwide issues such as climate change, deforestation, overfishing, commercial whaling, genetic engineering, anti-war, and anti-nuclear issues. It uses direct action, advocacy, research, and ecotage to achieve its goals. The network comprises 26 independent national/regional organisations in over 55 countries across Europe, the Americas, Africa, Asia, Australia and the Pacific, as well as a coordinating body, Greenpeace International, based in Amsterdam, Netherlands.",
+        "url": "https://www.greenpeace.org/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "Environment",
+        "name": "National Geographic",
+        "domain": "www.nationalgeographic.com",
+        "description": "National Geographic is an American monthly magazine published by National Geographic Partners. The magazine was founded in 1888 as a scholarly journal, nine months after the establishment of the society, but is now a popular magazine. In 1905, it began including pictures, a style for which it became well known. Its first color photos appeared in the 1910s. During the Cold War, the magazine committed itself to present a balanced view of the physical and human geography of countries beyond the Iron Curtain. Later, the magazine became outspoken on environmental issues.",
+        "url": "https://www.nationalgeographic.com/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "Environment",
+        "name": "Smithsonian Magazine",
+        "domain": "www.smithsonianmag.com",
+        "description": "Smithsonian is a magazine covering science, history, art, popular culture and innovation. The first issue was published in 1970.",
+        "url": "https://www.smithsonianmag.com/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "General Science",
+        "name": "Live Science",
+        "domain": "www.livescience.com",
+        "description": "Live Science is a science news website. The publication features stories on a wide range of topics, including space, animals, health, archaeology, human behavior, and planet Earth. It also includes a reference section with links to other websites. Its stated mission is to inform and entertain readers about science and the world around them.",
+        "url": "https://www.livescience.com/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "General Science",
+        "name": "New Scientist",
+        "domain": "www.newscientist.com",
+        "description": "New Scientist is a popular science magazine covering all aspects of science and technology. Based in London, it publishes weekly English-language editions in the United Kingdom, the United States and Australia. An editorially separate organisation publishes a monthly Dutch-language edition. First published on 22 November 1956, New Scientist has been available in online form since 1996.",
+        "url": "https://www.newscientist.com/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "General Science",
+        "name": "Popular Science",
+        "domain": "www.popsci.com",
+        "description": "Popular Science is an American popular science website, covering science and technology topics geared toward general readers. Popular Science has won over 58 awards, including the American Society of Magazine Editors awards for its journalistic excellence in 2003, 2004, and 2019. Its print magazine, which ran from 1872 to 2020, was translated into over 30 languages and distributed to at least 45 countries. In 2021, Popular Science switched to an all-digital format and abandoned the magazine format in 2023.",
+        "url": "https://www.popsci.com/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "General Science",
+        "name": "Science Magazine",
+        "domain": "www.science.org",
+        "description": "Science is the peer-reviewed academic journal of the American Association for the Advancement of Science (AAAS) and one of the world's top academic journals. It was first published in 1880, is currently circulated weekly and has a subscriber base of around 130,000. Because institutional subscriptions and online access serve a larger audience, its estimated readership is over 400,000 people.",
+        "url": "https://www.science.org/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "General Science",
+        "name": "Scientific American",
+        "domain": "www.scientificamerican.com",
+        "description": "Scientific American, informally abbreviated SciAm or sometimes SA, is an American popular science magazine. Many scientists, including Albert Einstein and Nikola Tesla, have contributed articles to it, with more than 150 Nobel Prize-winners having been featured since its inception.",
+        "url": "https://www.scientificamerican.com/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "Space & Astronomy",
+        "name": "ESA",
+        "domain": "www.esa.int",
+        "description": "The European Space Agency (ESA) is a 23-member international organisation devoted to space exploration. It has its headquarters in Paris and a staff of around 2,547 people globally as of 2023. ESA was founded in 1975 in the context of European integration. Its 2025 annual budget was €7.7 billion.",
+        "url": "https://www.esa.int/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "Space & Astronomy",
+        "name": "NASA",
+        "domain": "www.nasa.gov",
+        "description": "The National Aeronautics and Space Administration is an independent agency of the US federal government responsible for the United States' civil space program and for research in aeronautics and space exploration. Headquartered in Washington, D.C., NASA operates ten field centers across the United States and is organized into mission directorates for Science, Space Operations, Exploration Systems Development, Space Technology, Aeronautics Research, and Mission Support. Established in 1958, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the American space development effort a distinct civilian orientation, emphasizing peaceful applications in space science. It has since led most of America's space exploration programs, including Project Mercury, Project Gemini, the 1968–1972 Apollo program missions, the Skylab space station, and the Space Shuttle.",
+        "url": "https://www.nasa.gov/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "Space & Astronomy",
+        "name": "Sky & Telescope",
+        "domain": "skyandtelescope.org",
+        "description": "Sky & Telescope (S&T) is a monthly magazine covering all aspects of amateur and professional astronomy, including what to see in the sky tonight and new findings in astronomy. Other topics covered include:observing guides for planets, galaxies, star clusters, and other objects visible in the night sky reviews of telescopes and other astronomical equipment, books, and software events in the amateur astronomy community amateur telescope making astrophotography",
+        "url": "https://skyandtelescope.org/"
+    },
+    {
+        "category": "Science & Environment",
+        "subcategory": "Space & Astronomy",
+        "name": "Space.com",
+        "domain": "www.space.com",
+        "description": "Space.com is an online publication focused on space exploration, astronomy, skywatching and entertainment, with editorial teams based in the United States and United Kingdom. Launched on July 20, 1999, the website offers live coverage of space missions, astronomical discoveries and reviews about skywatching telescopes, binoculars and sci-fi entertainment gear.",
+        "url": "https://www.space.com/"
+    },
+    {
+        "category": "Social Media",
+        "subcategory": "Major Platforms",
+        "name": "Facebook",
+        "domain": "www.facebook.com",
+        "description": "Facebook is an American social media and social networking service owned by the American technology conglomerate Meta. Created in 2004 by Mark Zuckerberg with four other Harvard College students and roommates, Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, and Chris Hughes, its name derives from the face book directories often given to American university students. Membership was initially limited to Harvard students, gradually expanding to other North American universities.",
+        "url": "https://www.facebook.com/"
+    },
+    {
+        "category": "Social Media",
+        "subcategory": "Major Platforms",
+        "name": "Instagram",
+        "domain": "www.instagram.com",
+        "description": "Instagram is an American photo and short-form video sharing social networking service owned by Meta Platforms. It allows users to upload media that can be edited with filters, be organized by hashtags, and be associated with a location via geographical tagging. Posts can be shared publicly or with preapproved followers. Users can browse other users' content by tags and locations, view trending content, like photos, and follow other users to add their content to a personal feed. A Meta-operated image-centric social media platform, it is available on iOS, Android, Windows 10, and the web. Users can take photos and edit them using built-in filters and other tools, then share them on other social media platforms like Facebook. It supports 33 languages including English, Hindi, Spanish, French, Japanese, and Korean.",
+        "url": "https://www.instagram.com/"
+    },
+    {
+        "category": "Social Media",
+        "subcategory": "Major Platforms",
+        "name": "Pinterest",
+        "domain": "www.pinterest.com",
+        "description": "Pinterest is an American social media service for publishing and discovery of information in the form of digital pinboards. This includes recipes, home, style, motivation, and inspiration on the Internet using image sharing. Pinterest, Inc. was founded by Ben Silbermann, Paul Sciarra, and Evan Sharp, and is headquartered in San Francisco.",
+        "url": "https://www.pinterest.com/"
+    },
+    {
+        "category": "Social Media",
+        "subcategory": "Major Platforms",
+        "name": "Snapchat",
+        "domain": "www.snapchat.com",
+        "description": "Snapchat is an American multimedia social media and instant messaging app and service developed by Snap Inc., originally Snapchat Inc. One of the principal features of the app are that pictures and messages, known as \"Snaps\", are typically only accessible for a brief period of time before their recipients can no longer access them. The app has evolved from originally focusing on person-to-person photo sharing to now showcasing users' \"Stories\" of 24 hours of chronological content, along with \"Discover\", letting brands show ad-supported short-form content. It also allows users to store photos in a password-protected area called \"My Eyes Only\". It has also reportedly incorporated limited use of end-to-end encryption, with intention to expand its use in the future.",
+        "url": "https://www.snapchat.com/"
+    },
+    {
+        "category": "Social Media",
+        "subcategory": "Major Platforms",
+        "name": "TikTok",
+        "domain": "www.tiktok.com",
+        "description": "TikTok, known in mainland China and Hong Kong as Douyin, is a social media and short-form online video platform owned by Chinese Internet company ByteDance. It hosts user-submitted videos, which range in duration from three seconds to 60 minutes. It can be accessed through a mobile app or through its website.",
+        "url": "https://www.tiktok.com/"
+    },
+    {
+        "category": "Social Media",
+        "subcategory": "Major Platforms",
+        "name": "Twitter/X",
+        "domain": "www.netflix.com",
+        "description": "Twitter, officially known as X since 2023, is an American microblogging and social networking service. It is one of the world's largest social media platforms and one of the most-visited websites. Users can share short text messages, images, and videos in short posts commonly known as \"tweets\" and like other users' content. The platform also includes direct messaging, video and audio calling, bookmarks, lists, communities, Grok integration, job search, and a social audio feature (Spaces). Users can vote on context added by approved users using the Community Notes feature.",
+        "url": "https://www.netflix.com/"
+    },
+    {
+        "category": "Social Media",
+        "subcategory": "Major Platforms",
+        "name": "YouTube",
+        "domain": "music.youtube.com",
+        "description": "YouTube is an American online video sharing platform owned by Google. YouTube was founded on February 14, 2005, by Chad Hurley, Jawed Karim, and Steve Chen, who were former employees of PayPal. Headquartered in San Bruno, California, it is the second-most-visited website in the world, after Google. In January 2024, YouTube had more than 2.7 billion monthly active users, who collectively watched more than one billion hours of videos every day. As of May 2019, videos were being uploaded to the platform at a rate of more than 500 hours of content per minute, and as of mid-2024, there were approximately 14.8 billion videos in total.",
+        "url": "https://music.youtube.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "League-Specific",
+        "name": "FIFA",
+        "domain": "www.fifa.com",
+        "description": "The Fédération Internationale de Football Association, more commonly known by its acronym FIFA, is an international self-regulatory governing body of association football, beach football, and futsal. It was founded on 21 May 1904 to oversee international competition among the national associations of Belgium, Denmark, France, Germany, the Netherlands, Spain, Sweden, and Switzerland. Headquartered in Zurich, Switzerland, its membership now comprises 211 national associations. These national associations must also be members of one of the six regional confederations: CAF (Africa), AFC (Asia), UEFA (Europe), CONCACAF, OFC (Oceania), and CONMEBOL.",
+        "url": "https://www.fifa.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "League-Specific",
+        "name": "MLB.com",
+        "domain": "www.mlb.com",
+        "description": "MLB.com is the official site of Major League Baseball and is overseen by Major League Baseball Advanced Media, L.P.. MLB.com is a source of baseball-related information, including baseball news, statistics, and sports columns. MLB.com is also a commercial site, providing online streaming video and streaming audio broadcasts of all Major League Baseball games to paying subscribers, as well as \"gameday\", a near-live streaming box score of baseball games for free. In addition, MLB.com sells official baseball merchandise, allows users to buy tickets to baseball games, runs fantasy baseball leagues, and runs auctions of baseball memorabilia. In association with HB Studios, MLB.com has also developed recent R.B.I. Baseball installments.",
+        "url": "https://www.mlb.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "League-Specific",
+        "name": "NBA.com",
+        "domain": "www.nba.com",
+        "description": "The National Basketball Association (NBA) is a professional basketball league in North America composed of 30 teams. The NBA is one of the major professional sports leagues in the United States and Canada and is considered the premier professional basketball league in the world. The league is headquartered in Midtown Manhattan.",
+        "url": "https://www.nba.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "League-Specific",
+        "name": "NFL.com",
+        "domain": "www.nfl.com",
+        "description": "The National Football League (NFL) is a professional American football league in the United States. Composed of 32 teams, it is divided equally between the American Football Conference (AFC) and the National Football Conference (NFC). The NFL is one of the major professional sports leagues in the United States and Canada and the highest professional level of American football in the world. Each NFL season begins annually with a three-week preseason in August, followed by the 18-week regular season, which runs from early September to early January, with each team playing 17 games and having one bye week. Following the conclusion of the regular season, seven teams from each conference, including the four division winners and three wild card teams, advance to the playoffs, a single-elimination tournament, which culminates in the Super Bowl, played in early February between the winners of the AFC and NFC championship games. The NFL is headquartered in Midtown Manhattan.",
+        "url": "https://www.nfl.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "League-Specific",
+        "name": "NHL.com",
+        "domain": "www.nhl.com",
+        "description": "The National Hockey League is a professional ice hockey league in North America composed of 32 teams, 25 in the United States and 7 in Canada. The NHL is one of the major professional sports leagues in the United States and Canada and is considered the premier professional ice hockey league in the world. The Stanley Cup, the oldest professional sports trophy in North America, is awarded annually to the league playoff champion at the end of each season. The International Ice Hockey Federation (IIHF) views the Stanley Cup as one of the \"most important championships available to the sport\". The NHL is headquartered in Midtown Manhattan.",
+        "url": "https://www.nhl.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "League-Specific",
+        "name": "UEFA",
+        "domain": "www.uefa.com",
+        "description": "The Union of European Football Associations is one of six continental bodies of governance in association football. It governs football, futsal and beach football in Europe and the transcontinental countries of Turkey, Azerbaijan, Georgia and Kazakhstan, as well as the West Asian countries of Cyprus, Armenia and Israel. UEFA consists of 55 national association members. Since 2022, due to the Russian invasion of Ukraine, FIFA and UEFA suspended all Russian national teams and clubs from any FIFA and UEFA competitions. UEFA consists of the national football associations of Europe, and runs national and club competitions including the European Championship, Nations League, Champions League, Europa League, Conference League, and Super Cup, and also controls the prize money, regulations, as well as media rights to those competitions.",
+        "url": "https://www.uefa.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Sports News",
+        "name": "Bleacher Report",
+        "domain": "bleacherreport.com",
+        "description": "Bleacher Report is a website that focuses on sports and sports culture. Its headquarters are in San Francisco, with offices in New York City and London. Bleacher Report was acquired by Time Warner's Turner Broadcasting System in August 2012 for $175 million. In March 2018, Bleacher Report and Turner Sports launched B/R Live, a subscription video streaming service featuring live broadcasts of several major sports events, although the service was discontinued in 2021 and merged with the company's mobile app. Bleacher Report owns multi-media social network House of Highlights, and its branding was used for Max's sports coverage prior to 2025.",
+        "url": "https://bleacherreport.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Sports News",
+        "name": "CBS Sports",
+        "domain": "www.cbssports.com",
+        "description": "CBS Sports is the American sports programming serving as the flagship property of the CBS Entertainment Group division of Paramount Skydance that is responsible for sports broadcasts carried by its broadcast network CBS and streaming service Paramount+, as well as the operator of its cable channel CBS Sports Network and its streaming channel CBS Sports HQ. Its headquarters are in the CBS Building on W 52nd Street in Midtown Manhattan, New York City, with programs produced out of Studios 43 and 44 of the CBS Broadcast Center on W 57th Street.",
+        "url": "https://www.cbssports.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Sports News",
+        "name": "ESPN",
+        "domain": "www.espn.com",
+        "description": "ESPN is an American international multiplatform sports media company owned by the Walt Disney Company and Hearst Communications (20%) through the joint venture ESPN Inc. The company was founded on September 7, 1979 by Bill Rasmussen, Scott Rasmussen and Ed Eagan.",
+        "url": "https://www.espn.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Sports News",
+        "name": "Sports Illustrated",
+        "domain": "www.si.com",
+        "description": "Sports Illustrated (SI) is an American sports magazine first published in August 1954. Founded by Stuart Scheftel, it was the first magazine with a circulation of over one million to win the National Magazine Award for General Excellence twice. It is also known for its annual swimsuit issue, which has been published since 1964, and has spawned other complementary media works and products.",
+        "url": "https://www.si.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Sports News",
+        "name": "Yahoo Sports",
+        "domain": "sports.yahoo.com",
+        "description": "Yahoo! Sports is a sports news website launched by Yahoo! on December 8, 1997. It receives a majority of its information from Stats Perform. It employs numerous writers, and has team pages for teams in almost every North American major sport. Before the launch of Yahoo Sports, certain elements of the site were known as Yahoo! Scoreboard.",
+        "url": "https://sports.yahoo.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Stats & Fantasy",
+        "name": "Basketball Reference",
+        "domain": "www.basketball-reference.com",
+        "description": "Sports Reference, LLC is an American sports statistics company that operates databases of several sports. They include Pro Football Reference for American football, Baseball Reference for baseball, Basketball Reference for basketball, Hockey Reference for ice hockey, FBref for association football (soccer), and pages for college football and basketball. Sports Reference also operate the online sports trivia game Immaculate Grid and the statistics-based subscription service Stathead. From 2008 to 2020 the website included Olympic Games statistics from the first Games to the most recent.",
+        "url": "https://www.basketball-reference.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Stats & Fantasy",
+        "name": "DraftKings",
+        "domain": "www.draftkings.com",
+        "description": "DraftKings Inc. is an American gambling company based in Boston, Massachusetts. It offers sportsbook and daily fantasy sports (DFS) services.",
+        "url": "https://www.draftkings.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Stats & Fantasy",
+        "name": "FanDuel",
+        "domain": "fanduel.com",
+        "description": "FanDuel Group is an American gambling company that offers sportsbook, daily fantasy sports, horse racing, and online casino services. The company operates sportsbooks in a number of states including New Jersey, Pennsylvania, Indiana and West Virginia, as well as an online horse race betting platform, and a daily fantasy sports service.",
+        "url": "https://fanduel.com/"
+    },
+    {
+        "category": "Sports",
+        "subcategory": "Stats & Fantasy",
+        "name": "Pro Football Reference",
+        "domain": "www.pro-football-reference.com",
+        "description": "Pro Football Reference (PFR) is an online statistics database for professional American football maintained by Sports Reference. The site provides career statistics for players, teams, and games, as well as records and NFL draft history. PFR was established independently by Doug Drinen in 2000, and became part of Sports Reference in 2007. Sports Reference also publishes similar statistics websites for basketball, baseball, and hockey.",
+        "url": "https://www.pro-football-reference.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "AI & Machine Learning",
+        "name": "Hugging Face",
+        "domain": "huggingface.co",
+        "description": "Hugging Face, Inc. is an American company based in New York City that develops computation tools for building applications using machine learning. It is most notable for its transformers library built for natural language processing applications and its platform that allows users to share machine learning models and datasets and showcase their work.",
+        "url": "https://huggingface.co/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Developer Communities & Resources",
+        "name": "GitHub",
+        "domain": "github.com",
+        "description": "GitHub is a proprietary developer platform that allows developers to create, store, manage, and share their code. It uses Git to provide distributed version control and GitHub itself provides access control, bug tracking, software feature requests, task management, continuous integration, and wikis for every project. GitHub has been a subsidiary of Microsoft since 2018 and its headquarters are located in San Francisco.",
+        "url": "https://github.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Developer Communities & Resources",
+        "name": "GitLab",
+        "domain": "about.gitlab.com",
+        "description": "GitLab is a software forge primarily developed by GitLab Inc. It is available as a community edition and a commercial edition.",
+        "url": "https://about.gitlab.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Developer Communities & Resources",
+        "name": "Hacker News",
+        "domain": "news.ycombinator.com",
+        "description": "Hacker News (HN) is an American social news website focusing on computer science and entrepreneurship. It is run by the investment fund and startup incubator Y Combinator. In general, content that can be submitted is defined as \"anything that gratifies one's intellectual curiosity.\"",
+        "url": "https://news.ycombinator.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Developer Communities & Resources",
+        "name": "Stack Overflow",
+        "domain": "stackoverflow.com",
+        "description": "Stack Overflow is a question-and-answer website for computer programmers. Created in 2008 by Jeff Atwood and Joel Spolsky, it is the flagship site of the Stack Exchange Network. Stack Overflow features questions and answers on certain computer programming topics, and was created to be a more open alternative to earlier question-and-answer websites such as Experts-Exchange. The website was sold to Prosus, a Netherlands-based consumer-internet conglomerate, on 2 June 2021 for $1.8 billion.",
+        "url": "https://stackoverflow.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Product Reviews",
+        "name": "AnandTech",
+        "domain": "forums.anandtech.com",
+        "description": "AnandTech was an online computer hardware magazine owned by Future plc. It was founded in April 1997 by then-14-year-old Anand Lal Shimpi, who was CEO and editor-in-chief until August 2014, with Ryan Smith replacing him as editor-in-chief. The website was a source of hardware reviews for off-the-shelf components and exhaustive benchmarking, targeted towards computer-building enthusiasts, but later expanded to cover mobile devices such as smartphones and tablets.",
+        "url": "https://forums.anandtech.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Programming Documentation",
+        "name": "MDN Web Docs",
+        "domain": "developer.mozilla.org",
+        "description": "MDN Web Docs, previously Mozilla Developer Network and formerly Mozilla Developer Center, is a documentation repository and learning resource for web developers. It was started by Mozilla in 2005 as a unified place for documentation about open web standards, Mozilla's own projects, and developer guides.",
+        "url": "https://developer.mozilla.org/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Programming Documentation",
+        "name": "W3Schools",
+        "domain": "www.w3schools.com",
+        "description": "W3Schools is a freemium educational website for learning coding online. Initially released in 1998, it derives its name from the World Wide Web but is not affiliated with the W3 Consortium. W3Schools offers courses covering many aspects of web development. W3Schools also publishes free HTML templates. It is run by Refsnes Data in Norway. It has an online text editor called TryIt Editor, and readers can edit examples and run the code in a test environment. The website also offers free hosting for small static websites.",
+        "url": "https://www.w3schools.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Programming Documentation",
+        "name": "freeCodeCamp",
+        "domain": "www.freecodecamp.org",
+        "description": "freeCodeCamp is a non-profit educational organization that consists of an interactive learning web platform, an online community forum, chat rooms, online publications and local organizations that intend to make learning software development & computer programming accessible to anyone.",
+        "url": "https://www.freecodecamp.org/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "Ars Technica",
+        "domain": "arstechnica.com",
+        "description": "Ars Technica is a website covering news and opinions in technology, science, politics, and society, created by Ken Fisher and Jon Stokes in 1998. It publishes news, reviews, and guides on issues such as computer hardware and software, science, technology policy, and video games.",
+        "url": "https://arstechnica.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "CNET",
+        "domain": "www.cnet.com",
+        "description": "CNET is an American media website that publishes reviews, news, articles, blogs, podcasts, and videos on technology and consumer electronics globally. CNET originally produced content for radio and television in addition to its website before applying new media distribution methods through its internet television network, CNET Video, and its podcast and blog networks.",
+        "url": "https://www.cnet.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "Engadget",
+        "domain": "www.engadget.com",
+        "description": "Engadget is a technology news, reviews and analysis website offering daily coverage of gadgets, consumer electronics, video games, gaming hardware, apps, social media, streaming, AI, space, robotics, electric vehicles and other potentially consumer-facing technology. The site's content includes short-form news posts, reported features, news analysis, product reviews, buying guides, two weekly video shows, The Engadget Podcast, The Morning After newsletter and a weekly deals newsletter. It has been operated by Yahoo! Inc. since September 2021.",
+        "url": "https://www.engadget.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "description": "TechCrunch is an American global online newspaper focusing on topics regarding high-tech and startup companies. It was founded in June 2005 by Archimedes Ventures, led by partners Michael Arrington and Keith Teare. In 2010, AOL acquired the company for approximately $25 million. Following the 2015 acquisition of AOL and Yahoo! by Verizon, the site was owned by Verizon Media from 2015 through 2021.",
+        "url": "https://techcrunch.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "TechRadar",
+        "domain": "www.techradar.com",
+        "description": "TechRadar is an online technology publication owned by Future plc. It has editorial teams in the United States, United Kingdom, and Australia that provide news and reviews of tech products and gadgets. It was launched in 2008 and expanded to the US in January 2012. It further expanded to Australia in October 2012. It was the largest consumer technology, news and review site from the UK as of 2013.",
+        "url": "https://www.techradar.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "The Verge",
+        "domain": "www.theverge.com",
+        "description": "The Verge is an American technology news website headquartered in Lower Manhattan, New York City and operated by Vox Media. The website publishes news, feature stories, guidebooks, product reviews, consumer electronics news, and podcasts.",
+        "url": "https://www.theverge.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "Tom's Hardware",
+        "domain": "www.tomshardware.com",
+        "description": "Tom's Hardware is an online publication owned by Future plc and focused on technology. It was founded in 1996 by Thomas Pabst. It provides articles, news, price comparisons, videos and reviews on computer hardware and high technology. The site features coverage on CPUs, motherboards, RAM, PC cases, graphic cards, display technology, power supplies and displays, storage, smartphones, tablets, gaming, consoles, and computer peripherals.",
+        "url": "https://www.tomshardware.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "Wired",
+        "domain": "www.wired.com",
+        "description": "Magazine covering technology, science, culture, and their impact on business and society.",
+        "url": "https://www.wired.com/"
+    },
+    {
+        "category": "Technology & Programming",
+        "subcategory": "Tech News",
+        "name": "ZDNet",
+        "domain": "www.zdnet.com",
+        "description": "ZDNET is a business technology news website owned and operated by Ziff Davis. The brand was founded on April 1, 1991, as a general interest technology portal from Ziff Davis and evolved into an enterprise IT-focused online publication. After being under the ownership of CNET Networks (2000–2008), CBS Corporation/ViacomCBS (2008–2020), and Red Ventures (2020–2024), ZDNET was reacquired by Ziff Davis in August 2024. CNET was included in the acquisition as well.",
+        "url": "https://www.zdnet.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Airlines",
+        "name": "Delta",
+        "domain": "ssp.delta.com",
+        "description": "Delta commonly refers to:Delta (letter), the fourth letter of the Greek alphabet D, the fourth letter in the Latin alphabet River delta, at a river mouth Delta Air Lines, a major US carrier",
+        "url": "http://ssp.delta.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Airlines",
+        "name": "Southwest Airlines",
+        "domain": "www.southwest.com",
+        "description": "Southwest Airlines Co., or simply Southwest, is a major airline in the United States that formerly operated on a low-cost carrier model. It is headquartered in the Love Field neighborhood of Dallas, Texas. It is the fourth-largest airline in North America when measured by passengers carried, as of 2023. With its all-Boeing 737 fleet, Southwest serves over 100 destinations in 42 states, Washington, D.C., Puerto Rico, and ten other countries near the southern United States in the Gulf of Mexico and Caribbean Sea regions: Aruba, the Bahamas, Belize, the Cayman Islands, Costa Rica, Cuba, the Dominican Republic, Mexico, Jamaica, and Turks and Caicos.",
+        "url": "https://www.southwest.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Airlines",
+        "name": "United Airlines",
+        "domain": "www.united.com",
+        "description": "United Airlines, Inc. is a major airline in the United States headquartered in Chicago, Illinois that operates an extensive domestic and international route network across the United States and six continents with more destinations than any other airline. Regional service operated by independent carriers under the brand name United Express feeds its eight hubs, and the Star Alliance, of which United was one of the five founding airlines, extends its network throughout the world.",
+        "url": "https://www.united.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Travel Booking",
+        "name": "Airbnb",
+        "domain": "www.airbnb.com",
+        "description": "Airbnb, Inc. is an American company operating an online marketplace for short-and-long-term homestays, experiences and services in various countries and regions. It acts as a broker and charges a commission from each booking. Airbnb was founded in 2008 by Brian Chesky, Nathan Blecharczyk, and Joe Gebbia.",
+        "url": "https://www.airbnb.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Travel Booking",
+        "name": "Booking.com",
+        "domain": "www.booking.com",
+        "description": "Booking.com is one of the largest online travel agencies. It is headquartered in Amsterdam, Netherlands and is a subsidiary of Booking Holdings. Booking.com provides lodging reservation services for approximately 3.4 million properties, including 475,000 hotels, motels, and resorts, and 2.9 million homes, apartments in over 220 countries and territories, and in over 40 languages. It also sells flights in 55 markets and tours and activities in more than 1,300 cities.",
+        "url": "https://www.booking.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Travel Booking",
+        "name": "Kayak",
+        "domain": "www.kayak.com",
+        "description": "A kayak is a small, narrow human-powered watercraft typically propelled by means of a long, double-bladed paddle. The word kayak originates from the Inuktitut word qajaq. In British English, the kayak is also considered to be a kind of canoe.",
+        "url": "https://www.kayak.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Travel Booking",
+        "name": "Priceline",
+        "domain": "www.priceline.com",
+        "description": "Travel booking site offering deals on flights, hotels, and rental cars.",
+        "url": "https://www.priceline.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Travel Guides",
+        "name": "Atlas Obscura",
+        "domain": "www.atlasobscura.com",
+        "description": "Atlas Obscura is an American-based travel and exploration company. It was founded in 2009 by author Joshua Foer and documentary filmmaker/author Dylan Thuras. It catalogs unusual and obscure travel destinations via professional and user-generated content, operates group trips to destinations around the world, produces a daily podcast, as well as books, TV and film. The brand covers a number of topics including history, science, food, and obscure places.",
+        "url": "https://www.atlasobscura.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Travel Guides",
+        "name": "Frommer's",
+        "domain": "www.frommers.com",
+        "description": "Frommer's is a travel guide book series created by Arthur Frommer in 1957. Frommer's has since expanded to include more than 350 guidebooks in 14 series, as well as other media including an eponymous radio show and a website. In 2017, the company celebrated its 60th anniversary. Frommer has maintained a travel-related blog on the company's website since 2007.",
+        "url": "https://www.frommers.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Travel Guides",
+        "name": "Lonely Planet",
+        "domain": "www.lonelyplanet.com",
+        "description": "Lonely Planet is a travel guide book publisher. Founded in Australia in 1973, the company has printed over 150 million books.",
+        "url": "https://www.lonelyplanet.com/"
+    },
+    {
+        "category": "Travel & Hospitality",
+        "subcategory": "Travel Guides",
+        "name": "Rick Steves",
+        "domain": "www.ricksteves.com",
+        "description": "Richard John Steves Jr. is an American travel writer, activist, and television personality. His travel philosophy encourages people to explore less-frequented areas of destinations and to become immersed in the local people's way of life. Starting in 2000, he hosted Rick Steves' Europe, a travel series on public television. Steves also has a public radio travel show called Travel with Rick Steves (2005−present) and has authored numerous travel guides, the first of which was the popular Europe Through the Back Door. In 2006, he became a syndicated newspaper columnist, and in 2010, his company released a mobile phone application called \"Rick Steves' Audio Europe\" containing self-guided walking tours and geographic information.",
+        "url": "https://www.ricksteves.com/"
+    },
+    {
+        "category": "Weather & Climate",
+        "subcategory": "Climate Data",
+        "name": "NOAA",
+        "domain": "www.noaa.gov",
+        "description": "The National Oceanic and Atmospheric Administration is an American scientific and regulatory agency tasked with forecasting weather, monitoring oceanic and atmospheric conditions, charting the seas, conducting deep-sea exploration, and managing fishing and protection of marine mammals and endangered species in the US exclusive economic zone. The agency is part of the United States Department of Commerce and is headquartered in Silver Spring, Maryland.",
+        "url": "https://www.noaa.gov/"
+    },
+    {
+        "category": "Weather & Climate",
+        "subcategory": "Weather Services",
+        "name": "AccuWeather",
+        "domain": "accuweather.com",
+        "description": "AccuWeather, Inc., is a private-sector American media company that provides commercial weather forecasting services. AccuWeather was founded in 1962 by Joel N. Myers. The company adopted the name 'AccuWeather' in 1971.",
+        "url": "https://accuweather.com/"
+    },
+    {
+        "category": "Weather & Climate",
+        "subcategory": "Weather Services",
+        "name": "National Weather Service",
+        "domain": "www.weather.gov",
+        "description": "The National Weather Service (NWS) is an agency of the United States federal government that is tasked with providing weather forecasts, warnings of hazardous weather, and other weather-related products to organizations and the public for the purposes of protection, safety, and general information. It is a part of the National Oceanic and Atmospheric Administration (NOAA) branch of the Department of Commerce, and is headquartered in Silver Spring, Maryland, within the Washington metropolitan area. The agency was known as the United States Weather Bureau from 1891 until it adopted its current name in 1970.",
+        "url": "https://www.weather.gov/"
+    },
+    {
+        "category": "Weather & Climate",
+        "subcategory": "Weather Services",
+        "name": "The Weather Channel",
+        "domain": "accuweather.com",
+        "description": "The Weather Channel (TWC) is an American pay television channel owned by Weather Group, LLC, a subsidiary of Allen Media Group. The channel's headquarters are located in Atlanta, Georgia. Launched on May 2, 1982, the channel broadcasts weather forecasts and weather-related news and analysis, along with documentaries and entertainment programming related to weather. A sister network, Weatherscan, was a digital cable and satellite service that offered 24-hour automated local forecasts and radar imagery. Weatherscan was officially shut down on December 12, 2022. The Weather Channel also produces outsourced weathercasts, notably for CBS News and RFD-TV.",
+        "url": "https://accuweather.com/"
+    },
+    {
+        "category": "Weather & Climate",
+        "subcategory": "Weather Services",
+        "name": "Weather Underground",
+        "domain": "www.wunderground.com",
+        "description": "The Weather Underground was an American far-left Marxist militant organization first active in 1969, founded on the Ann Arbor campus of the University of Michigan. Originally known as the Weathermen, or simply Weatherman, the group was organized as a faction of Students for a Democratic Society (SDS) national leadership. Officially known as the Weather Underground Organization (WUO) beginning in 1970, the group's express political goal was to create a revolutionary party to overthrow the United States government, which WUO believed to be imperialist.",
+        "url": "https://www.wunderground.com/"
+    },
+    {
+        "category": "Weather & Climate",
+        "subcategory": "Weather Services",
+        "name": "Windy",
+        "domain": "www.windy.com",
+        "description": "Weather visualization platform with interactive wind maps and detailed meteorological data.",
+        "url": "https://www.windy.com/"
+    }
+]

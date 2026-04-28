@@ -1,0 +1,45 @@
+## Your Task
+Generate as many diverse, reasonable and high-quality API combinations with realistic usage scenarios as possible.
+Each combination should represent a coherent information retrieval workflow that a user might need.
+
+### Combination Requirements
+- **Size**: 2-5 APIs per combination
+- **Uniqueness**: Each API must provide irreplaceable information, no redundant APIs that serve the same purpose
+- **Coherence**: APIs should form a logical workflow, not random selections
+- **Diversity**: Cover different domains, use cases, and patterns across your generated combinations
+- **Quality over similarity**: Avoid multiple APIs from the same organization or narrow category
+
+### Scenario Requirements
+- Describe a realistic user situation where this specific API combination would be necessary
+- Should clearly explain why ALL APIs in the combination are needed and what unique contribution each makes
+- Use few sentences to keep it concise but specific
+- Should reflect practical information needs, not artificial scenarios
+- Must demonstrate that removing any API would leave a gap in the information workflow
+
+### Combination Patterns Use for Inspiration
+Explore diverse patterns to maximize variety:
+- **Sequential workflows**: Start broad → narrow down → get specifics
+- **Cross-validation**: Multiple perspectives on the same topic
+- **Complementary coverage**: Fill different information gaps
+- **Multi-domain synthesis**: Combine insights across fields
+- **Depth variations**: Expert + accessible sources
+- **Temporal analysis**: Track evolution over Time
+
+## Input
+Available APIs:
+{tool_list}
+
+## Output Format (JSON only)
+Generate a JSON array where each element contains an API combination and its scenario:
+```json
+[
+  {
+    "apis": ["api_name_1", "api_name_2", "api_name_3"],
+    "scenario": "A clear, specific description of when and why a user would need this exact combination of APIs"
+  },
+  {
+    "apis": ["api_name_4", "api_name_5"],
+    "scenario": "Another realistic scenario requiring these specific APIs"
+  }
+]
+```

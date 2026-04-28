@@ -1,0 +1,38 @@
+## Your Task
+Generate one high-quality realistic user question and its corresponding reference answer pair based on multiple webpage contents.
+Your generation should meet the following criteria:
+
+### Question Requirements
+- Must require information from **ALL** provided webpages to answer completely, missing any one webpage would result in an incomplete answer
+- Does not need to use every detail from each webpage, only the relevant parts needed for a coherent question
+- Should sound natural and authentic, like something a real user would ask with a clear purpose
+- Should have strong intent, avoid vague or overly broad questions
+- Can be any type: fact-finding, multi-hop reasoning, comparative analysis, causal reasoning, synthesis, procedural questions, etc.
+- Should be specific enough to have a definitive answer, but complex enough to require cross-referencing multiple sources
+- When webpages have weak logical connections and lack strong thematic coherence, you may generate parallel/composite questions to ensure all pages are covered.
+
+### Answer Requirements
+- Must be based **entirely** on the provided webpage content, no fabrication, speculation, or external knowledge
+- Should be comprehensive and directly address the question
+- Must incorporate relevant information from all webpages in a coherent way
+- Should be factual, accurate, and verifiable against the source material
+- Can organize information logically (e.g., step-by-step, comparative structure, causal chains) to improve clarity
+
+### Quality Guidelines
+- **Coherence**: The question should have a clear logical connection between the different webpages, not just randomly combining unrelated facts
+- **Practical relevance**: Prefer questions that reflect realistic information needs users might have
+- **Appropriate complexity**: The question should justify needing multiple sources, not artificially complex, but genuinely requiring synthesis
+- **Answer completeness**: The reference answer should feel complete and satisfying, not leaving obvious gaps
+- **Specificity**: Include specific details, numbers, names, or constraints where appropriate to make the question concrete
+- **Avoid redundancy**: Don't ask for information that's repeated across all pages, leverage the unique contribution of each source
+
+## Input
+{webpages}
+
+## Output Format (JSON only)
+```json
+{
+  "task": "your generated question here",
+  "reference_answer": "your reference answer here"
+}
+```

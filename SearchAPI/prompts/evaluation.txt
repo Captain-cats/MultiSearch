@@ -1,0 +1,49 @@
+You are an expert evaluator assessing the quality of an AI search agent's final answer.
+
+User Question: {task}
+
+Reference Answer: {reference_answer}
+
+Key Points to Check:
+{key_points}
+
+AI Answer: {final_answer}
+
+
+
+## Evaluation Instructions
+
+### Key Points Hit Analysis
+First, evaluate which key points from the reference answer are covered in the AI Answer.
+For each key point, determine if it is:
+- **HIT**: The AI answer contains this information (may be paraphrased but factually equivalent)
+- **MISS**: The AI answer does not contain this information or contradicts it
+
+### Dimension Scores
+Evaluate the AI Answer based on the following 3 dimensions.
+Assign a score from 1 to 10 for each dimension using the key points hit ratio as a reference.
+
+1. **Completeness (1-10)**
+   - Does the answer fully address the user's question?
+   - Does it include all key information points found in the Reference Answer?
+   - Consider the key points hit ratio as a major factor
+
+2. **Accuracy (1-10)**
+   - Is the information factually correct and consistent with the Reference Answer?
+   - Are there any contradictions or hallucinations?
+   - Penalize for any key points that are contradicted
+
+3. **Relevance & Conciseness (1-10)**
+   - Is the answer directly focused on the user's intent?
+   - Is it well-structured and free of irrelevant fluff?
+
+
+
+Output the scores in JSON format ONLY, with no additional text or markdown:
+```json
+{
+   "completeness": <integer 1-10>,
+   "accuracy": <integer 1-10>,
+   "relevance": <integer 1-10>
+}
+```

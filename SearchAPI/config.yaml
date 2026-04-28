@@ -1,0 +1,54 @@
+# API Configuration
+api:
+  # Jina AI Configuration
+  jina:
+    api_key: "jina_xxx"
+    embeddings_url: "https://api.jina.ai/v1/embeddings"
+    reader_url: "https://r.jina.ai/"
+    embeddings_model: "jina-embeddings-v4"
+  
+  # Serper (Google Search) Configuration
+  serper:
+    api_key: "xxx"
+    url: "https://google.serper.dev/search"
+
+# Data Paths
+data:
+  single_task_path: "data/generated_tasks_single.json"
+  multi_task_path: "data/generated_tasks_multi.json"
+  train_data_path: "data/train_data.json"
+  test_data_path: "data/test_data.json"
+  search_api_path: "data/search_api.json"
+  embeddings_path: "data/search_api_embeddings.pkl"
+  cache_urls_path: "data/cache_urls.jsonl"
+
+# Prompt Template Paths
+prompts:
+  generate_description: "prompts/generate_description.txt"
+  select_interface: "prompts/select_interface.txt"
+  summarize_content: "prompts/summarize_content.txt"
+  evaluation: "prompts/evaluation.txt"
+
+# Model Settings
+models:
+  evaluation_model: "Qwen/Qwen3-8B"  # Model being evaluated
+  judge_model: "gpt-4o-mini"       # Model used for final evaluation/judgment
+  summarize_model: "gpt-4o-mini"  # Local model for summarization
+
+# Evaluation Parameters
+evaluation:
+  train_ratio: 0.9
+  random_seed: 42
+  max_rounds: 3
+  concurrent_tasks: 10
+
+# Search Parameters
+search:
+  top_k_tools: 5
+  top_k_search_results: 3
+  summary_threshold: 200
+
+# Logging
+logging:
+  log_dir: "logs"
+  results_dir: "results"

@@ -1,0 +1,2517 @@
+[
+    {
+        "scenario": "A patient needs to understand the side effects of a medication prescribed by their doctor. They start by checking the FDA's website for official drug information. They then visit Drugs.com for a detailed overview of the medication's uses and side effects. Finally, they look at WebMD to read patient experiences and expert insights to make an informed decision.",
+        "urls": [
+            "https://www.fda.gov/drugs/find-information-about-drug/finding-and-learning-about-side-effects-adverse-reactions",
+            "https://www.drugs.com/sfx/",
+            "https://www.webmd.com/drugs/drugreview-6054-isosorbide-mononitrate-er.aspx"
+        ]
+    },
+    {
+        "scenario": "A business consultant is preparing a report on global economic trends and how they influence employment opportunities. The consultant uses OECD data for economic indicators, LinkedIn to analyze job market trends and professional networking dynamics, and Fortune for insights on corporate strategy and leadership within top companies. Excluding any of these would hinder the depth and accuracy of the report.",
+        "urls": [
+            "https://www.oecd.org/en/topics/economic-outlook.html",
+            "https://www.linkedin.com/posts/arabnews_oecd-raises-saudi-growth-forecast-to-39-activity-7376586211290763264-lJE_",
+            "https://fortune.com/2022/11/22/will-the-world-economy-enter-recession-2023-oecd-projection-gdp/",
+            "https://www.linkedin.com/top-content/workplace-trends/job-market-trends-insights/understanding-job-market-trends/",
+            "https://fortune.com/2023/12/24/linkedin-2024-work-trends-ai-hybrid-green-skills/",
+            "https://www.oecd.org/en/publications/oecd-employment-outlook-2025_194a947b-en.html",
+            "https://fortune.com/tag/business-strategy/",
+            "https://www.linkedin.com/pulse/how-manage-strategic-initiatives-fortune-500-linnea-calderon-w0ahe",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/04/corporate-governance-in-mena_0e446831/2a6992c2-en.pdf"
+        ]
+    },
+    {
+        "scenario": "A traveler is planning a vacation and needs a place to stay, reliable travel reviews, and current weather forecasts for the destination. Booking.com helps them find suitable accommodations, Tripadvisor provides user reviews and ratings, and Weather Underground offers accurate weather predictions for their travel dates.",
+        "urls": [
+            "https://www.booking.com/city/sa/riyadh-sa.html",
+            "https://www.wunderground.com/blog/weatherhistorian/japanese-record-snowfalls.html",
+            "https://www.booking.com/articles/top-travel-destinations-2023.html",
+            "https://www.wunderground.com/",
+            "https://www.booking.com/articles/travelpredictions2025.en-gb.html"
+        ]
+    },
+    {
+        "scenario": "A high school student is writing a research paper on World War II. They start on Wikipedia to get a general overview and quick facts. They then consult Britannica for more in-depth articles and reliable sources. Finally, they use Encyclopedia.com to gather additional references and verify the information gathered, ensuring their paper is well-researched and credible.",
+        "urls": [
+            "https://en.wikipedia.org/wiki/World_War_II",
+            "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/introduction-world-war-ii-1939-1945",
+            "https://en.wikipedia.org/wiki/World_War_II",
+            "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/introduction-world-war-ii-1939-1945",
+            "https://en.wikipedia.org/wiki/World_War_II",
+            "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/introduction-world-war-ii-1939-1945"
+        ]
+    },
+    {
+        "scenario": "A film enthusiast wants to decide which movie to watch tonight. They use Netflix to browse available films, IMDb to check detailed information and cast about the films, and Rotten Tomatoes to see critics' and audience scores.",
+        "urls": [
+            "https://www.netflix.com/nz/browse/genre/89844",
+            "https://www.rottentomatoes.com/browse/movies_at_home/affiliates:netflix~sort:popular",
+            "https://www.imdb.com/list/ls046264431/",
+            "https://www.imdb.com/chart/moviemeter/",
+            "https://www.rottentomatoes.com/",
+            "https://www.netflix.com/tudum/top10/most-popular",
+            "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh",
+            "https://www.imdb.com/list/ls041667789/",
+            "https://www.netflix.com/tudum/articles/critically-acclaimed-movies-on-netflix"
+        ]
+    },
+    {
+        "scenario": "A consumer is deciding on a new credit card and needs informed opinions. Consumer Reports provides product testing outcomes, Trustpilot offers user reviews, and NerdWallet compares financial products. If any of these APIs are missing, the consumer will be left without a comprehensive view of their options.",
+        "urls": [
+            "https://www.nerdwallet.com/credit-cards",
+            "https://www.consumerreports.org/money/credit-cards/credit-cards-with-the-best-perks-a1118759495/",
+            "https://www.trustpilot.com/review/www.creditcards.com?page=2",
+            "https://www.nerdwallet.com/credit-cards/compare",
+            "https://www.trustpilot.com/review/creditcardcompare.com.au",
+            "https://www.consumerreports.org/money/credit-cards/buying-guide/",
+            "https://www.nerdwallet.com/credit-cards/learn/things-to-know-first-credit-card",
+            "https://www.trustpilot.com/review/www.creditcards.com?page=3",
+            "https://www.consumerreports.org/credit-cards/are-premium-credit-cards-worth-the-high-fees/"
+        ]
+    },
+    {
+        "scenario": "A cryptocurrency investor is tracking market trends and news. They check CoinMarketCap for real-time pricing and volume data, CoinDesk for industry news and analysis, and Yahoo Finance for broader financial context. Each API provides unique and vital information; without any of them, they would lack a complete view of the cryptocurrency market.",
+        "urls": [
+            "https://coinmarketcap.com/",
+            "https://finance.yahoo.com/markets/crypto/all/",
+            "https://www.coindesk.com/price",
+            "https://www.coindesk.com/",
+            "https://finance.yahoo.com/topic/crypto/",
+            "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/",
+            "https://coinmarketcap.com/charts/",
+            "https://www.coindesk.com/",
+            "https://finance.yahoo.com/markets/crypto/all/"
+        ]
+    },
+    {
+        "scenario": "An astronomy enthusiast wants to stay updated on space exploration. They check NASA's official updates for mission details, visit Space.com for news articles related to recent space discoveries, and read Scientific American for in-depth analyses and features on ongoing research and technology in astronomy.",
+        "urls": [
+            "https://www.nasa.gov/news/recently-published/",
+            "https://www.space.com/",
+            "https://www.scientificamerican.com/article/new-glenn-rocket-launch-tests-jared-isaacmans-commercial-space-vision-for/",
+            "https://www.space.com/news",
+            "https://www.nasa.gov/",
+            "https://www.scientificamerican.com/article/stranded-chinese-astronauts-return-to-earth-but-space-junk-threats-remain/",
+            "https://www.nasa.gov/solar-system/skywatching/astronomy/",
+            "https://www.scientificamerican.com/astronomy/",
+            "https://www.space.com/astronomy/stars/the-first-stars-may-not-have-been-as-uniformly-massive-as-astronomers-thought"
+        ]
+    },
+    {
+        "scenario": "A medical researcher is conducting a systematic review on the efficacy of a new drug. They begin by using Google Scholar to gather a broad range of scholarly articles, then narrow down their focus using PubMed to access clinical studies specifically related to drug trials. Finally, they utilize Semantic Scholar to find key papers containing important citations and automated summaries that help synthesize their findings.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/24183076/",
+            "https://www.semanticscholar.org/paper/Factors-Affecting-Success-of-New-Drug-Clinical-Kim-Yang/601e285828fef8ac09fe2ee5d7a970ebd47ef62a",
+            "https://scholar.google.com/citations?user=l6A6GrUAAAAJ&hl=en",
+            "https://pubmed.ncbi.nlm.nih.gov/32936964/",
+            "https://www.semanticscholar.org/paper/A-systematic-literature-review-on-the-gap%3A-of-and-Ankarfeldt-Adalsteinsson/a802423aa2afd04b0066b007d5cd4a5a11d0ec81",
+            "https://scholar.google.com/citations?user=WwiyrIkAAAAJ&hl=en",
+            "https://pubmed.ncbi.nlm.nih.gov/35012793/",
+            "https://www.semanticscholar.org/paper/Estimation-of-clinical-trial-success-rates-and-Wong-Siah/ced92ee22b6ee95157b04d46eac32082fc8b0509",
+            "https://scholar.google.com/citations?user=im88g8oAAAAJ&view_op=view_citation&citation_for_view=im88g8oAAAAJ:u5HHmVD_uO8C"
+        ]
+    },
+    {
+        "scenario": "A family is planning a vacation and wants to explore dining options at their destination. They start with TripAdvisor for overall rankings and reviews of various restaurants. Next, they check Yelp for user-generated reviews and photos to get a sense of the ambiance. Finally, they use OpenTable to make reservations at a popular restaurant to ensure they have a table when they arrive. Each API offers unique perspectives and services that contribute to a satisfying dining experience.",
+        "urls": [
+            "https://www.yelp.com/article/top-100-family-friendly-restaurants-2025",
+            "https://www.opentable.com/lists/most-kid-friendly-restaurants-us-2019",
+            "https://www.opentable.com/landmark/restaurants-near-white-city-shopping-center",
+            "https://www.opentable.com/metro/us/new-york-city-restaurants"
+        ]
+    },
+    {
+        "scenario": "A software developer is learning a new programming language. They use Codecademy for structured learning through interactive coding lessons. When they encounter challenges, they turn to Stack Overflow to seek answers from the developer community. For collaborative projects, they utilize GitHub to manage their code and collaborate with others. Each API is essential for different aspects of their learning and development process.",
+        "urls": [
+            "https://www.codecademy.com/learn/learn-python-3",
+            "https://github.com/Codecademy/learn-python",
+            "https://stackoverflow.com/questions/55288361/learning-python-on-codecademy-im-not-sure-how-i-got-this-wrong",
+            "https://stackoverflow.com/",
+            "https://github.com/topics/stack-overflow",
+            "https://www.codecademy.com/resources/blog/cool-job-im-stack-overflows-director-of-engineering",
+            "https://github.com/topics/team-collaboration",
+            "https://stackoverflow.com/questions/38264220/github-how-to-show-collaborate-projects-in-my-profile",
+            "https://www.codecademy.com/learn/learn-git-branching-and-collaboration/modules/git-teamwork/cheatsheet"
+        ]
+    },
+    {
+        "scenario": "A tech startup is looking to launch a new app and wants to gauge public reaction. They analyze trends and feedback on Instagram for visual engagement, Hacker News for technical discussions and community insights, and TechCrunch for coverage of similar app launches and industry news.",
+        "urls": [
+            "https://www.instagram.com/reel/DQWCNtUCIkl/",
+            "https://techcrunch.com/2021/06/23/instagram-suggested-posts-test-topics/",
+            "https://news.ycombinator.com/item?id=36614318",
+            "https://www.instagram.com/trendtok_app/",
+            "https://techcrunch.com/2023/10/09/instagram-threads-preps-a-trending-topics-feature-in-battle-with-x/",
+            "https://news.ycombinator.com/item?id=39643359",
+            "https://www.instagram.com/reel/DNRiqjQuGk-/",
+            "https://techcrunch.com/2022/01/05/instagram-is-testing-private-likes-on-stories-with-select-users/",
+            "https://news.ycombinator.com/item?id=18062963",
+            "https://news.ycombinator.com/item?id=43869794",
+            "https://techcrunch.com/2025/03/14/ai-coding-assistant-cursor-reportedly-tells-a-vibe-coder-to-write-his-own-damn-code/",
+            "https://www.instagram.com/p/DKLy66RSM54/",
+            "https://news.ycombinator.com/item?id=25375148",
+            "https://techcrunch.com/2013/05/18/the-evolution-of-hacker-news/",
+            "https://www.instagram.com/reel/DEfqT7XCCGu/",
+            "https://news.ycombinator.com/item?id=42213811",
+            "https://techcrunch.com/2008/08/21/hey-hackers-need-friends-too/",
+            "https://www.instagram.com/thehackernews/",
+            "https://techcrunch.com/category/apps/",
+            "https://www.instagram.com/p/DQrCl9fE35T/",
+            "https://news.ycombinator.com/item?id=45746401",
+            "https://techcrunch.com/2019/10/17/the-information-ticker/",
+            "https://www.instagram.com/techcrunch/",
+            "https://news.ycombinator.com/item?id=42381410",
+            "https://techcrunch.com/category/apps/",
+            "https://www.instagram.com/p/DQZVx_AkcaL/",
+            "https://news.ycombinator.com/item?id=32877435"
+        ]
+    },
+    {
+        "scenario": "A foodie planning a dinner out would use OpenTable to make a reservation, Yelp to read restaurant reviews, and TripAdvisor to explore dining options in a new city. Without any of these APIs, they would lack either the reservation capacity, customer insights, or options to consider.",
+        "urls": [
+            "https://www.opentable.com/neighborhood/my/malaysia/kuala-lumpur-restaurants",
+            "https://www.opentable.com/neighborhood/us/new-york-state/new-city-restaurants",
+            "https://www.opentable.com/nearby",
+            "https://www.yelp.com/"
+        ]
+    },
+    {
+        "scenario": "A software developer is troubleshooting an issue with their code. They use GitHub for code repositories, Stack Overflow for community support on specific problems, and MDN Web Docs for authoritative web development documentation.",
+        "urls": [
+            "https://github.com/anthropics/claude-code/issues",
+            "https://stackoverflow.com/questions/71806576/why-is-my-github-copilot-not-working-all-of-a-sudden",
+            "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_went_wrong",
+            "https://stackoverflow.com/",
+            "https://github.com/topics/stack-overflow",
+            "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript",
+            "https://developer.mozilla.org/en-US/",
+            "https://github.com/mdn/content",
+            "https://stackoverflow.com/questions/9501882/how-do-i-download-mdn-javascript-documentation-for-offline-use"
+        ]
+    },
+    {
+        "scenario": "A food delivery driver is preparing for an evening shift. They use Uber to accept rides, Waze for navigation and traffic updates, and Yelp to find the best-rated restaurants to deliver from. The combination allows for efficient route planning and high-quality service delivery.",
+        "urls": [
+            "https://www.yelp.com/nearme/food-delivery",
+            "https://www.waze.com/discuss/t/places/379232",
+            "https://www.yelp.com/nearme/restaurants",
+            "https://www.waze.com/discuss/t/places/377947",
+            "https://www.waze.com/"
+        ]
+    },
+    {
+        "scenario": "A traveler is planning a week-long vacation. They use Booking.com to find suitable accommodations, TripAdvisor to read reviews and recommendations for local attractions, and OpenTable to make dinner reservations at popular restaurants, ensuring a well-rounded travel experience.",
+        "urls": [
+            "https://www.booking.com/",
+            "https://www.opentable.com/landmark/restaurants-near-unwind-at-middleton-accommodation",
+            "https://www.booking.com/luxury/city/vn/phu-quoc.html",
+            "https://www.opentable.com/c/top-restaurants/top-100-hotel/",
+            "https://www.opentable.com/",
+            "https://www.booking.com/attractions/fr/prnbpk2dfboo-dinner-or-lunch-at-the-eiffel-tower.html"
+        ]
+    },
+    {
+        "scenario": "A software developer is working on a machine learning project and needs resources. They start with Hugging Face to find pre-trained models and datasets. They then look for code examples and collaboration tools on GitHub. For troubleshooting specific coding issues, they turn to Stack Overflow to ask questions and see how others solved similar problems.",
+        "urls": [
+            "https://huggingface.co/learn/llm-course/chapter4/2",
+            "https://huggingface.co/docs/datasets/index",
+            "https://github.com/topics/machine-learning-projects",
+            "https://stackoverflow.com/questions/33454403/real-world-examples-of-machine-learning",
+            "https://huggingface.co/blog/your-first-ml-project",
+            "https://github.com/topics/collaboration-tool",
+            "https://stackoverflow.com/questions/62052406/troubleshooting-ml-net-machine-learning-model-issues",
+            "https://stackoverflow.com/questions/62139387/why-is-my-machine-learning-algorithm-getting-stuck"
+        ]
+    },
+    {
+        "scenario": "A sports analyst prepares for a podcast episode discussing the upcoming NFL season. They gather detailed player statistics from Pro Football Reference, check ESPN for expert opinions and recent team news, and review Yahoo Sports for trending topics and audience engagement, ensuring a comprehensive analysis.",
+        "urls": [
+            "https://www.espn.com/nfl/stats/_/season/2023/seasontype/2",
+            "https://www.pro-football-reference.com/years/2023/leaders.htm",
+            "https://sports.yahoo.com/nfl/stats/individual/",
+            "https://www.espn.com/nfl/picks",
+            "https://sports.yahoo.com/nfl/article/nfl-2025-preview-guide-season-predictions-power-rankings-how-to-watch-and-so-much-more-144732195.html",
+            "https://www.pro-football-reference.com/",
+            "https://sports.yahoo.com/nfl/",
+            "http://www.espn.com/espn/latestnews"
+        ]
+    },
+    {
+        "scenario": "A sports analyst is preparing for an NFL game preview. They check NFL.com for official team news and schedules, ESPN for sports commentary and analysis, and Pro Football Reference for historical player and team statistics to provide a well-rounded analysis for their audience.",
+        "urls": [
+            "https://www.nfl.com/news/",
+            "https://www.espn.com/nfl/schedule",
+            "https://www.pro-football-reference.com/",
+            "https://www.nfl.com/news/nfl-picks-week-11-2025-nfl-season",
+            "https://www.espn.com/espn/betting/story/_/id/46932178/nfl-week-11-odds-lines-spread-betting-picks-sunday-night-football-preview-detroit-lions-philadelphia-eagles",
+            "https://www.pro-football-reference.com/",
+            "https://www.pro-football-reference.com/",
+            "http://www.espn.com/nfl/history/leaders/_/stat/passyards",
+            "https://www.nfl.com/players/"
+        ]
+    },
+    {
+        "scenario": "A learner looking to upgrade their programming skills uses Coursera for structured courses from universities, Skillshare for creative coding projects, and Codecademy for interactive coding practice, ensuring a comprehensive learning experience through diverse educational resources.",
+        "urls": [
+            "https://www.coursera.org/courses?query=programming",
+            "https://www.skillshare.com/en/classes/creative-coding-animating-svg-with-simple-css-code/1735436116?srsltid=AfmBOop19CZSYvFQU3Wdt6fy01ZMseZFwXSGWDLrAv1GJvTd0zWXu3k7",
+            "https://www.codecademy.com/"
+        ]
+    },
+    {
+        "scenario": "A software developer is working on a machine learning project. They use Hugging Face to access pre-trained models, GitHub to collaborate with other developers and manage their code, and Stack Overflow to troubleshoot coding issues and seek advice from the community.",
+        "urls": [
+            "https://huggingface.co/transformers/v3.3.1/pretrained_models.html",
+            "https://github.com/MLReef/mlreef",
+            "https://stackoverflow.com/questions/62052406/troubleshooting-ml-net-machine-learning-model-issues"
+        ]
+    },
+    {
+        "scenario": "A graduate student is conducting research for their thesis on the effects of a new drug. They use Google Scholar to find a range of academic articles, PubMed for specific biomedical studies, and ScienceDirect for access to full-text journal articles. Each API plays a unique role in providing comprehensive academic resources, and removing any would leave a gap in the research.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/14680422/",
+            "https://www.sciencedirect.com/science/article/pii/S0168851015000056",
+            "https://scholar.google.com/scholar_lookup?title=A+calcium+antagonistic+effect+of+the+new+antiepileptic+drug+lamotrigine&author=von+Wegerer+J&author=Hesslinger+B&author=Berger+M&author=Walden+J&publication+year=1997&journal=Eur+Neuropsychopharmacol&volume=7&pages=77-81",
+            "https://pubmed.ncbi.nlm.nih.gov/37166743/",
+            "https://www.sciencedirect.com/science/article/pii/S135964462400134X",
+            "https://scholar.google.com/mandates/ifopa_us-2021-08-14.pdf",
+            "https://www.sciencedirect.com/journal/medicine-in-drug-discovery/vol/22/suppl/C",
+            "https://pubmed.ncbi.nlm.nih.gov/36751934/",
+            "https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med_pharmacologypharmacy"
+        ]
+    },
+    {
+        "scenario": "A tech enthusiast is looking to purchase a new gaming console. They read reviews on CNET for hardware specifications, check out the latest news on TechCrunch about upcoming technology trends, and use Metacritic to compare game ratings, ensuring they make an informed purchasing decision.",
+        "urls": [
+            "https://www.cnet.com/tech/gaming/best-handheld-gaming-device/",
+            "https://www.metacritic.com/news/reviews-for-the-asus-rog-xbox-ally-x/",
+            "https://techcrunch.com/2020/11/06/review-sonys-playstation-5-is-here-but-next-generation-gaming-is-still-on-its-way/",
+            "https://www.cnet.com/tech/gaming/ps5-slim-vs-ps5-digital-vs-ps5-pro-every-feature-compared/",
+            "https://techcrunch.com/2020/11/06/review-sonys-playstation-5-is-here-but-next-generation-gaming-is-still-on-its-way/",
+            "https://www.metacritic.com/browse/game/all/all/2023/",
+            "https://techcrunch.com/category/gaming/",
+            "https://www.cnet.com/tech/gaming/",
+            "https://www.metacritic.com/pictures/best-pc-games-of-2024/"
+        ]
+    },
+    {
+        "scenario": "A web developer is learning to integrate a new JavaScript library into their project. GitHub hosts the library's source code and documentation, Stack Overflow features community Q&A for troubleshooting, and MDN Web Docs offers official web standards information. This trio of APIs supports effective learning and problem-solving.",
+        "urls": [
+            "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries",
+            "https://stackoverflow.com/questions/67354361/how-to-create-a-javascript-library",
+            "https://github.com/selfrefactor/useful-javascript-libraries",
+            "https://github.com/documentationjs/documentation",
+            "https://stackoverflow.com/questions/35800068/how-can-i-generate-javascript-api-documentation-for-github-pages",
+            "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+            "https://stackoverflow.com/questions/tagged/javascript",
+            "https://github.com/WebAssembly/design/issues/867",
+            "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript"
+        ]
+    },
+    {
+        "scenario": "A developer is embarking on a new web project. They use GitHub to manage their code repository, post questions on Stack Overflow for troubleshooting, and refer to W3Schools for coding tutorials and best practices to enhance their skills as they develop the project.",
+        "urls": [
+            "https://github.com/topics/project-management",
+            "https://stackoverflow.com/questions/72408198/scenario-development-and-production-code-management-with-git",
+            "https://www.w3schools.com/git/git_intro.asp?remote=github",
+            "https://stackoverflow.com/",
+            "https://github.com/dotnet/runtime/issues/9195",
+            "https://www.w3schools.com/css/css_overflow.asp",
+            "https://www.w3schools.com/tutorials/",
+            "https://github.com/topics/w3schools",
+            "https://stackoverflow.com/questions/4662304/online-html-css-javascript-learning-reference-alternative-to-w3schools"
+        ]
+    },
+    {
+        "scenario": "An entrepreneur looking to launch a new tech product needs to assess existing patents. The WIPO API provides information about global intellectual property rights, while Espacenet offers access to European patent data, and the USPTO API gives details on U.S. patents. This combination enables a comprehensive patent landscape analysis, crucial for avoiding infringement.",
+        "urls": [
+            "https://www.wipo.int/en/web/patents",
+            "https://www.uspto.gov/patents/search",
+            "https://www.uspto.gov/patents/search",
+            "https://www.wipo.int/en/web/patentscope",
+            "https://worldwide.espacenet.com/",
+            "https://www.wipo.int/publications/en/series/index.jsp?id=137",
+            "https://www.uspto.gov/sites/default/files/documents/oce-aipd-2023.pdf"
+        ]
+    },
+    {
+        "scenario": "A small business owner is creating a marketing campaign for their handmade products. Etsy serves as the marketplace for their goods, Pinterest helps them gather visual inspiration and trends, and Unsplash provides high-quality images for their promotional materials.",
+        "urls": [
+            "https://www.pinterest.com/tizzitco/handmade-business-marketing/",
+            "https://www.etsy.com/market/product_strategy?ref=lp_queries_external_top-2",
+            "https://unsplash.com/photos/young-asia-businesswoman-packing-glass-use-bubble-wrap-for-packing-support-damage-fragile-product-in-home-office-at-night-small-business-owner-online-market-delivery-lifestyle-freelance-concept-xblfMx07pwk",
+            "https://www.pinterest.com/tizzitco/handmade-business-social-media-ideas/",
+            "https://www.pinterest.com/drgillustration/visual-merchandising-inspiration/",
+            "https://www.etsy.com/featured/DIY-craft-projects",
+            "https://unsplash.com/blog/the-art-of-minimalism-with-mathilde/"
+        ]
+    },
+    {
+        "scenario": "An investor is considering entering the cryptocurrency market. They visit CoinDesk to read the latest news and trends surrounding digital currencies. Then, they check CoinMarketCap to analyze the current prices and market capitalizations of various cryptocurrencies. Finally, they go to Investopedia to familiarize themselves with key terms and investment strategies related to cryptocurrencies.",
+        "urls": [
+            "https://www.coindesk.com/",
+            "https://coinmarketcap.com/new/",
+            "https://www.investopedia.com/cryptocurrency-news-5114163",
+            "https://coinmarketcap.com/",
+            "https://www.coindesk.com/price",
+            "https://www.investopedia.com/articles/forex/121815/bitcoins-price-history.asp",
+            "https://www.investopedia.com/investing-in-crypto-6502543",
+            "https://coinmarketcap.com/academy/article/a-beginner-s-guide-to-investing-in-cryptocurrencies",
+            "https://www.coindesk.com/markets/2025/10/09/investors-are-now-using-wall-street-s-age-old-strategy-to-invest-in-crypto-bitwise-ceo-says"
+        ]
+    },
+    {
+        "scenario": "A tech-savvy consumer is looking to purchase a new laptop. Consumer Reports provides rigorous product testing and ratings, CNET offers detailed reviews and comparisons, and The Verge shares the latest tech news and trends. This mix empowers the consumer with trustworthy information for an informed buying decision.",
+        "urls": [
+            "https://www.cnet.com/tech/computing/best-laptop/",
+            "https://www.consumerreports.org/electronics-computers/laptops-chromebooks/best-windows-laptops-a8078036647/",
+            "https://www.theverge.com/21250695/best-laptops",
+            "https://www.consumerreports.org/electronics-computers/laptops-chromebooks/buying-guide/",
+            "https://www.cnet.com/tech/computing/best-laptop/",
+            "https://www.theverge.com/21250695/best-laptops",
+            "https://www.cnet.com/tech/computing/best-windows-laptop/",
+            "https://www.theverge.com/laptops/archives/11",
+            "https://www.consumerreports.org/laptop-computers/what-laptop-trends-to-expect/"
+        ]
+    },
+    {
+        "scenario": "A movie enthusiast planning a movie night would check IMDb for cast details and trivia, Rotten Tomatoes for critic scores and audience reviews, and Metacritic for an aggregated score of the film's critical reception. Without any of these APIs, they would miss important information that influences their movie selection.",
+        "urls": [
+            "https://www.imdb.com/search/title/?keywords=cast",
+            "https://www.rottentomatoes.com/m/f1_the_movie/cast-and-crew",
+            "https://www.metacritic.com/game/moviecat-movie-trivia-game/details/",
+            "https://www.metacritic.com/",
+            "https://www.rottentomatoes.com/",
+            "https://www.imdb.com/list/ls524288400/",
+            "https://www.metacritic.com/browse/movie/",
+            "https://www.imdb.com/list/ls590304929/",
+            "https://www.rottentomatoes.com/"
+        ]
+    },
+    {
+        "scenario": "A social media marketer is crafting a campaign for a new product launch. They use Facebook to analyze demographic data and target audiences, Instagram to draw visual inspiration and gauge current trends, and Pinterest to explore creative content ideas and user engagement patterns. Each API offers distinct insights crucial for an effective marketing strategy.",
+        "urls": [
+            "https://www.facebook.com/business/insights/tools/audience-insights",
+            "https://www.instagram.com/p/CnsCtdQBSdt/",
+            "https://www.pinterest.com/pin/609674868324815946/",
+            "https://www.instagram.com/reel/DPZKRO6iDGv/",
+            "https://www.pinterest.com/pin/visual-inspiration-trending-in-2025-in-2025--4433299629450774/",
+            "https://www.facebook.com/pndstudiodesign/posts/web-design-trends-inspired-by-instagrams-ui-and-visualshttpswwwwebdesignorgweb-d/793648536100224/",
+            "https://www.pinterest.com/ideas/content-engagement-ideas/905858622479/",
+            "https://www.facebook.com/groups/868876935222403/posts/1167427805367313/",
+            "https://www.instagram.com/reel/DQcS4gLkVRK/"
+        ]
+    },
+    {
+        "scenario": "A film buff is deciding on what to watch during movie night. They use IMDb for cast and crew details, Rotten Tomatoes for critic and audience ratings, and Netflix to find streaming availability. Each API offers critical, unique information, and any single one missing would limit their ability to make an informed viewing choice.",
+        "urls": [
+            "https://www.imdb.com/list/ls074225064/",
+            "https://www.netflix.com/tudum/articles/best-family-movies-on-netflix",
+            "https://www.rottentomatoes.com/browse/movies_at_home",
+            "https://www.imdb.com/chart/top/",
+            "https://www.netflix.com/tudum/top10",
+            "https://www.rottentomatoes.com/browse/movies_at_home/sort:popular",
+            "https://www.rottentomatoes.com/browse/movies_at_home",
+            "https://www.imdb.com/whats-on-tv/",
+            "https://www.netflix.com/"
+        ]
+    },
+    {
+        "scenario": "A user is considering buying a new health supplement and wants to ensure its efficacy and safety. They consult Consumer Reports for product reviews, Healthline for general information on the supplement’s active ingredients, and the Mayo Clinic for reputable medical advice on its use.",
+        "urls": [
+            "https://www.consumerreports.org/health/supplements/these-supplements-are-popular-do-they-actually-work-a5655459970/",
+            "https://www.healthline.com/health/nutrition/dietary-supplements",
+            "https://www.mayoclinic.org/drugs-supplements"
+        ]
+    },
+    {
+        "scenario": "An inventor is looking to file a new patent. They first use the USPTO API to understand the patent application process. Then, they search existing patents using Google Patents to ensure their idea is novel. To gather legal insights and potential conflicts, they consult LexisNexis for relevant case law. Finally, they check WIPO for international patent regulations relevant to their invention.",
+        "urls": [
+            "https://www.uspto.gov/patents/basics/patent-process-overview",
+            "https://patents.google.com/patent/US11341323B1/en",
+            "https://www.wipo.int/edocs/mdocs/aspac/en/wipo_ip_mnl_3_18/wipo_ip_mnl_3_18_p_1.pdf",
+            "https://www.lexisnexis.com/pdf/intellectual-property/PREPARE-The-3-Best-USPTO-Programs-For-Expedited-Examination-Law360.pdf",
+            "https://www.uspto.gov/patents/basics/apply",
+            "https://www.wipo.int/en/web/patents/protection",
+            "https://www.lexisnexis.com/community/amp-insights/84/are-you-prepared-for-design-patent-application-success",
+            "https://patents.google.com/patent/US11341323B1/en",
+            "https://www.uspto.gov/patents/basics/patent-process-overview",
+            "https://www.wipo.int/en/web/patents/protection",
+            "https://patents.google.com/patent/US7171615B2/en",
+            "https://www.lexisnexis.com/documents/pdf/20090312124616_large.pdf"
+        ]
+    },
+    {
+        "scenario": "An investor interested in cryptocurrency wants to analyze the current market. They start with CoinMarketCap to track real-time prices and market capitalization. Then they read CoinDesk for news and expert opinions on market trends, and finally, they use TradingView for in-depth technical analysis of price movements.",
+        "urls": [
+            "https://coinmarketcap.com/",
+            "https://www.coindesk.com/price",
+            "https://www.tradingview.com/markets/cryptocurrencies/prices-all/",
+            "https://coinmarketcap.com/",
+            "https://www.coindesk.com/price",
+            "https://www.tradingview.com/markets/cryptocurrencies/prices-all/",
+            "https://www.coindesk.com/",
+            "https://coinmarketcap.com/charts/",
+            "https://www.tradingview.com/markets/cryptocurrencies/"
+        ]
+    },
+    {
+        "scenario": "A journalist is researching current events for an article. They use Google News to aggregate headlines from various sources, BBC News for in-depth reporting on international issues, and The Guardian for opinion pieces and analysis, ensuring a well-rounded perspective on the topic.",
+        "urls": [
+            "https://www.bbc.com/news/world",
+            "https://www.theguardian.com/world",
+            "https://news.google.com/",
+            "https://www.bbc.com/news/world",
+            "https://www.theguardian.com/world/series/dispatch",
+            "https://news.google.com/articles/CAIiEGSgL8k0rRKRmL9mDFloJ9EqFggEKg4IACoGCAowiuQwMNHHBjDpmQw?hl=en-US&gl=US&ceid=US%3Aen",
+            "https://www.theguardian.com/uk/commentisfree",
+            "https://www.bbc.com/culture/tags/opinion",
+            "https://news.google.com/articles/CBMiVGh0dHBzOi8vd3d3LmRldmV4LmNvbS9uZXdzL29waW5pb24taXQtcy10aW1lLXRvLXRhbGstYWJvdXQtdGhlLWVib2xhLWdvbGQtcnVzaC05NTc3N9IBAA?hl=en-ZA&gl=ZA&ceid=ZA%3Aen"
+        ]
+    },
+    {
+        "scenario": "A traveler planning a vacation uses TripAdvisor to read reviews of potential destinations, Booking.com to find accommodations, and Weather Underground to check the expected weather conditions during their travel dates, ensuring they choose the best location and timing for their trip.",
+        "urls": [
+            "https://www.booking.com/articles/top-travel-destinations-2023.html",
+            "https://www.wunderground.com/history/",
+            "https://www.booking.com/placestostay/country/id.html",
+            "https://www.wunderground.com/cat6/eclipse-mania-2017-where-will-you-be",
+            "https://www.wunderground.com/",
+            "https://www.booking.com/articles/travelpredictions2025.en-gb.html"
+        ]
+    },
+    {
+        "scenario": "A researcher studying the impact of climate change might use the EPA API for regulatory data on emissions, Greenpeace for advocacy reports and campaigns, National Geographic for educational articles on environmental issues, and Live Science for the latest studies and discoveries related to climate science.",
+        "urls": [
+            "https://www.epa.gov/climate-change/climate-change-regulatory-actions-and-initiatives",
+            "https://www.greenpeace.org/southeastasia/climate-change-2/",
+            "https://www.epa.gov/sites/default/files/2015-08/documents/greenpeace-petition.pdf",
+            "https://www.livescience.com/now-or-never-ipcc-report",
+            "https://www.nationalgeographic.com/environment/article/top-five-forest-stories-of-2010",
+            "https://www.livescience.com/planet-earth/climate-change"
+        ]
+    },
+    {
+        "scenario": "A patient is researching medication options for their newly prescribed treatment. They start by looking up the specific drug on Drugs.com for detailed information about its uses, side effects, and interactions. Next, they consult the FDA API to review any safety warnings or recalls related to the medication. Finally, they turn to WebMD for general health advice and potential lifestyle changes to consider while taking the medication. Each API provides unique and essential information that contributes to a comprehensive understanding of the treatment.",
+        "urls": [
+            "https://www.drugs.com/sfx/",
+            "https://www.fda.gov/drugs/find-information-about-drug/finding-and-learning-about-side-effects-adverse-reactions",
+            "https://www.webmd.com/a-to-z-guides/drug-side-effects-explained",
+            "https://www.drugs.com/drug_interactions.html",
+            "https://www.webmd.com/interaction-checker/default.htm",
+            "https://www.fda.gov/drugs/resources-drugs/drug-interactions-what-you-should-know",
+            "https://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements",
+            "https://www.drugs.com/fda_alerts.html",
+            "https://www.webmd.com/a-to-z-guides/drug-side-effects-explained",
+            "https://www.webmd.com/a-to-z-guides/features/manage-drug-side-efects",
+            "https://www.fda.gov/consumers/consumer-updates/mixing-medications-and-dietary-supplements-can-endanger-your-health",
+            "https://www.drugs.com/article/preventing-drug-interactions.html",
+            "https://www.webmd.com/interaction-checker/default.htm",
+            "https://www.drugs.com/",
+            "https://www.fda.gov/about-fda/non-profit-and-other-mous/mou-225-10-0021"
+        ]
+    },
+    {
+        "scenario": "A social media manager is planning a cross-platform marketing campaign. They analyze demographics and engagement statistics using Facebook, track trending topics on Twitter/X, and explore visual content strategies on Instagram. Each platform's unique characteristics are vital for crafting an effective campaign.",
+        "urls": [
+            "https://www.facebook.com/business/insights/tools/audience-insights",
+            "https://www.instagram.com/p/CHGtwr6j0D4/",
+            "https://www.instagram.com/p/DOinME8ki1D/",
+            "https://www.facebook.com/groups/266202587102686/posts/2419967068392883/",
+            "https://www.netflix.com/title/80223685",
+            "https://www.instagram.com/reel/DQ6aVl1D_2s/",
+            "https://www.facebook.com/mrrubelislam33/posts/-instagram-marketing-strategies-for-faster-growth-in-2025-as-instagram-continues/122153669774496095/",
+            "https://www.netflix.com/id/title/80057883"
+        ]
+    },
+    {
+        "scenario": "A foodie wants to plan a special dinner and needs to find the best restaurant options. They use OpenTable to make a reservation, Yelp for customer reviews and ratings, and the Michelin Guide for recognition of quality dining experiences. Each API provides unique information, and omitting one would result in an incomplete picture of the restaurant landscape.",
+        "urls": [
+            "https://guide.michelin.com/tw/en/taipei-region/taipei/restaurants",
+            "https://www.opentable.com/features/best-fine-dining-restaurants-los-angeles-ca-hollywood",
+            "https://www.opentable.com/nearby/restaurants-near-me-manila-philippines",
+            "https://guide.michelin.com/en/restaurants",
+            "https://guide.michelin.com/en/restaurants",
+            "https://www.opentable.com/blog/michelin-star-restaurants-california/"
+        ]
+    },
+    {
+        "scenario": "A fashion enthusiast is putting together a wardrobe for the upcoming season. They browse Vogue for the latest runway trends, Elle for celebrity style inspiration, and Harper's Bazaar for beauty tips and product recommendations. Each API serves a distinct area of fashion and beauty, and dropping any would diminish the depth of their fashion knowledge.",
+        "urls": [
+            "https://www.elle.com/fashion/trend-reports/",
+            "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear",
+            "https://www.harpersbazaar.com/uk/fashion/shows/g45044661/spring-summer-2024-fashion-shows-trends/",
+            "https://www.vogue.com/article/best-celebrity-outfits",
+            "https://www.elle.com/fashion/shopping/a68816998/best-celebrity-style-october-2025/",
+            "https://www.harpersbazaar.com/fashion/trends/a66037663/best-fall-outfts/",
+            "https://www.vogue.com/article/vogue-wardrobe-essentials-guide",
+            "https://www.harpersbazaar.com/uk/fashion/shopping/a14587839/how-to-be-more-stylish/",
+            "https://www.elle.com/uk/fashion/a36340010/how-to-dress/"
+        ]
+    },
+    {
+        "scenario": "A graduate student is conducting research for their thesis on climate change impacts. They first use Google Scholar to find a broad range of scholarly articles, then narrow down their search using JSTOR for specific historical journals, and finally utilize Semantic Scholar to access AI-generated summaries of the most relevant papers, ensuring they cover all necessary perspectives.",
+        "urls": [
+            "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:climate_change",
+            "https://www.jstor.org/stable/pdf/24872346.pdf",
+            "https://www.semanticscholar.org/paper/A-review-of-the-global-climate-change-impacts%2C-and-Abbass-Qasim/16d468609c73fe5588c1bbd0418d57e1c2b760a9",
+            "https://www.jstor.org/stable/43299707",
+            "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:climate_change",
+            "https://www.semanticscholar.org/paper/Climate-change-and-society-in-the-15th-to-18th-Degroot/ae77b535db843ec670525dc4c4ae9ad6cdb6b1ba",
+            "https://www.semanticscholar.org/paper/AI-and-machine-learning-in-climate-change-research%3A-Etukudoh-Hamdan/eeb9dfc08d44e587279327defe6bdd0081cd5c86",
+            "https://www.jstor.org/stable/27283431",
+            "https://scholar.google.com/citations?user=27qcj1UAAAAJ&hl=id"
+        ]
+    },
+    {
+        "scenario": "A consumer is looking to make informed financial decisions regarding loans and credit cards. They rely on Consumer Reports for product reviews, Bankrate for comparing loan rates, and Credit Karma to check their credit score.",
+        "urls": [
+            "https://www.consumerreports.org/money/credit-cards/credit-cards-with-the-best-perks-a1118759495/",
+            "https://www.bankrate.com/loans/loans-comparison-calculator/",
+            "https://www.creditkarma.com/free-credit-score"
+        ]
+    },
+    {
+        "scenario": "A graduate student researching literature reviews for their thesis accesses Project MUSE for peer-reviewed journals, then checks JSTOR for historical articles relevant to their topic. They conclude their research by visiting Academia.edu to find papers uploaded by other researchers, enriching their bibliography with contemporary studies.",
+        "urls": [
+            "https://www.jstor.org/stable/20451692",
+            "https://www.academia.edu/20417534/Writing_an_Effective_Literature_Review",
+            "https://muse.jhu.edu/journal/532",
+            "https://www.jstor.org/stable/25595522",
+            "https://www.academia.edu/Documents/in/Historical_Literature",
+            "https://muse.jhu.edu/journal/376",
+            "https://muse.jhu.edu/journal/261",
+            "https://www.jstor.org/journal/contlite",
+            "https://www.academia.edu/Documents/in/Contemporary_Literature"
+        ]
+    },
+    {
+        "scenario": "A film enthusiast is deciding which movies to watch over the weekend and wants to evaluate their options based on reviews. IMDb provides comprehensive film details, Rotten Tomatoes gives aggregated critic reviews, and Metacritic offers a meta-score that summarizes critical reception, ensuring they make an informed choice.",
+        "urls": [
+            "https://www.rottentomatoes.com/browse/movies_at_home/sort:popular",
+            "https://www.imdb.com/list/ls000766361/",
+            "https://www.metacritic.com/movie/",
+            "https://www.imdb.com/",
+            "https://www.rottentomatoes.com/",
+            "https://www.metacritic.com/",
+            "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:popular",
+            "https://www.imdb.com/list/ls545836395/",
+            "https://www.metacritic.com/browse/movie/all/all/current-year/"
+        ]
+    },
+    {
+        "scenario": "An amateur astronomer wants to plan a night of stargazing. They start by checking NASA's website for upcoming astronomical events and missions. Then they visit Space.com for news about recent discoveries and celestial events. To enhance their viewing experience, they consult Sky & Telescope for detailed observing guides and tips on viewing specific celestial bodies.",
+        "urls": [
+            "https://www.nasa.gov/blogs/watch-the-skies/2024/01/16/2024-highlights-when-where-to-watch-the-skies/",
+            "https://www.space.com/news",
+            "https://skyandtelescope.org/astronomy-resources/stargazing-basics/"
+        ]
+    },
+    {
+        "scenario": "A film critic preparing for a review of a new release needs to gather comprehensive information. They use IMDb for basic film details, Rotten Tomatoes for audience scores, and Metacritic for aggregated critic reviews to form a well-rounded opinion.",
+        "urls": [
+            "https://www.imdb.com/calendar/",
+            "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:newest",
+            "https://www.metacritic.com/browse/movie/all/all/all-time/new/",
+            "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh",
+            "https://www.metacritic.com/browse/movie/all/all/current-year/",
+            "https://www.imdb.com/list/ls574359481/",
+            "https://www.metacritic.com/",
+            "https://www.rottentomatoes.com/",
+            "https://www.imdb.com/it/poll/rCbOdEmd_BkybM2_4wgP5Q/?ref_=po_hm_poll_8"
+        ]
+    },
+    {
+        "scenario": "A social media manager is analyzing public sentiment regarding a new product launch. They monitor Twitter for real-time reactions, explore Reddit for in-depth discussions and opinions, and check Quora for expert answers and public inquiries about the product. All three platforms offer unique insights into consumer sentiment that would be lost without any one of them.",
+        "urls": [
+            "https://www.quora.com/If-youre-creating-a-new-product-is-it-better-to-quickly-release-it-and-see-how-the-general-public-reacts-or-is-it-better-to-do-extensive-research-before-releasing-it",
+            "https://www.netflix.com/at-en/title/81026218",
+            "https://www.quora.com/Which-algorithms-can-I-use-for-sentiment-analysis-of-Twitter-data-using-emoticons-and-keywords",
+            "https://www.netflix.com/tudum/articles/kanye-is-neither-created-nor-destroyed-he-just-changes-form",
+            "https://www.quora.com/I-want-to-know-what-people-think-of-a-new-product-before-I-buy-it-What-are-some-good-ways-to-research-products"
+        ]
+    },
+    {
+        "scenario": "An investor is looking to understand the cryptocurrency market. They use CoinMarketCap for real-time data on various cryptocurrencies, Yahoo Finance for financial news and trends, and NPR for insightful analysis on the implications of cryptocurrency in the economy.",
+        "urls": [
+            "https://coinmarketcap.com/",
+            "https://finance.yahoo.com/markets/crypto/all/",
+            "https://www.npr.org/2025/01/06/nx-s1-5248284/bitcoin-rally-crypto-trump",
+            "https://coinmarketcap.com/",
+            "https://finance.yahoo.com/markets/crypto/most-active/",
+            "https://www.npr.org/tags/578669566/cryptocurrencies/archive?date=5-31-2022",
+            "https://finance.yahoo.com/news/crypto-markets-rebound-us-government-140617689.html",
+            "https://www.npr.org/2022/07/01/1109275677/how-much-influence-does-the-cryptoverse-have-on-the-wider-economy",
+            "https://coinmarketcap.com/academy/article/cryptos-role-in-times-of-political-and-economic-uncertainty"
+        ]
+    },
+    {
+        "scenario": "An aspiring web developer is looking to enhance their skills. They turn to Coursera for accredited courses from universities, Skillshare for project-based lessons from industry professionals, and Khan Academy for free foundational tutorials, creating a well-rounded learning experience that covers various aspects of web development.",
+        "urls": [
+            "https://www.coursera.org/courses?query=web%20development",
+            "https://www.skillshare.com/en/user/byol?srsltid=AfmBOorsocWywkP6-4p50b2Pyh_jiS44bopEow3MAkBebha1n1VFRn1U",
+            "https://www.khanacademy.org/khan-for-educators",
+            "https://www.coursera.org/courses?query=web%20development&productTypeDescription=Guided%20Projects",
+            "https://www.skillshare.com/en/classes/full-stack-web-development-for-beginners-part-4-final-project-node-express-and-mongodb/35046322?srsltid=AfmBOor6HIq64neAXvI8QRSz_9tuDGXL5YJvCZCRNIFaA7ZAz44oeGhO",
+            "https://www.khanacademy.org/computing/computer-programming/html-css",
+            "https://www.coursera.org/courses?query=web%20development",
+            "https://www.khanacademy.org/computing/computer-programming",
+            "https://www.skillshare.com/en/classes/understanding-web-development-a-beginners-guide-to-the-web/1755504373?srsltid=AfmBOop-tSb7CiobCdvVDOd8jhE9i2QH_aqHmjEDL-ETFNOQlE4nmIs9"
+        ]
+    },
+    {
+        "scenario": "A student is working on a project about space exploration and needs diverse sources of information. NASA offers primary data from space missions, National Geographic provides beautifully illustrated articles on space science, and Live Science gives up-to-date news on scientific discoveries.",
+        "urls": [
+            "https://www.nasa.gov/missions/",
+            "https://www.livescience.com/space/space-exploration/coolest-space-missions-coming-in-2025",
+            "https://www.nationalgeographic.com/science/article/artemis-2-moon-mission-astronauts",
+            "https://www.nationalgeographic.com/science/topic/space",
+            "https://www.nasa.gov/history/90-years-of-our-changing-views-of-earth/",
+            "https://www.livescience.com/62042-helmets-one-strange-rock.html",
+            "https://www.livescience.com/space",
+            "https://www.nasa.gov/international-space-station/space-station-research-and-technology/latest-news-from-space-station-research/",
+            "https://www.nationalgeographic.com/science/topic/space"
+        ]
+    },
+    {
+        "scenario": "A traveler is planning a trip to Italy. They use Booking.com to find and book accommodations, TripAdvisor to read reviews and get recommendations on restaurants and attractions, and Lonely Planet for travel tips and cultural insights, ensuring a well-rounded travel experience.",
+        "urls": [
+            "https://www.booking.com/country/it.html",
+            "https://www.lonelyplanet.com/destinations/italy",
+            "https://www.booking.com/country/it.html",
+            "https://www.lonelyplanet.com/articles/travel-hack-how-to-choose-the-best-hotel",
+            "https://www.lonelyplanet.com/destinations/italy",
+            "https://www.booking.com/hotel/it/the-rabbit-hole-roma3.en-gb.html"
+        ]
+    },
+    {
+        "scenario": "A home cook is preparing for a dinner party. They use Allrecipes to find a variety of recipes, Yelp to locate nearby grocery stores with the best reviews, and Food Network for cooking tips and techniques from professional chefs, ensuring a successful meal.",
+        "urls": [
+            "https://www.allrecipes.com/vintage-dinner-party-recipes-11828423",
+            "https://www.foodnetwork.com/recipes/packages/comfort-foods/easy-comfort-food-recipes/easy-comfort-food-recipes",
+            "https://www.yelp.com/article/dinner-party-guide-2025",
+            "https://www.foodnetwork.com/recipes/packages/weekend-cooking/impressive-yet-foolproof-dinner-party-mains",
+            "https://www.allrecipes.com/gallery/fancy-dinner-recipes/",
+            "https://www.yelp.com/nearme/grocery-stores",
+            "https://www.allrecipes.com/store-bought-bakery-pumpkin-pie-taste-test-8402398",
+            "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/good-chop-review",
+            "https://www.foodnetwork.com/recipes/packages/weekend-cooking/impressive-yet-foolproof-dinner-party-mains",
+            "https://www.allrecipes.com/vintage-dinner-party-recipes-11828423",
+            "https://www.yelp.com/article/dinner-party-guide-2025",
+            "https://www.foodnetwork.com/fn-dish/recipes/11-tricks-from-michelin-starred-chefs",
+            "https://www.allrecipes.com/article/ingredients-professional-cooks-use-to-make-food-taste-better/",
+            "https://www.yelp.com/search?cflt=cookingclasses&find_loc=San+Francisco+Bay+Area%2C+CA"
+        ]
+    },
+    {
+        "scenario": "A home buyer is looking for properties in a certain area. They use Zillow for comprehensive listings and property value estimates, Trulia for neighborhood insights and reviews, and Redfin for real-time market data and home tours. Each site offers distinct, critical information that a home buyer needs to make an informed decision, and removing any would limit their options.",
+        "urls": [
+            "https://www.zillow.com/browse/homes/",
+            "https://www.trulia.com/",
+            "https://www.redfin.com/",
+            "https://www.trulia.com/blog/tech/know-neighborhood-with-trulia/",
+            "https://www.redfin.com/blog/how-to-decide-where-to-live/",
+            "https://www.zillow.com/agents/real-estate-research-tools/",
+            "https://www.zillow.com/research/data/",
+            "https://www.redfin.com/news/data-center/",
+            "https://www.trulia.com/"
+        ]
+    },
+    {
+        "scenario": "A legal researcher is preparing for a case involving recent legislative changes. They rely on Congress.gov to access the latest bills and amendments, Law360 for in-depth legal analysis and updates, and the Supreme Court API for case law that may impact their legal arguments, ensuring comprehensive coverage of the relevant legal landscape.",
+        "urls": [
+            "https://www.law360.com/",
+            "https://www.supremecourt.gov/DocketPDF/18/18-9575/102239/20190611092122150_00000055.pdf"
+        ]
+    },
+    {
+        "scenario": "A law student preparing for a moot court competition would use PACER to access federal court case documents, Westlaw for an extensive database of legal resources and statutes, and FindLaw to help with legal research and understanding of state laws.",
+        "urls": [
+            "https://pacer.uscourts.gov/find-case",
+            "https://www.findlaw.com/litigation/filing-a-lawsuit/starting-the-case-initial-court-papers.html",
+            "http://www.westlaw.com/Link/Document/FullText?findType=L&pubNum=1000600&cite=USFRCPR17&originatingDoc=I21c5e1a04d8f1",
+            "https://www.findlaw.com/legal/law-students/surviving-law-school/westlaw-for-law-students.html",
+            "https://www.findlaw.com/state/education-laws.html",
+            "https://pacer.uscourts.gov/"
+        ]
+    },
+    {
+        "scenario": "A high school student is preparing for advanced placement exams and seeks resources. They use Khan Academy for foundational knowledge through videos, edX for a more structured course on a specific subject, and Coursera to access university-level lectures, enhancing their understanding and preparation.",
+        "urls": [
+            "https://www.khanacademy.org/computing/ap-computer-science-principles/ap-csp-exam-preparation",
+            "https://www.edx.org/learn/ap",
+            "https://www.coursera.org/learn/ap-physics-1",
+            "https://www.khanacademy.org/science/ap-college-physics-1",
+            "https://www.coursera.org/learn/intro-chemistry",
+            "https://www.edx.org/learn/ap",
+            "https://www.coursera.org/courses?query=mathematics",
+            "https://www.khanacademy.org/college-careers-more/college-admissions/making-high-school-count/introduction-mhsc/v/sal-khans-story-making-high-school-count"
+        ]
+    },
+    {
+        "scenario": "A healthcare researcher is investigating a new treatment for diabetes. Medical News Today provides the latest news articles on relevant studies, the Mayo Clinic offers patient information and clinical expertise, and PubMed gives access to peer-reviewed medical research. Removing any of these APIs would result in incomplete information for understanding the treatment's effectiveness.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/38892417/",
+            "https://www.mayoclinic.org/medical-professionals/digestive-diseases/news/researchers-study-novel-endoscopic-therapy-for-type-2-diabetes/mqc-20563134",
+            "https://www.medicalnewstoday.com/articles/calorie-restriction-plus-common-diabetes-drug-leads-to-higher-remission-rates",
+            "https://www.medicalnewstoday.com/articles/low-calorie-mediterranean-diet-and-exercise-may-help-lower-diabetes-risk",
+            "https://www.mayoclinic.org/medical-professionals/digestive-diseases/news/researchers-study-novel-endoscopic-therapy-for-type-2-diabetes/mqc-20563134",
+            "https://pubmed.ncbi.nlm.nih.gov/40544428/",
+            "https://pubmed.ncbi.nlm.nih.gov/38416773/",
+            "https://www.mayoclinic.org/medical-professionals/digestive-diseases/news/researchers-study-novel-endoscopic-therapy-for-type-2-diabetes/mqc-20563134",
+            "https://www.medicalnewstoday.com/articles/gut-microbiome-plays-key-role-managing-type-2-diabetes"
+        ]
+    },
+    {
+        "scenario": "A software developer is learning a new programming language and wants to enhance their skills. They begin by using Codecademy for structured lessons and interactive coding exercises. Next, they leverage GitHub to explore and contribute to open-source projects related to the language they are learning. Finally, they turn to Stack Overflow to ask specific coding questions and find answers from the community. Each API serves a different purpose in their learning process: foundational education, hands-on experience, and community support.",
+        "urls": [
+            "https://www.codecademy.com/",
+            "https://github.com/collections/learn-to-code",
+            "https://stackoverflow.com/questions/3391854/how-to-start-programming-from-scratch",
+            "https://github.com/MunGell/awesome-for-beginners",
+            "https://stackoverflow.com/questions/430767/whats-a-good-first-open-source-project",
+            "https://www.codecademy.com/projects/subject/open-source",
+            "https://stackoverflow.com/help/how-to-ask",
+            "https://www.codecademy.com/resources/blog/best-websites-software-for-programmers"
+        ]
+    },
+    {
+        "scenario": "A political science student is researching current political opinions ahead of an upcoming election. They begin by reading Politico for the latest political news and analysis. To understand public sentiment, they use RealClearPolitics to view polling data. Lastly, they check The Guardian for international perspectives on the election and potential outcomes.",
+        "urls": [
+            "https://www.politico.com/politics",
+            "https://www.theguardian.com/us-news/us-politics",
+            "https://www.realclearpolitics.com/",
+            "https://www.realclearpolitics.com/epolls/latest_polls/",
+            "https://www.politico.com/news/polls",
+            "https://www.theguardian.com/australia-news/ng-interactive/2025/may/02/australia-election-polls-latest-aus-opinion-poll-tracker-results-current-polling-survey-labor-vs-liberal-dutton-albanese",
+            "https://www.theguardian.com/world/2025/oct/27/geert-wilders-netherlands-dutch-muslims-fear-rise-of-far-right",
+            "https://www.politico.com/news/magazine/2024/01/05/unpredictable-events-2024-election-turmoil-experts-00133873",
+            "https://www.realclearpolitics.com/articles/2024/10/13/the_diplomats_who_would_not_learn_151774.html"
+        ]
+    },
+    {
+        "scenario": "A tech enthusiast is looking to buy a new smartphone. They begin their research with CNET for overall reviews and comparisons, check TechRadar for the latest news on upcoming devices, and delve into Engadget for detailed insights on user experience and features, ensuring they make an informed purchase.",
+        "urls": [
+            "https://www.cnet.com/tech/mobile/best-phone/",
+            "https://www.techradar.com/news/best-phone",
+            "https://www.engadget.com/mobile/smartphones/best-smartphones-140004900.html",
+            "https://www.cnet.com/tech/mobile/comparing-the-2026-phone-lineups-from-apple-samsung-google-and-everyone-else/",
+            "https://www.techradar.com/news/best-phone",
+            "https://www.engadget.com/mobile/smartphones/best-smartphones-140004900.html",
+            "https://www.cnet.com/tech/mobile/smartphone-buyers-care-even-less-about-ai-than-they-did-last-year-cnet-survey-finds/",
+            "https://www.techradar.com/pro/crossing-the-ai-threshold-redefining-how-consumers-use-their-mobile-devices",
+            "https://www.engadget.com/2012-06-18-sharp-teams-up-with-design-company-for-new-feel-ux-android-skin.html"
+        ]
+    },
+    {
+        "scenario": "A farmer is planning for crop planting and needs accurate weather forecasts. They use AccuWeather for detailed daily forecasts, the National Weather Service for official alerts and severe weather warnings, and Weather Underground to access hyperlocal weather data from nearby weather stations, ensuring they make informed decisions about planting times.",
+        "urls": [
+            "https://www.weather.gov/fgf/farm_info",
+            "https://www.wunderground.com/forecast/us/ny/farmingville/11738",
+            "https://www.weather.gov/apx/ag",
+            "https://www.weather.gov/enterprise/fi-app-2d"
+        ]
+    },
+    {
+        "scenario": "A journalist is researching a feature article on climate change. They browse Medium for personal stories and insights from individuals affected by climate issues. NPR provides investigative reports and expert interviews, while The Guardian offers global perspectives and news coverage on climate policies. Each API contributes unique viewpoints necessary for a well-rounded article.",
+        "urls": [
+            "https://www.theguardian.com/environment/2024/jan/02/hannah-ritchie-not-the-end-of-the-world-extract-climate-crisis",
+            "https://www.npr.org/transcripts/1231126567",
+            "https://medium.com/climatexi-com/best-climate-storytelling-examples-that-drove-action-7467511880fd",
+            "https://www.theguardian.com/environment/2025/jun/19/climate-misinformation-turning-crisis-into-catastrophe-ipie-report",
+            "https://medium.com/@pjjones_85337/eye-opening-report-on-climate-change-by-investigative-reporter-elizabeth-nickson-c3f879cfa315",
+            "https://www.npr.org/2023/11/14/1206506962/climate-change-affects-your-life-in-3-big-ways-a-new-report-warns",
+            "https://www.theguardian.com/environment/climate-crisis",
+            "https://www.npr.org/2025/11/10/nx-s1-5601876/trump-cop30-climate-brazil-belem",
+            "https://medium.com/purpose-and-social-impact/climate-2024-in-review-top-10-news-stories-shaping-our-and-the-planets-future-fefcba2f02d2"
+        ]
+    },
+    {
+        "scenario": "An investor is researching a potential stock purchase. Yahoo Finance provides real-time market data, Morningstar gives detailed financial analysis and ratings, while Seeking Alpha offers independent opinions and insights from various contributors. This combination allows for a thorough evaluation of investment opportunities.",
+        "urls": [
+            "https://www.morningstar.com/stocks/10-best-value-stocks-buy-long-term",
+            "https://finance.yahoo.com/research-hub/screener/undervalued_growth_stocks/",
+            "https://seekingalpha.com/article/4835326-4-best-value-and-growth-stocks-yes-they-can-coexist",
+            "https://finance.yahoo.com/",
+            "https://www.morningstar.com/",
+            "https://seekingalpha.com/",
+            "https://www.morningstar.com/",
+            "https://seekingalpha.com/",
+            "https://finance.yahoo.com/"
+        ]
+    },
+    {
+        "scenario": "A farmer is preparing for the planting season and needs detailed weather forecasts. They consult the National Weather Service for official forecasts, Windy for interactive meteorological data visualizations, and AccuWeather for localized weather alerts, thus obtaining a comprehensive view of upcoming weather patterns.",
+        "urls": [
+            "https://www.weather.gov/apx/ag",
+            "https://www.windy.com/heatmaps?50.057,15.873,8",
+            "https://www.weather.gov/",
+            "https://www.weather.gov/fgf/farm_info"
+        ]
+    },
+    {
+        "scenario": "A homebuyer is searching for a new house in a specific neighborhood. They browse Zillow for listings, Realtor.com for detailed property information, and Trulia for neighborhood insights and community statistics.",
+        "urls": [
+            "https://www.trulia.com/",
+            "https://www.zillow.com/browse/homes/",
+            "https://www.zillow.com/blog/new-draw-your-own-search-on-zillow-com-112355/",
+            "https://www.trulia.com/",
+            "https://www.trulia.com/neighborhoods/",
+            "https://www.zillow.com/research/data/"
+        ]
+    },
+    {
+        "scenario": "A healthcare provider is preparing for a community health workshop and needs reliable information on mental health statistics, resources for support groups, and general health information. The CDC provides national health data, NAMI offers support resources for mental illnesses, and MedlinePlus gives easy-to-understand health information that can be shared with the community.",
+        "urls": [
+            "https://www.cdc.gov/nchs/fastats/mental-health.htm",
+            "https://medlineplus.gov/",
+            "https://www.cdc.gov/nchs/data/nhsr/nhsr026.pdf"
+        ]
+    },
+    {
+        "scenario": "A hockey fan wants to stay updated on the latest NHL games and statistics. They visit NHL.com for official stats and scores, ESPN for sports news and analysis, and CBS Sports for game recaps and highlights. Each API provides different aspects of sports coverage, and omitting one would leave them less informed about the league.",
+        "urls": [
+            "https://www.espn.com/nhl/scoreboard",
+            "https://www.cbssports.com/nhl/scoreboard/",
+            "https://www.nhl.com/scores",
+            "https://www.nhl.com/news/topic/game-recaps/",
+            "https://www.espn.com/nhl/",
+            "https://www.cbssports.com/nhl/scoreboard/",
+            "https://www.nhl.com/news/",
+            "https://www.espn.com/nhl/",
+            "https://www.cbssports.com/nhl/"
+        ]
+    },
+    {
+        "scenario": "An investor is preparing to make trading decisions for the week. Reuters provides breaking news on market trends, Bloomberg offers in-depth analysis and data, and Yahoo Finance aggregates financial statistics and historical data. Without these combined insights, the investor would lack the necessary information to make informed trades.",
+        "urls": [
+            "https://www.reuters.com/markets/",
+            "https://finance.yahoo.com/topic/stock-market-news/",
+            "https://www.bloomberg.com/markets",
+            "https://finance.yahoo.com/news/8-important-financial-ratios-know-151456971.html",
+            "https://www.bloomberg.com/professional/insights/markets/elevating-investor-relations-using-data-to-drive-strategic-decisions/",
+            "https://www.reuters.com/markets/europe/inflation-weary-income-investors-may-look-aristocrats-2025-11-17/",
+            "https://finance.yahoo.com/quote/%5EGSPC/history/",
+            "https://www.bloomberg.com/markets/stocks",
+            "https://www.reuters.com/markets/global-market-data/"
+        ]
+    },
+    {
+        "scenario": "A student is preparing for college entrance exams and seeks online resources. Khan Academy provides free practice exercises, Coursera offers courses in relevant subjects, and edX features university-level content. This combination of APIs provides a diverse range of learning materials tailored for exam preparation.",
+        "urls": [
+            "https://www.coursera.org/articles/college-entrance-exams",
+            "https://www.khanacademy.org/test-prep",
+            "https://www.edx.org/learn/test-prep",
+            "https://www.khanacademy.org/",
+            "https://www.coursera.org/",
+            "https://www.coursera.org/articles/college-entrance-exams",
+            "https://www.edx.org/courses?q=free+online+courses",
+            "https://www.khanacademy.org/"
+        ]
+    },
+    {
+        "scenario": "A young couple is searching for their first home. They use Redfin to explore property listings that fit their budget and desired neighborhoods. They then check Zillow for historical property values and neighborhood insights, such as schools and community amenities. Finally, they use Trulia to read reviews and see crime rates in the areas they are considering. The combination of these APIs offers a well-rounded view of the real estate market, ensuring they make an informed decision.",
+        "urls": [
+            "https://www.redfin.com/",
+            "https://www.zillow.com/learn/home-selling-tips/",
+            "https://www.trulia.com/",
+            "https://www.zillow.com/research/data/",
+            "https://www.redfin.com/news/data-center/",
+            "https://www.trulia.com/zestimate/",
+            "https://www.trulia.com/neighborhoods/",
+            "https://www.zillow.com/lender-profile/TSIG6/",
+            "https://www.redfin.com/news/author/christin-camachoredfin-com/page/2/"
+        ]
+    },
+    {
+        "scenario": "A traveler is organizing a trip to Paris and needs to find accommodations and local attractions. They turn to TripAdvisor for hotel reviews, Booking.com for booking a traditional hotel stay, and Airbnb for exploring unique lodging options. Each API offers different types of accommodation information; without one, their planning would be incomplete.",
+        "urls": [
+            "https://www.booking.com/city/fr/paris.html",
+            "https://www.airbnb.com/paris-france/stays/hotels",
+            "https://www.booking.com/hotel/fr/unique-stay-in-paris.html",
+            "https://www.airbnb.com/paris-france/stays/boutique-hotels",
+            "https://www.airbnb.com/paris-france/things-to-do",
+            "https://www.booking.com/attractions/city/fr/paris.en-gb.html"
+        ]
+    },
+    {
+        "scenario": "A technology enthusiast is looking to stay updated on the latest gadgets and tech industry trends. They browse TechCrunch for startup news and product launches, check The Verge for consumer electronics reviews, and read Wired for articles discussing technology's impact on culture and society, providing a well-rounded view of current technology developments.",
+        "urls": [
+            "https://techcrunch.com/category/gadgets/",
+            "https://www.theverge.com/tech",
+            "https://www.wired.com/",
+            "https://www.wired.com/",
+            "https://techcrunch.com/tag/technology-trends/",
+            "https://www.theverge.com/tech",
+            "https://techcrunch.com/2025/11/13/the-10-companies-that-just-launched-from-betaworks-latest-startup-camp/",
+            "https://www.wired.com/story/thinking-machines-lab-first-product-fine-tune/",
+            "https://www.theverge.com/news/778636/nothing-ai-native-devices"
+        ]
+    },
+    {
+        "scenario": "A patient has been prescribed a new medication and wants to learn more about it. They start with WebMD to understand general information about the condition being treated. Next, they check RxList for detailed prescribing information, and finally, they visit Drugs.com for potential side effects and interactions with other medications.",
+        "urls": [
+            "https://www.drugs.com/",
+            "https://www.rxlist.com/",
+            "https://www.webmd.com/a-to-z-guides/questions-pharmacist-filling-prescriptions",
+            "https://www.webmd.com/a-to-z-guides/features/manage-drug-side-efects",
+            "https://www.drugs.com/medical_conditions.html",
+            "https://www.rxlist.com/",
+            "https://www.drugs.com/sfx/",
+            "https://www.webmd.com/drugs/ss/slideshow-medication-side-effects-not-to-ignore",
+            "https://www.rxlist.com/types_of_side_effects_and_fda_regulations/drugs-condition.htm"
+        ]
+    },
+    {
+        "scenario": "A public health researcher is conducting a study on the impact of climate change on disease patterns. They require data from Data.gov for government statistics, NOAA for climate data, and the CDC for health statistics to analyze correlations effectively.",
+        "urls": [
+            "https://data.gov/climate/ecosystem-vulnerability/ecosystem-vulnerability-tools/",
+            "https://www.noaa.gov/education/resource-collections/climate/climate-change-impacts",
+            "https://data.gov/climate/4/",
+            "https://www.noaa.gov/media-advisory/noaa-cdc-to-host-news-conference-in-dc-to-unveil-new-heat-forecast-tool-and-health-guidance",
+            "https://data.gov/climate/humanhealth/humanhealth-maps/"
+        ]
+    },
+    {
+        "scenario": "A traveler is planning a trip to Paris. They use Booking.com to secure accommodation, OpenTable to make restaurant reservations, and TripAdvisor to check reviews and rankings of attractions. This combination ensures they have a well-rounded travel experience.",
+        "urls": [
+            "https://www.booking.com/city/fr/paris.html",
+            "https://www.opentable.com/r/saint-germain-hotel-lutetia-paris",
+            "https://www.opentable.com/metro/fr/paris-restaurants",
+            "https://www.booking.com/attractions/fr/prgug1t3rfxe-dinner-at-the-eiffel-towers-madame-brasserie.html",
+            "https://www.booking.com/attractions/city/fr/paris.en-gb.html",
+            "https://www.opentable.com/landmark/restaurants-near-charles-de-gaulle-etoile"
+        ]
+    },
+    {
+        "scenario": "An academic researcher is gathering sources for a literature review. They use ProQuest for accessing dissertations and theses, JSTOR for archival journal articles, and ResearchGate to find recent studies and connect with authors. Each source provides different types of academic materials, and the absence of any would reduce the comprehensiveness of their research.",
+        "urls": [
+            "https://www.proquest.com/docview/2414754863?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses",
+            "https://www.jstor.org/journal/archivalissues"
+        ]
+    },
+    {
+        "scenario": "During a global health crisis, a nonprofit organization needs to coordinate humanitarian efforts. The Red Cross provides logistical support and volunteer mobilization, the WHO offers guidance on health protocols and epidemiological data, while MedlinePlus supplies accessible health information to the public, ensuring that all communication is clear and accurate.",
+        "urls": [
+            "https://www.redcross.org/about-us/our-work/international-services/international-disasters-and-crises.html?srsltid=AfmBOoptzlCYhJgNHWXyVSQRBcvIacCk-BExi9zxTO6l74f7NRleGR2E",
+            "https://www.who.int/news/item/11-12-2020-who-ifrc-sign-memorandum-of-understanding-on-emergency-medical-teams",
+            "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public",
+            "https://medlineplus.gov/ency/patientinstructions/000973.htm",
+            "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/coronavirus-safety.html?srsltid=AfmBOoqtqmZ7NrS96GBWgVIeSH5Ofka7g-agmZVZ1hAE2-K3EMsmIQ9w",
+            "https://medlineplus.gov/",
+            "https://www.who.int/news-room/fact-sheets/detail/legionellosis"
+        ]
+    },
+    {
+        "scenario": "A software developer looking to learn a new programming language would use Codecademy for structured lessons, Stack Overflow for troubleshooting coding questions, and GitHub to find and contribute to relevant open-source projects. Omitting any of these APIs would limit their learning resources and community support.",
+        "urls": [
+            "https://www.codecademy.com/resources/blog/how-to-learn-a-new-programming-language-fast",
+            "https://stackoverflow.com/questions/1020540/what-process-do-you-use-to-learn-a-new-programming-language",
+            "https://github.com/practical-tutorials/project-based-learning",
+            "https://www.codecademy.com/",
+            "https://github.com/collections/learn-to-code",
+            "https://stackoverflow.com/questions/2900308/introduction-to-computer-science-and-programming-for-a-beginner",
+            "https://github.com/Grow-with-Open-Source/Python-Projects",
+            "https://stackoverflow.com/questions/1161339/can-you-point-me-to-a-large-python-open-source-project",
+            "https://www.codecademy.com/projects/subject/open-source"
+        ]
+    },
+    {
+        "scenario": "A football fan wants to stay updated on their favorite team's performance. They visit NFL.com for official team rosters and stats, check ESPN for expert analysis and game previews, and read Yahoo Sports for the latest news articles and player updates to get a comprehensive view of the team's season.",
+        "urls": [
+            "http://www.espn.com/nfl/players",
+            "https://www.nfl.com/sitemap/html/rosters/2025/",
+            "https://sports.yahoo.com/nfl/teams/",
+            "https://www.espn.com/sports-betting/",
+            "https://sports.yahoo.com/updated-game-game-look-espns-162616124.html",
+            "https://www.nfl.com/news/nfl-picks-week-11-2025-nfl-season",
+            "https://sports.yahoo.com/",
+            "https://www.espn.com/nba/story/_/id/23772604/nba-rumors-free-agency-trade-buzz-rumblings-reports",
+            "https://www.nfl.com/players/bar025952/"
+        ]
+    },
+    {
+        "scenario": "A law student is preparing a case study for class and needs to gather legal precedents and case outcomes. LexisNexis provides a vast database of legal documents, FindLaw offers summaries and interpretations of various laws, and PACER allows access to federal court documents. If one API is missing, the student would lack critical legal information for their case study.",
+        "urls": [
+            "https://www.lexisnexis.com/community/insights/legal/b/product-features/posts/shepards-citation-guide-part-3-case-study",
+            "https://www.findlaw.com/legal/law-students/surviving-law-school/learning-judicial-precedent-a-q-a-with-bryan-garner.html",
+            "https://www.lexisnexis.com/blogs/za/b/legal/posts/can-new-technology-improve-case-outcomes",
+            "https://www.findlaw.com/legal/technology/legal-software/effective-case-management-how-to-control-litigation-outcomes-and.html",
+            "https://pacer.uscourts.gov/",
+            "https://pacer.uscourts.gov/",
+            "https://www.lexisnexis.com/en-us/products/courtlink.page",
+            "https://www.findlaw.com/legalblogs/strategist/millions-of-pacer-documents-made-free/"
+        ]
+    },
+    {
+        "scenario": "A science teacher is preparing a lesson on space exploration. They gather information from NASA for official mission data, Space.com for current news and articles on space events, and Scientific American for in-depth scientific discussions. Omitting any of these resources would leave a significant gap in the educational content provided to students.",
+        "urls": [
+            "https://www.nasa.gov/missions/",
+            "https://www.space.com/14532-10-greatest-nasa-science-missions-countdown.html",
+            "https://www.scientificamerican.com/article/new-glenn-rocket-launch-tests-jared-isaacmans-commercial-space-vision-for/",
+            "https://www.space.com/news",
+            "https://www.nasa.gov/news/recently-published/",
+            "https://www.scientificamerican.com/space-and-physics/",
+            "https://www.nasa.gov/humans-in-space/why-go-to-space/",
+            "https://www.scientificamerican.com/space-exploration/",
+            "https://www.space.com/"
+        ]
+    },
+    {
+        "scenario": "A patient is seeking information about their health conditions and potential treatments. They look up information on Cleveland Clinic for expert medical advice, use WebMD for general health articles, and consult Drugs.com for detailed medication information. Each of these sources provides crucial and distinct insights, making them essential for the patient's understanding of their health.",
+        "urls": [
+            "https://my.clevelandclinic.org/health",
+            "https://www.webmd.com/",
+            "https://www.drugs.com/news/doctors-warn-against-mouth-taping-during-sleep-126883.html",
+            "https://www.webmd.com/a-to-z-guides/health-topics",
+            "https://my.clevelandclinic.org/health/diseases",
+            "https://www.drugs.com/",
+            "https://www.drugs.com/drug_information.html"
+        ]
+    },
+    {
+        "scenario": "An educator creating a curriculum on environmental science needs engaging resources. They pull articles from National Geographic for high-quality visuals, Smithsonian Magazine for historical context, and Popular Science for current technological advances in conservation.",
+        "urls": [
+            "https://www.nationalgeographic.com/environment",
+            "https://www.smithsonianmag.com/category/our-planet/?page=18",
+            "https://www.popsci.com/environment/groundwater-sustainability/",
+            "https://www.nationalgeographic.com/environment",
+            "https://www.smithsonianmag.com/tag/environmental-preservation/",
+            "https://www.popsci.com/category/environment/page/68/",
+            "https://www.nationalgeographic.com/environment/article/paid-content-five-technologies-and-innovations-helping-to-protect-the-okavango",
+            "https://www.smithsonianmag.com/science-nature/five-revolutionary-technologies-helping-scientists-study-polar-bears-180981381/",
+            "https://www.popsci.com/technology/ai-marine-conservation/"
+        ]
+    },
+    {
+        "scenario": "A software developer is learning a new programming language and needs comprehensive resources. They use GitHub for project repositories, Stack Overflow for community-driven programming questions, and Codecademy for interactive coding lessons that help them build practical skills.",
+        "urls": [
+            "https://stackoverflow.com/questions/1020540/what-process-do-you-use-to-learn-a-new-programming-language",
+            "https://www.codecademy.com/",
+            "https://github.com/practical-tutorials/project-based-learning",
+            "https://www.codecademy.com/",
+            "https://github.com/practical-tutorials/project-based-learning",
+            "https://stackoverflow.com/questions/26771/rewarding-code-projects-for-complete-beginners",
+            "https://github.com/practical-tutorials/project-based-learning",
+            "https://stackoverflow.com/questions/17730026/reading-code-in-repositories-to-learn-good-programming-practices-is-it-good-or",
+            "https://www.codecademy.com/learn/learn-github-best-practices/modules/best-practices-for-teams-on-github/cheatsheet"
+        ]
+    },
+    {
+        "scenario": "A food lover is looking to dine out for a special occasion. They use OpenTable to make a reservation at their chosen restaurant, Yelp to read reviews and check ratings, and Bon Appétit for recommendations on the best dishes to try.",
+        "urls": [
+            "https://www.opentable.com/features/best-special-occasions-restaurants-new-york-ny",
+            "https://www.bonappetit.com/gallery/dinner-party-ideas?srsltid=AfmBOorwhloIufjjKYu1zgRiEbfryXxDYFTekm1CJ5DNHe4aoEWywD4a",
+            "https://www.yelp.com/article/top-100-date-night-restaurants",
+            "https://www.opentable.com/",
+            "https://www.bonappetit.com/story/staff-favorite-restaurant-meals-2022?srsltid=AfmBOorHJ_XBA_em_YNore14FaUTPVnY25WgReaM0pQGJ1m6kS9iVjZ4",
+            "https://www.bonappetit.com/story/best-new-restaurants-dishes-2025?srsltid=AfmBOoqbofCC9XBOh1roscH1ODVttZT94IfIA1W1nw1reMfHAHdCpIt_",
+            "https://www.opentable.com/lists/best-restaurants-in-america-for-2018"
+        ]
+    },
+    {
+        "scenario": "A college student is looking to supplement their learning in a challenging subject. They begin by enrolling in a course on Coursera for a structured approach with professional instructors. They then explore edX for additional courses and resources from reputable universities. Finally, they visit Khan Academy for quick video lessons and practice exercises to reinforce their understanding. This combination of APIs supports a comprehensive learning strategy, providing diverse resources for different learning styles.",
+        "urls": [
+            "https://www.coursera.org/",
+            "https://www.edx.org/",
+            "https://www.khanacademy.org/",
+            "https://www.coursera.org/courses?query=problem%20solving",
+            "https://www.edx.org/about/research-pedagogy?page=1",
+            "https://www.khanacademy.org/",
+            "https://www.edx.org/",
+            "https://www.coursera.org/",
+            "https://www.khanacademy.org/",
+            "https://www.khanacademy.org/math",
+            "https://www.coursera.org/",
+            "https://www.edx.org/",
+            "https://www.khanacademy.org/"
+        ]
+    },
+    {
+        "scenario": "A home cook is planning a dinner party. They browse Food Network for entertaining ideas, search Allrecipes for popular recipes, and check Epicurious for gourmet recipes and cooking tips to impress their guests, ensuring a diverse and appealing menu.",
+        "urls": [
+            "https://www.epicurious.com/recipes-menus/dinner-party-main-course-recipes-gallery",
+            "https://www.foodnetwork.com/recipes/packages/weekend-cooking/impressive-yet-foolproof-dinner-party-mains",
+            "https://www.allrecipes.com/vintage-dinner-party-recipes-11828423",
+            "https://www.allrecipes.com/gallery/best-dinner-recipes-of-all-time/",
+            "https://www.foodnetwork.com/recipes/dinner",
+            "https://www.epicurious.com/recipes-menus/most-popular-recipes-gallery",
+            "https://www.epicurious.com/expert-advice/dirty-secrets-of-a-home-cook-article",
+            "https://www.foodnetwork.com/fn-dish/recipes/cooking-tips-mothers-day",
+            "https://www.allrecipes.com/article/ingredients-professional-cooks-use-to-make-food-taste-better/"
+        ]
+    },
+    {
+        "scenario": "A healthcare professional is looking to stay updated on the latest medical research regarding diabetes treatment. They start with PubMed to find peer-reviewed articles, then consult The Lancet for high-impact studies, and finally check WebMD for patient-friendly summaries and treatment options to discuss with their patients.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/39840001/",
+            "https://www.webmd.com/a-to-z-guides/features/diabetes-treatment-trends",
+            "https://pubmed.ncbi.nlm.nih.gov/37700155/",
+            "https://pubmed.ncbi.nlm.nih.gov/38138975/",
+            "https://www.webmd.com/diabetes/type-2-diabetes-treatments"
+        ]
+    },
+    {
+        "scenario": "A hiker is planning a weekend trip and needs accurate weather forecasts. They start by checking the National Weather Service for official warnings and forecasts for their area. They then use Windy to visualize wind patterns and precipitation forecasts that could affect their hike. Finally, they consult AccuWeather for a detailed hourly forecast to plan their departure. Together, these APIs ensure they have a complete picture of the weather, helping them to prepare adequately for their trip.",
+        "urls": [
+            "https://www.weather.gov/",
+            "https://www.weather.gov/alerts",
+            "https://www.windy.com/cap-alert/52.371/4.904",
+            "https://www.windy.com/",
+            "https://www.weather.gov/forecastmaps/"
+        ]
+    },
+    {
+        "scenario": "A political analyst is researching current events for an article. They start with The New York Times for in-depth reporting and opinion pieces on the latest political developments. They then consult Reuters for breaking news updates and factual information. Finally, they check CNN for live coverage and expert analysis. Each API provides a unique angle on the news, ensuring a well-rounded understanding of the current political landscape.",
+        "urls": [
+            "https://www.cnn.com/politics",
+            "https://www.nytimes.com/international/section/politics",
+            "https://www.reuters.com/world/",
+            "https://www.cnn.com/politics",
+            "https://www.nytimes.com/international/section/politics",
+            "https://www.reuters.com/world/us/elections/",
+            "https://www.nytimes.com/international/section/opinion",
+            "https://www.cnn.com/politics",
+            "https://www.reuters.com/"
+        ]
+    },
+    {
+        "scenario": "An avid reader wants to find their next book. They browse Goodreads for community reviews and recommendations, check Book Depository for availability and pricing, and read The New York Times book section for curated lists and critical reviews of new releases.",
+        "urls": [
+            "https://www.goodreads.com/list/show/264.Books_That_Everyone_Should_Read_At_Least_Once",
+            "https://www.nytimes.com/spotlight/books-to-read",
+            "https://www.goodreads.com/list/show/153860.Goodreads_Top_100_Highest_Rated_Books_on_Goodreads_with_at_least_10_000_Ratings",
+            "https://www.nytimes.com/interactive/2024/books/best-books-21st-century.html",
+            "https://www.nytimes.com/international/section/books/review",
+            "https://www.goodreads.com/list/show/203571.NYT_The_100_Best_Books_of_the_21st_Century"
+        ]
+    },
+    {
+        "scenario": "A marketing professional is exploring current trends in digital marketing. They monitor Twitter for real-time discussions, browse Reddit for community insights and opinions, and visit Quora to ask specific questions and gather varied perspectives, enabling them to adapt their strategies effectively.",
+        "urls": [
+            "https://www.quora.com/What-are-the-top-digital-marketing-trends-and-predictions-for-2023",
+            "https://www.netflix.com/tudum/top10/thailand/tv",
+            "https://www.quora.com/What-are-the-best-ways-to-do-Twitter-marketing",
+            "https://www.netflix.com/tudum/squid-game",
+            "https://www.quora.com/What-are-the-most-common-digital-marketing-topics-that-you-should-be-familiar-with",
+            "https://www.netflix.com/tudum/articles/chelsea-green-wwe-womens-us-champion-netflix-house"
+        ]
+    },
+    {
+        "scenario": "A traveler is planning a trip to Paris and needs to book accommodations. They use Booking.com to find and reserve a hotel, TripAdvisor to read user reviews about the hotel and nearby attractions, and Google News to stay updated on any travel advisories related to their destination.",
+        "urls": [
+            "https://www.booking.com/city/fr/paris.html",
+            "https://news.google.com/__i/rss/rd/articles/CBMiR2h0dHBzOi8vd3d3LnRyYXZlbGRhaWx5bWVkaWEuY29tL3RyaWJlLW9wZW5zLWl0cy1zZWNvbmQtaG90ZWwtaW4tcGFyaXMv0gEA?oc=5",
+            "https://www.booking.com/city/fr/paris.html",
+            "https://news.google.com/__i/rss/rd/articles/CBMiZmh0dHBzOi8vd3d3LmJ1c2luZXNzdHJhdmVsbmV3c2V1cm9wZS5jb20vQWNjb21tb2RhdGlvbi9FdXJvcGVhbi1ob3RlbC1ib29raW5ncy1leGNlZWQtcHJlLUNvdmlkLWxldmVsc9IBAA?oc=5",
+            "https://news.google.com/__i/rss/rd/articles/CBMiZ2h0dHBzOi8vd3d3LnRyYXZlbG9mZnBhdGguY29tL2NkYy1pc3N1ZXMtdHJhdmVsLWFkdmlzb3J5LXRyYXZlbGluZy10by10aGVzZS1jb3VudHJpZXMtZHVlLXRvLW1vbmtleXBveC_SAQA?oc=5",
+            "https://www.booking.com/reviews/fr/hotel/hotelduboisparis.html"
+        ]
+    },
+    {
+        "scenario": "A medical researcher is conducting a study on the efficacy of a new treatment for heart disease. They access PubMed for a comprehensive literature review, consult The Lancet for high-impact articles on similar studies, and utilize the Mayo Clinic's guidelines for best practices and patient care standards. Each API contributes essential information for their research.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/19095166/",
+            "https://pubmed.ncbi.nlm.nih.gov/39505540/",
+            "https://www.mayoclinic.org/medical-professionals/cardiovascular-diseases/news/revolutionary-advances-in-the-future-of-cardiology/mac-20580445",
+            "https://pubmed.ncbi.nlm.nih.gov/34458905/",
+            "https://www.mayoclinic.org/diseases-conditions/heart-disease/diagnosis-treatment/drc-20353124"
+        ]
+    },
+    {
+        "scenario": "An investor researching market trends would use Financial Times for in-depth analysis, Bloomberg for real-time data and updates, and Yahoo Finance for a customizable portfolio and stock tracking. Each API offers unique insights into financial markets; without one, the investor could lack critical market context or data.",
+        "urls": [
+            "https://www.bloomberg.com/markets",
+            "https://finance.yahoo.com/news/identify-changes-market-trends-170000635.html",
+            "https://www.ft.com/markets",
+            "https://finance.yahoo.com/",
+            "https://www.bloomberg.com/markets",
+            "https://www.ft.com/",
+            "https://finance.yahoo.com/portfolios/",
+            "https://www.bloomberg.com/professional/products/bloomberg-terminal/portfolio-analytics/",
+            "https://www.ft.com/content/4cb8fccf-327f-4373-9450-60664a903d50"
+        ]
+    },
+    {
+        "scenario": "A patient is looking for information about a recent health diagnosis. They consult the CDC for official guidelines, check WebMD for a general overview and symptoms, and read Healthline for patient-friendly articles on treatment options. Each API provides different facets of health information, and omitting any would hinder a complete understanding of their condition.",
+        "urls": [
+            "https://www.healthline.com/",
+            "https://www.webmd.com/news/default.htm",
+            "https://www.healthline.com/health/symptoms-journal",
+            "https://www.webmd.com/covid/covid-19-symptoms",
+            "https://www.healthline.com/health/tingling-in-feet",
+            "https://www.webmd.com/cancer/understanding-cancer-treatment"
+        ]
+    },
+    {
+        "scenario": "A movie buff is deciding which film to watch this weekend. They check IMDb for information on actors and production details, Rotten Tomatoes for critic and audience scores, and read film reviews from The Guardian to gather diverse opinions, enhancing their decision-making process.",
+        "urls": [
+            "https://www.imdb.com/calendar/",
+            "https://www.rottentomatoes.com/browse/movies_coming_soon",
+            "https://www.theguardian.com/tv-and-radio/series/the-seven-best-films-to-watch-on-tv-this-week",
+            "https://www.theguardian.com/film+tone/reviews",
+            "https://www.imdb.com/title/tt0406816/reviews/",
+            "https://www.rottentomatoes.com/m/1028564-guardian/reviews",
+            "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:newest",
+            "https://www.imdb.com/list/ls538278164/",
+            "https://www.theguardian.com/film/2025/feb/08/watching-rotten-tomatoes-lowest-rated-films"
+        ]
+    },
+    {
+        "scenario": "A researcher in technology is developing a new algorithm. They utilize CiteSeerX to find academic papers related to their research, arXiv for preprints of cutting-edge research, and Google Patents to check for existing patents that might affect their work, ensuring they build on or differentiate from existing knowledge.",
+        "urls": [
+            "https://arxiv.org/list/cs.DS/recent",
+            "https://patents.google.com/patent/EP3596449A1/en",
+            "https://arxiv.org/list/cs.DS/recent",
+            "https://patents.google.com/patent/US6738780",
+            "https://patents.google.com/patent/US6625612B1/en",
+            "https://arxiv.org/html/2403.04105v1"
+        ]
+    },
+    {
+        "scenario": "A college student seeks to supplement their learning in computer science. They turn to Coursera for professional courses, Khan Academy for foundational video lessons, and edX for academic credit opportunities from renowned universities.",
+        "urls": [
+            "https://www.coursera.org/browse/computer-science",
+            "https://www.edx.org/learn/computer-science",
+            "https://www.khanacademy.org/",
+            "https://www.khanacademy.org/computing/computer-science",
+            "https://www.coursera.org/programs/institute-of-engineering-management-on-coursera-ottkc/learn/generative-ai-essentials-comprehensive-introduction?specialization=generative-ai-for-business-consultants",
+            "https://www.edx.org/learn/entrepreneurship/university-of-california-berkeley-entrepreneurship-for-all-part-ii-the-uc-berkeley-startup-guide-for-students-by-silicon-valley-insiders",
+            "https://www.edx.org/learn/computer-science",
+            "https://www.coursera.org/browse/computer-science",
+            "https://www.khanacademy.org/"
+        ]
+    },
+    {
+        "scenario": "A journalism student is writing a paper on the coverage of a recent political event. They utilize The Guardian for in-depth analysis, Reuters for breaking news updates from multiple sources, and NPR for nuanced commentary and interviews with experts, providing a well-rounded perspective on the event.",
+        "urls": [
+            "https://www.npr.org/sections/politics/",
+            "https://www.theguardian.com/politics",
+            "https://www.reuters.com/legal/government/"
+        ]
+    },
+    {
+        "scenario": "A user is looking to purchase a new car and wants to determine its fair market value. They use Kelley Blue Book to get accurate valuation data, then visit Cars.com to search for available inventory in their area. Finally, they check Redfin to understand the impact of buying a car on their overall budget, including potential real estate considerations if they are planning to move.",
+        "urls": [
+            "https://www.cars.com/",
+            "https://www.cars.com/",
+            "https://www.cars.com/",
+            "https://www.cars.com/",
+            "https://www.cars.com/articles/the-death-of-the-affordable-new-car-what-happened-to-the-20000-cars-507932/",
+            "https://www.redfin.com/news/delaying-home-car-purchase-government-shutdown/",
+            "https://www.redfin.com/guides/agent-resources/how-much-does-it-cost-to-be-a-real-estate-agent",
+            "https://www.cars.com/articles/credit-crunch-hitting-car-dealers-1420663268765/"
+        ]
+    },
+    {
+        "scenario": "A science educator is preparing a curriculum on climate change. National Geographic provides stunning visuals and cultural context, Science Magazine offers cutting-edge research articles, and Nature presents essential scientific findings. Together, these resources enrich the educational content and provide students with a comprehensive understanding.",
+        "urls": [
+            "https://www.nationalgeographic.com/environment/topic/climate-change",
+            "https://www.nature.com/nclimate/",
+            "https://www.science.org/content/article/careers-climate-change-research-feature-index",
+            "https://www.nationalgeographic.com/environment/article/global-warming-effects",
+            "https://www.nature.com/articles/s41586-025-09085-w",
+            "https://www.science.org/doi/10.1126/science.adp4461",
+            "https://www.nature.com/articles/s41562-025-02183-9",
+            "https://www.nationalgeographic.com/environment/article/photos-show-a-climate-change-crises-unfoldingand-hope-for-the-future",
+            "https://www.science.org/content/article/scienceadviser-year-science-visuals-2024"
+        ]
+    },
+    {
+        "scenario": "An investor is looking to dive into cryptocurrency investments and needs the latest market data, financial news, and educational resources. CoinMarketCap tracks real-time cryptocurrency prices, Yahoo Finance provides broader financial news, and Investopedia offers explanations and guides on cryptocurrency trading and investment strategies.",
+        "urls": [
+            "https://coinmarketcap.com/",
+            "https://finance.yahoo.com/markets/crypto/all/",
+            "https://www.investopedia.com/cryptocurrency-news-5114163",
+            "https://finance.yahoo.com/topic/crypto/",
+            "https://www.investopedia.com/strategy-s-michael-saylor-has-a-message-for-bitcoin-investors-as-its-price-falls-11849689",
+            "https://coinmarketcap.com/headlines/news/",
+            "https://www.investopedia.com/terms/c/cryptocurrency.asp",
+            "https://coinmarketcap.com/academy/article/a-beginner-s-guide-to-investing-in-cryptocurrencies",
+            "https://finance.yahoo.com/news/crypto-trading-beginner-guide-072046584.html"
+        ]
+    },
+    {
+        "scenario": "A sports fan wants to keep up with all the latest NBA news and stats during the playoffs. They access NBA.com for real-time game scores and player statistics. They then turn to ESPN for in-depth analysis and commentary on each game, including expert opinions on player performances. Finally, they check CBS Sports for video highlights and post-game interviews. This combination of APIs provides comprehensive coverage of the NBA, ensuring the fan stays informed from multiple angles.",
+        "urls": [
+            "https://www.espn.com/nba/",
+            "https://www.nba.com/",
+            "https://www.cbssports.com/nba/",
+            "https://www.espn.com/nba/scoreboard",
+            "https://www.nba.com/games",
+            "https://www.cbssports.com/nba/scoreboard/",
+            "https://www.nba.com/stats",
+            "https://www.espn.com/nba/stats",
+            "https://www.cbssports.com/nba/stats/"
+        ]
+    },
+    {
+        "scenario": "An individual wants to host a dinner party and is searching for unique recipes and cooking tips. NYT Cooking provides curated recipes from trusted chefs, AllRecipes offers community-contributed recipes with ratings, and Bon Appétit gives modern entertaining tips and food trends that can inspire the dinner theme.",
+        "urls": [
+            "https://cooking.nytimes.com/topics/entertaining",
+            "https://www.bonappetit.com/gallery/dinner-party-ideas?srsltid=AfmBOor3zfc-GG40clfzGbH6CZ-E33eIvLgzSDglBzOGy4zxD0X72qcC",
+            "https://www.bonappetit.com/story/dinner-with-friends-budget-party-menu?srsltid=AfmBOopLduNNorNMN0DUuKOozZmflzabBc2oqqbE3ypV6MY6Z4tiVwmP",
+            "https://cooking.nytimes.com/article/dan-pelosi-party-tips-recipes",
+            "https://www.bonappetit.com/misc/entertaining-style?srsltid=AfmBOoo7N6xgxML87Pl4PnU_mEKElWsWqAXF6ErSq0Cjt6lgPpCFnlox",
+            "https://cooking.nytimes.com/topics/entertaining"
+        ]
+    },
+    {
+        "scenario": "A researcher at a medical university is writing a paper on the latest advancements in cardiovascular disease treatments. They start by accessing Scopus for comprehensive citation data and relevant articles. Next, they dive into PubMed for the latest biomedical research publications. Finally, they consult the JAMA Network for high-impact clinical studies and guidelines related to their topic.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/39131016/",
+            "https://jamanetwork.com/journals/jamacardiology",
+            "https://pubmed.ncbi.nlm.nih.gov/18779441/",
+            "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2782460",
+            "https://jamanetwork.com/journals/jamacardiology",
+            "https://pubmed.ncbi.nlm.nih.gov/37052800/"
+        ]
+    },
+    {
+        "scenario": "A political analyst is investigating recent legislative changes in the U.S. Congress. Congress.gov provides the full text of bills, ProPublica offers in-depth investigative journalism on government actions, and The Guardian provides international perspectives on U.S. policy. Together, these APIs give a well-rounded view of legislative impacts.",
+        "urls": [
+            "https://www.propublica.org/",
+            "https://www.theguardian.com/media/2016/jan/08/propublica-launches-worlds-first-major-news-site-for-dark-web",
+            "https://www.theguardian.com/us-news/us-foreign-policy",
+            "https://congress.gov/116/chrg/CHRG-116hhrg35789/CHRG-116hhrg35789.htm",
+            "https://www.propublica.org/article/fbi-kash-patel-dan-bongino-waived-polygraph"
+        ]
+    },
+    {
+        "scenario": "An astronomy enthusiast wanting to learn about recent space missions would check NASA for official updates, Space.com for accessible news coverage and analyses, and the Astrophysics Data System for scholarly articles related to space research. Each API provides distinct information crucial for a well-rounded understanding of space exploration.",
+        "urls": [
+            "https://www.nasa.gov/nasa-missions/",
+            "https://www.space.com/",
+            "https://ui.adsabs.harvard.edu/abs/2024EGUGA..26.7975M/abstract",
+            "https://www.nasa.gov/news/recently-published/",
+            "https://www.space.com/",
+            "https://ui.adsabs.harvard.edu/blog/news/",
+            "https://www.nasa.gov/humans-in-space/why-go-to-space/",
+            "https://ui.adsabs.harvard.edu/abs/2024AdSpR..73..958U/abstract",
+            "https://www.space.com/space-exploration/democratizing-space-is-more-than-just-adding-new-players-it-comes-with-questions-around-sustainability-and-sovereignty"
+        ]
+    },
+    {
+        "scenario": "A user is looking to improve their financial health by understanding their credit score and how it affects borrowing. They use Credit Karma to check their credit report and score, access the International Monetary Fund (IMF) for insights on global economic trends that may affect interest rates, and consult Yahoo Finance and MarketWatch for real-time data on stock market performance and economic news that could influence their investment decisions.",
+        "urls": [
+            "https://finance.yahoo.com/personal-finance/banking/article/how-to-improve-credit-score-140045472.html",
+            "https://www.creditkarma.com/credit/i/quick-tips-build-credit",
+            "https://www.marketwatch.com/story/what-is-a-good-credit-score-and-how-can-you-improve-yours-b4562297",
+            "https://finance.yahoo.com/news/personal-loan-impact-credit-score-205454991.html",
+            "https://www.creditkarma.com/credit-scores",
+            "https://www.marketwatch.com/story/credit-score-shift-likely-to-make-loans-easier-2014-08-08",
+            "https://www.marketwatch.com/",
+            "https://finance.yahoo.com/",
+            "https://www.creditkarma.com/investments/i"
+        ]
+    },
+    {
+        "scenario": "An astronomy enthusiast is keen to learn about the latest space missions and discoveries. They begin with NASA's website for official information and updates on ongoing projects. Next, they browse the Astrophysics Data System for scholarly articles and research papers related to recent findings. Finally, they check Space.com for news articles and popular science content about space exploration.",
+        "urls": [
+            "https://www.nasa.gov/nasa-missions/",
+            "https://www.space.com/",
+            "https://ui.adsabs.harvard.edu/abs/2025AAS...24623305C/abstract",
+            "https://www.nasa.gov/ivv-current-projects/",
+            "https://www.space.com/",
+            "https://ui.adsabs.harvard.edu/help/whats_new/",
+            "https://www.space.com/",
+            "https://www.nasa.gov/news/recently-published/",
+            "https://ui.adsabs.harvard.edu/blog/news/"
+        ]
+    },
+    {
+        "scenario": "A high school student is preparing for college entrance exams. They use Coursera for structured online courses, Khan Academy for practice exercises and video tutorials, and edX for additional resources and courses from top universities, creating a comprehensive study plan.",
+        "urls": [
+            "https://www.khanacademy.org/test-prep",
+            "https://www.coursera.org/articles/college-entrance-exams",
+            "https://www.edx.org/learn/test-prep",
+            "https://www.khanacademy.org/test-prep",
+            "https://www.coursera.org/articles/study-habits",
+            "https://www.edx.org/high-school",
+            "https://www.coursera.org/collections/courses-for-high-school-students",
+            "https://www.khanacademy.org/"
+        ]
+    },
+    {
+        "scenario": "An investor is preparing for a meeting to discuss market trends. They use Bloomberg for in-depth financial analysis, Reuters for the latest news updates, and Yahoo Finance to track stock performance and historical data, ensuring they have a comprehensive view of the market landscape.",
+        "urls": [
+            "https://www.reuters.com/markets/",
+            "https://www.bloomberg.com/markets",
+            "https://finance.yahoo.com/news/data-center-market-depth-analysis-111700414.html",
+            "https://www.reuters.com/business/finance/",
+            "https://finance.yahoo.com/news/",
+            "https://www.bloomberg.com/",
+            "https://finance.yahoo.com/quote/%5EGSPC/history/",
+            "https://www.bloomberg.com/markets/stocks",
+            "https://www.reuters.com/markets/global-market-data/"
+        ]
+    },
+    {
+        "scenario": "A couple is planning a special dinner date and wants to ensure they choose the right restaurant. They use OpenTable to make a reservation, check Yelp for user reviews and ratings to gauge food quality, and visit TripAdvisor to explore additional information about the restaurant's ambiance and service.",
+        "urls": [
+            "https://www.yelp.com/article/top-100-date-night-restaurants",
+            "https://www.opentable.com/features/best-romantic-restaurants-times-square-ny",
+            "https://www.opentable.com/nearby/restaurants-near-me-kuala-lumpur-malaysia",
+            "https://www.yelp.com/",
+            "https://www.opentable.com/"
+        ]
+    },
+    {
+        "scenario": "A home cook is looking for new dinner ideas for a dinner party. They browse Pinterest for creative meal ideas and visual inspiration, use Allrecipes for specific recipes and user reviews, and check Bon Appétit for expert tips and contemporary culinary techniques to elevate their cooking.",
+        "urls": [
+            "https://www.bonappetit.com/story/perfect-easy-dinner-party-menu?srsltid=AfmBOop1tfxHPB8AhFYI7seo2GUjqc7rum6HZ2IArS22R-Uwzu6OpETa",
+            "https://www.allrecipes.com/vintage-dinner-party-recipes-11828423",
+            "https://www.pinterest.com/theplated/dinner-party-inspiration/",
+            "https://www.bonappetit.com/story/i-need-dinner-party-menu-recipes?srsltid=AfmBOoqLtDEHuLNFQw6rPkVtZlInAHmotrjDx0x68YZZcFGGauCe_ep7",
+            "https://www.allrecipes.com/vintage-dinner-party-recipes-11828423",
+            "https://www.pinterest.com/bonappetitmag/dinner-party-recipes/",
+            "https://www.bonappetit.com/test-kitchen/primers/article/cook-like-a-pro-2016?srsltid=AfmBOopSxZKjGOcDZ92INWByNzaHqRj_Ik0ZaVugshdbpWpsNkkHRP3j",
+            "https://www.pinterest.com/pin/master-12-essential-cooking-methods-for-perfect-dishes-in-2025--325174035617864964/",
+            "https://www.allrecipes.com/article/homemade-podcast-episode-53-martie-duncan-favorite-tips/"
+        ]
+    },
+    {
+        "scenario": "An investor is preparing for a quarterly earnings call and wants to analyze the latest business news. They use Bloomberg for in-depth market analysis, then check Reuters for real-time updates and breaking news. Lastly, they consult Yahoo Finance to review stock performance and obtain historical data, ensuring they have a thorough understanding of the market context before the call.",
+        "urls": [
+            "https://finance.yahoo.com/topic/earnings/",
+            "https://www.reuters.com/business/us-stock-futures-rise-markets-await-nvidia-earnings-government-data-2025-11-17/"
+        ]
+    },
+    {
+        "scenario": "A journalist is preparing a report on the latest political developments. They gather breaking news from CNN, international perspectives from BBC News, and detailed financial implications from Reuters. Each source provides different angles and depth, which are crucial for a balanced news piece.",
+        "urls": [
+            "https://www.cnn.com/politics",
+            "https://www.bbc.com/news/politics",
+            "https://www.reuters.com/world/",
+            "https://www.bbc.com/news/politics",
+            "https://www.cnn.com/politics",
+            "https://www.reuters.com/",
+            "https://www.cnn.com/politics",
+            "https://www.bbc.com/news/politics",
+            "https://www.reuters.com/world/us/elections/"
+        ]
+    },
+    {
+        "scenario": "A healthcare professional is researching a new medical condition. They access PubMed for academic research studies, WebMD for consumer-friendly information, and the Centers for Disease Control for public health guidelines and statistics.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/36215045/",
+            "https://www.cdc.gov/covid/hcp/clinical-care/underlying-conditions.html",
+            "https://www.webmd.com/news/default.htm",
+            "https://www.cdc.gov/pcd/issues/2025/24_0539.htm",
+            "https://pubmed.ncbi.nlm.nih.gov/trending/",
+            "https://www.webmd.com/news/default.htm",
+            "https://www.cdc.gov/chikungunya/symptoms-diagnosis-treatment/index.html",
+            "https://pubmed.ncbi.nlm.nih.gov/35119459/",
+            "https://www.webmd.com/a-to-z-guides/autoimmune-diseases"
+        ]
+    },
+    {
+        "scenario": "A movie enthusiast is deciding what to watch on a Friday night. They start by searching IMDb for a list of movies released that year. To get a sense of the films' reception, they check Rotten Tomatoes for critic and audience scores. Finally, they log into Netflix to see which of the highly-rated films are available for streaming that night.",
+        "urls": [
+            "https://www.imdb.com/year/2023",
+            "https://www.netflix.com/tudum/articles/new-movies-on-netflix-old",
+            "https://www.rottentomatoes.com/browse/movies_coming_soon",
+            "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh",
+            "https://www.imdb.com/list/ls041667789/",
+            "https://www.netflix.com/tudum/articles/critically-acclaimed-movies-on-netflix",
+            "https://www.netflix.com/tudum/top10",
+            "https://www.imdb.com/list/ls039852437/",
+            "https://www.rottentomatoes.com/browse/movies_at_home/affiliates:netflix~sort:popular"
+        ]
+    },
+    {
+        "scenario": "An astronomy enthusiast wants to learn about recent space missions. They visit NASA's website for official updates, check Space.com for news articles and mission details, and read Scientific American for in-depth analyses and expert opinions on the implications of these missions.",
+        "urls": [
+            "https://www.nasa.gov/nasa-missions/",
+            "https://www.space.com/news",
+            "https://www.nasa.gov/news/recently-published/",
+            "https://www.scientificamerican.com/author/spacecom/",
+            "https://www.scientificamerican.com/space-exploration/",
+            "https://www.nasa.gov/history/SP-4225/documentation/lucid-article/lucid.htm",
+            "https://www.space.com/space-junk-removal-is-not-going-smoothly"
+        ]
+    },
+    {
+        "scenario": "An aspiring musician wants to learn both music production and coding. They start with Skillshare to take structured classes on music production, supplement their learning by watching tutorials on YouTube Music for practical insights, and use freeCodeCamp to acquire programming skills that can help them create music-related web applications.",
+        "urls": [
+            "https://www.skillshare.com/en/browse/music-production-engineering?srsltid=AfmBOopFx3UaPez9t-h3AfSfNqwQ7gViRK7XGcZ8RXjMS8mbAwOVS_Tw",
+            "https://www.freecodecamp.org/news/learn-music-production-for-beginners/"
+        ]
+    },
+    {
+        "scenario": "A graduate student is researching climate change impacts for their thesis. They begin by using Google Scholar to find a range of scholarly articles. To refine their search, they utilize Semantic Scholar, which provides AI-generated summaries and citation analysis. Finally, they access JSTOR for archived journal articles relevant to their specific area of study, ensuring comprehensive coverage of both historical and recent research.",
+        "urls": [
+            "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:climate_change",
+            "https://www.jstor.org/stable/24562199",
+            "https://www.semanticscholar.org/paper/A-review-of-the-global-climate-change-impacts%2C-and-Abbass-Qasim/16d468609c73fe5588c1bbd0418d57e1c2b760a9",
+            "https://www.jstor.org/stable/24865085",
+            "https://www.semanticscholar.org/paper/Effects-of-global-climate-change-on-biodiversity-in-Devall-Parresol/baa034a83c9a2a30315ad2e117f3330d1669177c",
+            "https://scholar.google.com/citations?user=7LWjImYAAAAJ&hl=en",
+            "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:climate_change",
+            "https://www.jstor.org/stable/43755228",
+            "https://www.semanticscholar.org/paper/Climate-change%2C-vulnerability%2C-and-risk-linkages-Cuevas/0c32450596853808a6a4b2bf71bfa235f255ee65"
+        ]
+    },
+    {
+        "scenario": "An author is writing a new book and needs to ensure precise language use. They consult Merriam-Webster for definitions, Thesaurus.com for synonyms, and Dictionary.com for example sentences. Each resource helps refine the author's word choice and enhance the narrative.",
+        "urls": [
+            "https://www.merriam-webster.com/dictionary/precise",
+            "https://www.dictionary.com/browse/precise",
+            "https://www.thesaurus.com/browse/precise",
+            "https://www.merriam-webster.com/thesaurus/precise",
+            "https://www.thesaurus.com/browse/precise",
+            "https://www.dictionary.com/browse/precise",
+            "https://www.merriam-webster.com/sentences/narrative",
+            "https://www.dictionary.com/browse/narrative",
+            "https://www.thesaurus.com/browse/narrative/"
+        ]
+    },
+    {
+        "scenario": "A home cook is planning a dinner party and requires recipes. Food Network offers cooking shows and culinary tips, Epicurious provides curated recipes and reviews, and Allrecipes allows access to user-generated recipes and cooking advice. If one of these APIs is omitted, the cook would struggle to find the variety and depth of recipes needed.",
+        "urls": [
+            "https://www.epicurious.com/recipes-menus/dinner-party-main-course-recipes-gallery",
+            "https://www.allrecipes.com/gallery/fancy-dinner-recipes/",
+            "https://www.foodnetwork.com/recipes/packages/comfort-foods/easy-comfort-food-recipes/easy-comfort-food-recipes",
+            "https://www.foodnetwork.com/recipes/packages/weekend-cooking/impressive-yet-foolproof-dinner-party-mains",
+            "https://www.epicurious.com/recipes-menus/dinner-party-main-course-recipes-gallery",
+            "https://www.allrecipes.com/gallery/fancy-dinner-recipes/",
+            "https://www.allrecipes.com/vintage-dinner-party-recipes-11828423",
+            "https://www.foodnetwork.com/recipes/packages/weekend-cooking/impressive-yet-foolproof-dinner-party-mains",
+            "https://www.epicurious.com/recipes-menus/dinner-party-main-course-recipes-gallery"
+        ]
+    },
+    {
+        "scenario": "A couple is looking to buy their first home in a new city. They start with Zillow to research neighborhoods and view listings of available homes. Next, they use Redfin to check market trends and get real-time data on home sales. Finally, they consult Trulia for reviews of local schools and amenities in potential neighborhoods.",
+        "urls": [
+            "https://www.zillow.com/new-city-ny/",
+            "https://www.trulia.com/NY/New_City/",
+            "https://www.redfin.com/city/24488/NY/New-City",
+            "https://www.zillow.com/",
+            "https://www.trulia.com/",
+            "https://www.redfin.com/",
+            "https://www.zillow.com/learn/category/buying/",
+            "https://www.redfin.com/home-buying-guide/home-inspection",
+            "https://www.trulia.com/blog/first-time-homebuyers-checklist/"
+        ]
+    },
+    {
+        "scenario": "A medical researcher is preparing for a review article on the effects of a new drug. They utilize Google Scholar to find relevant academic literature, PubMed to access a comprehensive database of biomedical references, and the National Institutes of Health for authoritative health information and ongoing research studies related to the drug's application.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/38373160/",
+            "https://pubmed.ncbi.nlm.nih.gov/18207263/",
+            "https://scholar.google.com/citations?user=oC8lVqgAAAAJ&hl=en",
+            "https://pubmed.ncbi.nlm.nih.gov/37166743/",
+            "https://pubmed.ncbi.nlm.nih.gov/39225885",
+            "https://scholar.google.com/mandates/ifopa_us-2021-08-14.pdf",
+            "https://pubmed.ncbi.nlm.nih.gov/39225885",
+            "https://pubmed.ncbi.nlm.nih.gov/40757795/",
+            "https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med_pharmacologypharmacy"
+        ]
+    },
+    {
+        "scenario": "A consumer is looking to buy a new appliance. They use Consumer Reports for expert reviews, Trustpilot for user reviews and ratings, and Yelp for local service provider information, ensuring they make a well-informed purchasing decision.",
+        "urls": [
+            "https://www.consumerreports.org/appliances/best-kitchen-appliances-of-the-year-a1167512464/",
+            "https://www.trustpilot.com/review/plessers.com?page=4",
+            "https://www.yelp.com/brands/appliance-factory",
+            "https://www.trustpilot.com/review/appliances.co.uk",
+            "https://www.consumerreports.org/",
+            "https://www.consumerreports.org/appliances/washing-machines/should-you-repair-or-replace-your-broken-washing-machine-a9815676185/",
+            "https://www.trustpilot.com/review/mrappliance.com?page=8"
+        ]
+    },
+    {
+        "scenario": "An artist is looking to market their handmade products online. They use Etsy to set up an online store, Pinterest to create boards showcasing their artwork for inspiration, and Google Scholar to find academic articles on art trends and consumer behavior, helping them to better target their marketing strategies.",
+        "urls": [
+            "https://www.etsy.com/market/sell_crafts_online",
+            "https://www.pinterest.com/ideas/art-showcase-ideas/935760031178/",
+            "https://www.etsy.com/market/pinterest_board",
+            "https://www.pinterest.com/ideas/consumer-behavior-analysis-chart/948640432412/",
+            "https://scholar.google.com/citations?user=8eYRPVUAAAAJ&hl=en",
+            "https://www.etsy.com/seller-handbook/article/home-living-category-insights-trends-and/806925581760"
+        ]
+    },
+    {
+        "scenario": "A social media manager is developing a campaign targeting Gen Z. They analyze trends on TikTok for viral content, Instagram for aesthetic visuals, and YouTube for longer-form storytelling and influencer collaborations.",
+        "urls": [
+            "https://www.tiktok.com/discover/gen-z-trends",
+            "https://www.instagram.com/p/DQ66MV7gkJg/",
+            "https://music.youtube.com/podcast/lzfLf8zPxpM",
+            "https://www.instagram.com/reel/DPMERTcia43/",
+            "https://www.tiktok.com/discover/gen-z-aesthetic-instagram",
+            "https://music.youtube.com/channel/UCK7oVw_ftuBIwiipiBf7ogA",
+            "https://www.instagram.com/p/DP4FffOjECj/?hl=af",
+            "https://www.tiktok.com/@raffles.jakarta/video/7526427004896431367",
+            "https://music.youtube.com/channel/UCAl7xQ6q0PEgZMQD7zr4AKQ"
+        ]
+    },
+    {
+        "scenario": "A patient wants to understand a recent diagnosis better. They start by looking up symptoms and treatment options on WebMD for general information. Then, they consult the Mayo Clinic for detailed medical advice tailored to their situation. Finally, they search PubMed for recent research studies related to their diagnosis to see the latest findings and treatment methods.",
+        "urls": [
+            "https://www.mayoclinic.org/diseases-conditions",
+            "https://pubmed.ncbi.nlm.nih.gov/33531117/",
+            "https://www.webmd.com/",
+            "https://www.mayoclinic.org/diseases-conditions",
+            "https://www.webmd.com/cancer/features/get-right-diagnosis",
+            "https://pubmed.ncbi.nlm.nih.gov/30285046/",
+            "https://pubmed.ncbi.nlm.nih.gov/39841205",
+            "https://www.mayoclinic.org/departments-centers/laboratory-medicine-pathology/clinical-trials",
+            "https://www.webmd.com/add-adhd/adhd-latest-research"
+        ]
+    },
+    {
+        "scenario": "A homebuyer is searching for a property to purchase. They start with Rightmove to explore listings in the UK, then use Trulia to gain insights on neighborhoods through local reviews. Zillow offers them property value estimates, while Redfin provides real-time updates on local market trends. Each API contributes unique information critical for making an informed buying decision.",
+        "urls": [
+            "https://www.rightmove.co.uk/",
+            "https://www.zillow.com/",
+            "https://www.redfin.com/",
+            "https://www.trulia.com/",
+            "https://www.rightmove.co.uk/",
+            "https://www.zillow.com/",
+            "https://www.trulia.com/",
+            "https://www.redfin.com/",
+            "https://www.rightmove.co.uk/",
+            "https://www.zillow.com/c/canada/canada-homes/",
+            "https://www.trulia.com/newsroom/press-releasesitem106130/",
+            "https://www.redfin.com/TN/Maryville/608-Comfort-Ave-37801/home/62811194"
+        ]
+    },
+    {
+        "scenario": "A couple is looking to buy their first home. They use Zillow to browse listings and get estimated home values, Realtor.com for detailed property information and local market trends, and Trulia to explore neighborhood insights and reviews, ensuring they make an informed decision.",
+        "urls": [
+            "https://www.zillow.com/learn/first-time-sellers-guide/",
+            "https://www.trulia.com/guides/buying-a-house-timeline/",
+            "https://www.zillow.com/how-much-is-my-home-worth/",
+            "https://www.trulia.com/blog/factors-that-affect-your-property-value-estimate/",
+            "https://www.trulia.com/neighborhoods/",
+            "https://www.zillow.com/blog/neighborhood-data-via-the-zillow-api-4620/"
+        ]
+    },
+    {
+        "scenario": "A first-time homebuyer is looking to purchase a home. eBay helps them find potential properties for sale, Consumer Reports provides reviews and ratings on home appliances and features, and Zillow offers pricing trends and neighborhood insights. Excluding any of these APIs would leave the buyer without crucial data for making informed decisions.",
+        "urls": [
+            "https://www.zillow.com/houston-tx/",
+            "https://www.ebay.com/b/Residential-Real-Estate/12605/bn_1859198",
+            "https://www.consumerreports.org/personal-finance/go-house-hunting-virtually/",
+            "https://www.consumerreports.org/appliances/",
+            "https://www.ebay.com/itm/397152036179",
+            "https://www.zillow.com/profile/cambridgemailboxx",
+            "https://www.zillow.com/home-values/102001/united-states/",
+            "https://www.consumerreports.org/personal-finance/go-house-hunting-virtually/",
+            "https://www.ebay.com/itm/193810868765"
+        ]
+    },
+    {
+        "scenario": "An individual investor looking to diversify their portfolio wants to understand market trends. They use Investopedia for educational resources, Yahoo Finance for real-time stock data, and Seeking Alpha for expert opinions and analysis on potential investments.",
+        "urls": [
+            "https://www.investopedia.com/terms/d/diversification.asp",
+            "https://finance.yahoo.com/news/5-portfolio-diversification-techniques-millionaires-143808324.html",
+            "https://seekingalpha.com/article/4832603-the-503020-portfolio-is-a-valid-strategy",
+            "https://finance.yahoo.com/news/10-charts-that-tell-the-story-of-markets-and-the-economy-in-2024-110044671.html",
+            "https://seekingalpha.com/article/4748386-2024-market-insights-strategies-trends-and-preparing-for-2025",
+            "https://www.investopedia.com/dow-jones-today-12312024-8767710",
+            "https://www.investopedia.com/terms/s/stock-analysis.asp",
+            "https://seekingalpha.com/",
+            "https://finance.yahoo.com/research/"
+        ]
+    },
+    {
+        "scenario": "A home cook is planning a dinner party and needs to find new recipes. They start with Allrecipes to explore a variety of user-generated recipes. After selecting a few ideas, they visit Food Network for professional chef tips and variations, and finally check Serious Eats for cooking techniques and deeper culinary insights related to their chosen dishes.",
+        "urls": [
+            "https://www.seriouseats.com/family-size-dinner-recipes-to-feed-your-whole-squad",
+            "https://www.allrecipes.com/vintage-dinner-party-recipes-11828423",
+            "https://www.foodnetwork.com/recipes/packages/comfort-foods/easy-comfort-food-recipes/easy-comfort-food-recipes",
+            "https://www.foodnetwork.com/holidays-and-parties/photos/easy-entertaining-recipes",
+            "https://www.allrecipes.com/recipes/17185/everyday-cooking/entertaining/",
+            "https://www.seriouseats.com/family-size-dinner-recipes-to-feed-your-whole-squad",
+            "https://www.allrecipes.com/tiktok-recipes-8422099",
+            "https://www.seriouseats.com/how-to-get-started-cooking-palestinian-food-7106766",
+            "https://www.foodnetwork.com/healthy/photos/your-recipes-made-over"
+        ]
+    },
+    {
+        "scenario": "A hiker is planning a weekend trip to explore a new trail. They use OpenStreetMap to find detailed trails and points of interest, Google Maps for driving directions to the trailhead, and Weather Underground to check the forecast for the weekend to ensure safe hiking conditions.",
+        "urls": [
+            "https://www.openstreetmap.org/user/valhikes",
+            "https://www.wunderground.com/prepare/lightning",
+            "https://www.openstreetmap.org/",
+            "https://www.wunderground.com/forecast/cl/torres-del-paine"
+        ]
+    },
+    {
+        "scenario": "A professional is looking to upskill in digital marketing. They investigate courses on Coursera for university-level learning, explore edX for specialized courses that offer certifications, and check Skillshare for practical workshops led by industry professionals. Each API provides different styles and types of learning valuable to the user.",
+        "urls": [
+            "https://www.coursera.org/courses?query=digital%20marketing",
+            "https://www.edx.org/learn/digital-marketing",
+            "https://www.skillshare.com/en/?srsltid=AfmBOoqQfjJwDUVYlxW0bZcCxGk8SQ1qOe-9yrTnid4rb1t50vgDe8eN",
+            "https://www.edx.org/learn/digital-marketing",
+            "https://www.coursera.org/specializations/digital-marketing",
+            "https://www.skillshare.com/en/classes/facebook-ads-and-instagram-ads-masterclass-for-shopify-ecommerce-businesses-2022-the-ultimate-guide/401657841?srsltid=AfmBOorKQgOvYXrHod801HCeNdzbStuZcC0dKj8pHVCIsQvSTNd1VLQ0",
+            "https://www.skillshare.com/en/classes/digital-marketing-101-get-good-at-marketing-your-business/1294984594?via=user-profile&srsltid=AfmBOopRqRLeZHpFTIyG54f07hn7cZjx9pfUPAqPkmnw4P26hnuzOQW7",
+            "https://www.coursera.org/partners/skillshare"
+        ]
+    },
+    {
+        "scenario": "A researcher is investigating the latest treatment options for a specific disease. They begin by searching MedlinePlus for easily understandable health information and patient resources. They follow up with PubMed to access the latest peer-reviewed articles and clinical trials relevant to the disease and its treatment. Finally, they consult the Mayo Clinic API for comprehensive care guidelines and expert insights on management options. Each source fills a specific need in their research process, combining easy access to patient-friendly information with in-depth academic literature.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/39747475/",
+            "https://www.mayoclinic.org/medical-professionals/cancer/news/new-therapies-collaborative-care-improve-lymphoma-outcomes/mac-20587721",
+            "https://medlineplus.gov/ency/patientinstructions/000901.htm",
+            "https://www.mayoclinic.org/diseases-conditions",
+            "https://medlineplus.gov/",
+            "https://pubmed.ncbi.nlm.nih.gov/8636680/",
+            "https://pubmed.ncbi.nlm.nih.gov/37674429/",
+            "https://www.mayoclinic.org/diseases-conditions/infectious-diseases/diagnosis-treatment/drc-20351179",
+            "https://medlineplus.gov/genetics/understanding/consult/treatment/"
+        ]
+    },
+    {
+        "scenario": "A sports analyst wants to prepare for an upcoming NFL game by gathering detailed statistics, player performance data, and betting odds. The analyst uses NFL.com for comprehensive game stats, FanDuel for the latest betting lines, and Yahoo Sports for news articles and expert opinions, which provides a well-rounded view of the game's dynamics. Removing any of these APIs would leave gaps in the information needed for accurate analysis.",
+        "urls": [
+            "https://www.nfl.com/scores/",
+            "https://sports.yahoo.com/nfl/scoreboard/",
+            "https://www.nfl.com/stats/player-stats/",
+            "https://sports.yahoo.com/nfl/stats/",
+            "https://sports.yahoo.com/nfl/odds/"
+        ]
+    },
+    {
+        "scenario": "A healthcare provider needs to prescribe a new medication. They consult the FDA for regulatory information, Drugs.com for detailed drug profiles and potential side effects, and MedlinePlus for patient education materials, ensuring they provide safe and informed care.",
+        "urls": [
+            "https://www.fda.gov/drugs/fdas-labeling-resources-human-prescription-drugs/prescribing-information-resources",
+            "https://www.drugs.com/pro/",
+            "https://medlineplus.gov/druginformation.html",
+            "https://www.drugs.com/sfx/",
+            "https://www.fda.gov/drugs/generic-drugs/patient-education",
+            "https://medlineplus.gov/ency/patientinstructions/000455.htm",
+            "https://www.drugs.com/"
+        ]
+    },
+    {
+        "scenario": "A graduate student is writing a thesis and needs to gather literature from various sources. Google Scholar offers a broad search of academic papers, Scopus provides citation data and analytics, while JSTOR contains historical academic publications. Without any of these sources, the student might miss out on important scholarly material.",
+        "urls": [
+            "https://www.jstor.org/stable/20451692",
+            "https://scholar.google.com/citations?user=-vCy-gkAAAAJ&hl=en",
+            "https://www.jstor.org/stable/1735096",
+            "https://scholar.google.com/",
+            "https://www.jstor.org/journal/historicalj",
+            "https://scholar.google.com/citations?user=dHXPcO8AAAAJ&hl=en"
+        ]
+    },
+    {
+        "scenario": "A user seeking reliable health information about a recent diagnosis would use WebMD to understand symptoms, MedlinePlus for comprehensive drug information related to their treatment, and Healthline for articles that provide additional context and patient experiences. Removing any of these APIs would leave gaps in understanding both the diagnosis and treatment options.",
+        "urls": [
+            "https://www.healthline.com/health/coronavirus-symptoms",
+            "https://www.webmd.com/covid/covid-19-symptoms",
+            "https://medlineplus.gov/ency/article/007770.htm",
+            "https://medlineplus.gov/druginformation.html",
+            "https://www.webmd.com/drugs/index-drugs.aspx",
+            "https://www.healthline.com/drugs",
+            "https://www.healthline.com/content-series/diagnosis-diaries",
+            "https://www.webmd.com/bipolar-disorder/20250523/the-diagnosis-that-helped-me-finally-heal-living-with-bipolar-disorder-as-a-mental-health-professional",
+            "https://medlineplus.gov/ency/patientinstructions/000930.htm"
+        ]
+    },
+    {
+        "scenario": "A civic engagement group is researching recent legislative changes. They access Congress.gov for legislative documents, ProPublica for investigative journalism on political issues, and The Guardian for international perspectives on U.S. politics.",
+        "urls": [
+            "https://www.propublica.org/",
+            "https://www.theguardian.com/technology/2012/jul/02/propublica-investigative-reporting",
+            "https://www.theguardian.com/us-news/2025/jun/11/opinion-of-us-has-worsened-in-countries-around-world-in-last-year-survey-shows"
+        ]
+    },
+    {
+        "scenario": "A social media manager needs to understand current trends and public sentiment about an upcoming event. Twitter/X aggregates real-time discussions, Google News provides comprehensive news coverage, and BuzzFeed News focuses on viral stories. This combination helps craft timely and relevant social media strategies.",
+        "urls": [
+            "https://www.buzzfeednews.com/article/mathonan/twitters-top-secret-project-lightning-revealed",
+            "https://news.google.com/rss/articles/CBMiR2h0dHBzOi8vd3d3LndhcmMuY29tL2NvbnRlbnQvZmVlZC94LXR3aXR0ZXJzLWJyYW5kaW5nLWdhbWJsZS9lbi1HQi84NDUw0gEA?oc=5",
+            "https://www.netflix.com/tudum/articles/with-love-meghan-season-1-release-date-news",
+            "https://news.google.com/__i/rss/rd/articles/CBMijAFodHRwczovL3d3dy5uZXdzLW1lZGljYWwubmV0L25ld3MvMjAyMjA1MTUvU2VudGltZW50LXRvd2FyZC1DT1ZJRC0xOS12YWNjaW5lcy1wcmV2aWV3cy1zdWJzZXF1ZW50LXZhY2NpbmF0aW9uLXJhdGVzLVR3aXR0ZXItc3R1ZHktZmluZHMuYXNweNIBAA?oc=5",
+            "https://www.buzzfeednews.com/article/charliewarzel/these-charts-show-what-facebooks-media-backlash-looks-like",
+            "https://www.buzzfeednews.com/article/claudiasantos/creepy-inexplicable-events-fs",
+            "https://www.netflix.com/tudum/articles/trainwreck-this-blew-up-release-date-news",
+            "https://news.google.com/?cf=all&hl=en-MY&topic=h&num=3&gl=MY&ceid=MY:en"
+        ]
+    },
+    {
+        "scenario": "A gaming community manager is organizing a live game event. Discord facilitates real-time communication and community engagement, Twitch allows live streaming of the event, and GameSpot provides coverage and news about the games being played. If any of these platforms are not used, the experience would lack the engagement or visibility needed for a successful event.",
+        "urls": [
+            "https://discord.com/servers/gaming",
+            "https://www.twitch.tv/nathalietay_/about",
+            "https://www.gamespot.com/articles/the-game-awards-announces-collaboration-with-discord-including-new-award/1100-6509101/",
+            "https://www.twitch.tv/directory/category/special-events",
+            "https://www.gamespot.com/gallery/best-horror-games-to-watch-or-stream-on-twitch-for-halloween/2900-7171/",
+            "https://discord.com/safety/twitch-x-discord",
+            "https://www.gamespot.com/news/"
+        ]
+    },
+    {
+        "scenario": "A digital marketing professional is conducting research on trending topics and audience engagement strategies. They utilize Facebook for social media insights, Twitter/X for real-time discussions and trending hashtags, and Quora to gather public opinions and questions related to their field.",
+        "urls": [
+            "https://www.quora.com/What-are-the-latest-hot-topics-in-digital-marketing",
+            "https://www.facebook.com/TheCIM/posts/here-are-the-top-marketing-trends-to-watch-out-for-in-2025-our-latest-article-ta/1007612268071122/",
+            "https://www.netflix.com/tudum/topics/trending",
+            "https://www.facebook.com/groups/7156526499/posts/10160973091966500/",
+            "https://www.quora.com/What-techniques-have-you-found-that-will-engage-any-audience",
+            "https://www.quora.com/What-are-some-popular-hashtags-on-Twitter-in-2024",
+            "https://www.facebook.com/groups/2815042615255352/posts/5575228965903356/",
+            "https://www.netflix.com/tudum/articles/all-the-queer-eye-hip-tips-over-the-years"
+        ]
+    },
+    {
+        "scenario": "A shopper is planning to buy various household items and groceries for the week. They use Walmart to check local availability, Amazon to compare prices and read reviews for specific products, and Target to find out their weekly promotions and discounts. Removing any of these APIs would limit their ability to effectively compare options and prices.",
+        "urls": [
+            "https://www.walmart.com/c/kp/household-items",
+            "https://www.target.com/c/home-decor/-/N-5xtub",
+            "https://www.amazon.com/Classic-Orange-Guests-Napkins-Walmart/dp/B00XO4F3QA",
+            "https://www.amazon.com/Grocery-Store-Price-Comparison-Notebook/dp/B0CXNR27D3",
+            "https://www.target.com/b/amazon/-/N-5bjt2",
+            "https://www.walmart.com/plus/free-delivery",
+            "https://www.target.com/weekly-ad",
+            "https://www.walmart.com/",
+            "https://www.amazon.com/Shopular-Inc-COUPONS-WEEKLY-Shopular/dp/B00LN4UXD6"
+        ]
+    },
+    {
+        "scenario": "A graduate student is conducting research for a thesis on medical advancements. They utilize PubMed for the latest clinical studies, JSTOR for historical research articles, and Google Scholar for a broad search across various academic papers. Each platform provides distinct types of scholarly content essential for comprehensive research, making all three indispensable.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/40361478/",
+            "https://www.jstor.org/stable/45156758",
+            "https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med",
+            "https://www.jstor.org/stable/44441038",
+            "https://pubmed.ncbi.nlm.nih.gov/36289856/",
+            "https://scholar.google.com/citations?user=hBckrlQAAAAJ&hl=en",
+            "https://pubmed.ncbi.nlm.nih.gov/38651194/",
+            "https://www.jstor.org/stable/25374717",
+            "https://scholar.google.com/citations?user=c7kKgp4AAAAJ&hl=en"
+        ]
+    },
+    {
+        "scenario": "A new investor is looking to enter the cryptocurrency market. They use CoinMarketCap to track current prices and market trends, Yahoo Finance for broader financial news and analysis, and Seeking Alpha for expert opinions and insights on specific cryptocurrencies to inform their investment decisions.",
+        "urls": [
+            "https://coinmarketcap.com/",
+            "https://finance.yahoo.com/markets/crypto/all/",
+            "https://seekingalpha.com/article/4832145-cryptocurrencies-bitcoin-hits-3-month-low?source=feed_symbol_BTC-USD",
+            "https://coinmarketcap.com/charts/",
+            "https://finance.yahoo.com/markets/crypto/all/",
+            "https://seekingalpha.com/article/4839617-bitcoin-holds-above-100000-but-for-how-long",
+            "https://coinmarketcap.com/charts/",
+            "https://finance.yahoo.com/news/why-analysts-now-could-smartest-044845341.html",
+            "https://seekingalpha.com/article/4843446-ethereum-time-for-panic-or-opportunity-technical-analysis"
+        ]
+    },
+    {
+        "scenario": "A film critic is reviewing a new movie release. IMDb supplies comprehensive film data and cast information, Rotten Tomatoes aggregates audience and critic reviews, while Metacritic provides an average score based on multiple reviews. This combination equips the critic with the essential data needed for a thorough movie analysis.",
+        "urls": [
+            "https://www.imdb.com/calendar/",
+            "https://www.rottentomatoes.com/theaters",
+            "https://www.metacritic.com/browse/movie/all/all/all-time/new/",
+            "https://www.rottentomatoes.com/",
+            "https://www.imdb.com/",
+            "https://www.metacritic.com/movie/",
+            "https://www.imdb.com/title/tt21383812/fullcredits/",
+            "https://www.rottentomatoes.com/m/film_crew/cast-and-crew",
+            "https://www.metacritic.com/movie/fair-play-2023/credits/"
+        ]
+    },
+    {
+        "scenario": "A patient is researching symptoms related to a recent diagnosis. They consult Mayo Clinic for trusted medical information, WebMD for symptom checkers and advice, and Drugs.com to understand medication options and side effects, ensuring they gather comprehensive and accurate health information.",
+        "urls": [
+            "https://www.mayoclinic.org/diseases-conditions/coronavirus/symptoms-causes/syc-20479963",
+            "https://www.webmd.com/add-adhd/new-adhd-diagnosis",
+            "https://www.drugs.com/cg/covid-19-coronavirus-disease-2019.html",
+            "https://www.mayoclinic.org/symptom-checker/select-symptom/itt-20009075",
+            "https://www.webmd.com/",
+            "https://www.drugs.com/drug_interactions.html",
+            "https://www.drugs.com/",
+            "https://www.webmd.com/interaction-checker/default.htm",
+            "https://www.mayoclinic.org/drugs-supplements"
+        ]
+    },
+    {
+        "scenario": "An investor is exploring cryptocurrency options. They check CoinMarketCap for current prices and market trends, read Investopedia to understand various crypto investment strategies, and follow CoinDesk for news on the latest developments in the cryptocurrency market. Together, these APIs provide a comprehensive view of the investment landscape.",
+        "urls": [
+            "https://coinmarketcap.com/",
+            "https://www.coindesk.com/price"
+        ]
+    },
+    {
+        "scenario": "An inventor is preparing to file a patent for their new device. They begin by searching for existing patents using Google Patents to ensure their idea is unique. Next, they check the USPTO for filing requirements and guidelines. Lastly, they consult WIPO to understand international patent protections, ensuring a comprehensive approach to patenting their invention.",
+        "urls": [
+            "https://www.uspto.gov/patents/search",
+            "https://patents.google.com/",
+            "https://www.wipo.int/en/web/patents",
+            "https://www.uspto.gov/patents/basics/apply",
+            "https://www.wipo.int/en/web/pct-system/texts/nat_sec",
+            "https://patents.google.com/patent/US11341323B1/en",
+            "https://www.wipo.int/en/web/pct-system",
+            "https://www.uspto.gov/patents/basics/international-patent-cooperation",
+            "https://patents.google.com/patent/US6006328A/en"
+        ]
+    },
+    {
+        "scenario": "A food blogger seeks to feature the best local restaurants in a new article. OpenTable allows for reservation management, Yelp provides user reviews and ratings, while Zomato offers extensive restaurant menus and photos. This combination ensures a well-researched and engaging post.",
+        "urls": [
+            "https://www.opentable.com/nearby/restaurants-near-me-manila-philippines",
+            "https://www.zomato.com/restaurants-near-me",
+            "https://www.zomato.com/restaurants-near-me",
+            "https://www.yelp.com/nearme/highest-rated-restaurants",
+            "https://www.opentable.com/nearby",
+            "https://www.opentable.com/r/shanghai-kuala-lumpur",
+            "https://www.zomato.com/restaurants-near-me",
+            "https://www.yelp.com/"
+        ]
+    },
+    {
+        "scenario": "A researcher looking to write a paper on health sciences would utilize JSTOR for access to academic articles, Google Scholar for a broader search of scholarly literature, and PubMed for specialized medical references. Removing any of these would significantly restrict their ability to gather comprehensive research material.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/",
+            "https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med",
+            "https://www.jstor.org/journal/health",
+            "https://pubmed.ncbi.nlm.nih.gov/",
+            "https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med",
+            "https://www.jstor.org/journal/intejhealserv",
+            "https://pubmed.ncbi.nlm.nih.gov/",
+            "https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med",
+            "https://www.jstor.org/subject/healthsciences"
+        ]
+    },
+    {
+        "scenario": "A movie enthusiast is trying to decide which film to watch for the weekend. They check IMDb for a comprehensive list of movies currently available, Rotten Tomatoes to review critic and audience ratings, and The Guardian for a detailed article about the best films of the year, providing insights and critiques that help them make an informed choice.",
+        "urls": [
+            "https://www.rottentomatoes.com/browse/movies_at_home/sort:popular",
+            "https://www.imdb.com/chart/moviemeter/",
+            "https://www.theguardian.com/tv-and-radio/series/the-seven-best-films-to-watch-on-tv-this-week",
+            "https://www.imdb.com/chart/boxoffice/",
+            "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:popular",
+            "https://www.theguardian.com/tv-and-radio/series/the-seven-best-films-to-watch-on-tv-this-week",
+            "https://www.imdb.com/list/ls576754431/",
+            "https://www.theguardian.com/film/2023/dec/05/the-50-best-films-of-2023-in-the-uk",
+            "https://www.rottentomatoes.com/browse/movies_at_home/affiliates:netflix~audience:upright~critics:fresh~genres:crime~sort:popular"
+        ]
+    },
+    {
+        "scenario": "A medical researcher is writing a literature review on the effects of a specific drug. They need Google Scholar for a broad search of academic articles, PubMed for biomedical literature, and Semantic Scholar for AI-generated summaries and citation metrics.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/20451551/",
+            "https://www.semanticscholar.org/paper/Specific-adverse-effects-of-antiepileptic-drugs-%E2%80%94-A-Kowski-Weissinger/9dd6767c699cb813b2ce1b20b15614d09d7a1018",
+            "https://scholar.google.com/scholar_lookup?title=Evaluating%20short-term%20drug%20effects%20using%20a%20physician-specific%20prescribing%20preference%20as%20an%20instrumental%20variable&author=MA%20Brookhart&author=PS%20Wang&author=DH%20Solomon&publication_year=2006&journal=Epidemiology&volume=17&pages=268-275",
+            "https://pubmed.ncbi.nlm.nih.gov/34210224/",
+            "https://www.semanticscholar.org/paper/Clinical-equivalence-of-generic-and-brand-name-used-Kesselheim-Misono/7f6518c33e4fb9a71496766eba3e46306b90c393",
+            "https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=med_pharmacologypharmacy",
+            "https://pubmed.ncbi.nlm.nih.gov/23134093/",
+            "https://www.semanticscholar.org/paper/Look-alike%2Fsound-alike-drugs%3A-a-literature-review-Ciociano-Bagnasco/83dc3005c1e7300e027f3e2f747d1d1a06502218",
+            "https://scholar.google.com/citations?user=T_nYzugAAAAJ&hl=en"
+        ]
+    },
+    {
+        "scenario": "A gamer wants to engage with their audience while playing a live stream. They use Discord to communicate with their community, Twitch as the streaming platform for live gameplay, and YouTube to upload highlights and tutorials afterward.",
+        "urls": [
+            "https://discord.com/servers/gaming",
+            "https://www.twitch.tv/sicotte/about",
+            "https://music.youtube.com/playlist?list=PL7F47EEA0341ABEEC",
+            "https://www.twitch.tv/p/stream/",
+            "https://discord.com/safety/twitch-x-discord",
+            "https://music.youtube.com/channel/UCWVBfvVTf3UrPA-z5gos60w",
+            "https://www.twitch.tv/videos/1997445199",
+            "https://discord.com/invite/video-editing-hub-732343015711965204",
+            "https://music.youtube.com/search?q=%23moviemaker"
+        ]
+    },
+    {
+        "scenario": "A political analyst is researching current events and public policies while preparing a report. They rely on Politico for in-depth political analysis, Reuters for up-to-date news coverage, and The Washington Post for detailed articles and opinion pieces on recent legislative developments.",
+        "urls": [
+            "https://www.politico.com/politics",
+            "https://www.washingtonpost.com/politics/",
+            "https://www.reuters.com/world/",
+            "https://www.reuters.com/legal/public-policy/",
+            "https://www.politico.com/",
+            "https://www.washingtonpost.com/us-policy/",
+            "https://www.politico.com/news/legislation",
+            "https://www.reuters.com/legal/",
+            "https://www.washingtonpost.com/opinions/2025/07/29/congress-housing-bill-tax-credits/"
+        ]
+    },
+    {
+        "scenario": "A student researching climate change needs diverse sources for their paper. They explore National Geographic for stunning visuals and articles on the impact of climate change, read related studies in Science Magazine for scientific research, and analyze economic implications from The Economist to understand the financial aspects of environmental policies.",
+        "urls": [
+            "https://www.nationalgeographic.com/environment/article/global-warming-effects",
+            "https://www.science.org/doi/10.1126/science.adn3747",
+            "https://www.economist.com/topics/climate-change",
+            "https://www.science.org/collections/climate",
+            "https://www.nationalgeographic.com/environment/topic/climate-change",
+            "https://www.economist.com/science-and-technology/2024/12/16/earth-is-warming-faster-scientists-are-closing-in-on-why",
+            "https://www.science.org/doi/10.1126/science.aad9837",
+            "https://www.nationalgeographic.com/science/article/climate-change-costs-us-economy-billions-report",
+            "https://www.economist.com/science-and-technology/2025/06/18/climate-change-will-hurt-the-richest-farmers-and-the-poorest"
+        ]
+    },
+    {
+        "scenario": "A graduate student is writing a thesis on machine learning algorithms. They use Google Scholar for a broad search of academic papers, CiteSeerX for specific citations in the field, and Semantic Scholar for AI-driven summaries and insights. Each tool adds a layer of research capability that enhances their academic work.",
+        "urls": [
+            "https://www.semanticscholar.org/paper/Machine-Learning-Algorithms%3A-A-Conceptual-Review-Kumar-Khan/ed51dfef2746e81047265cbbde7d107708bc6b68",
+            "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning",
+            "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning",
+            "https://www.semanticscholar.org/paper/Application-of-Machine-Learning-in-Education%3A-and-AbdulgaffarA.-Faisal/7278ee40f8745e3e5b85fc9e2cdacdc1eb91b44e",
+            "https://www.semanticscholar.org/paper/Master-Thesis-Machine-Learning-approach-for-En-Data-Rastogi-Durand/a5e03f4de7cbc68b4baf4b5ab90307d303361a59",
+            "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning"
+        ]
+    },
+    {
+        "scenario": "A medical researcher is conducting a literature review for a new drug study. They use IEEE Xplore to find technical standards related to drug formulation. PubMed provides access to peer-reviewed articles on drug efficacy and safety, while bioRxiv offers preprints on the latest research findings that may not yet be published formally. Each API fills a specific information gap necessary for comprehensive research.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/19108798/",
+            "https://ieeexplore.ieee.org/document/5627689/",
+            "https://www.biorxiv.org/lookup/external-ref?access_num=10.4103/jdras.jdras_1_21&link_type=DOI",
+            "https://pubmed.ncbi.nlm.nih.gov/32583733/",
+            "https://www.biorxiv.org/lookup/external-ref?link_type=CLINTRIALGOV&access_num=NCT04320615&atom=%2Fbiorxiv%2Fearly%2F2022%2F10%2F28%2F2022.10.27.514096.atom",
+            "https://ieeexplore.ieee.org/iel8/10910945/10911883/10911891.pdf",
+            "https://www.biorxiv.org/",
+            "https://pubmed.ncbi.nlm.nih.gov/40400715/",
+            "https://ieeexplore.ieee.org/iel8/6287639/10820123/10930479.pdf"
+        ]
+    },
+    {
+        "scenario": "A graduate student is conducting research on a mathematical topic. They utilize ProQuest for comprehensive access to academic journals, Google Scholar for broader article searches, and MathSciNet specifically for detailed bibliographic data and citations relevant to mathematics.",
+        "urls": [
+            "https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=phy_pureappliedmathematics",
+            "https://mathscinet.ams.org/mathscinet/publications-search",
+            "https://www.proquest.com/docview/3159411284/5383D26AFC984B3CPQ/4",
+            "https://scholar.google.com/citations?user=BpRyStgAAAAJ&hl=en",
+            "https://www.proquest.com/dissertations-theses/sum-all-things-effects-mindfulness-on-math/docview/2601344153/se-2",
+            "https://mathscinet.ams.org/mathscinet",
+            "https://scholar.google.com/citations?user=f62nQSQAAAAJ&hl=en",
+            "https://www.proquest.com/docviewolopenaccess.indexfieldurl:logdoiusage/2438790240/http:$2f$2fdx.doi.org$2f10.3390$2fapp10175917?t:ac=2438790240&t:cp=maintain/docviewblocks",
+            "https://mathscinet.ams.org/mathscinet"
+        ]
+    },
+    {
+        "scenario": "A concerned parent is looking for information about a recent flu outbreak affecting children. They first check the CDC for official guidelines and statistics. Then, they visit WebMD to understand symptoms and treatments for the flu. Lastly, they consult MedlinePlus for additional educational materials regarding preventive measures and available vaccinations for children.",
+        "urls": [
+            "https://medlineplus.gov/ency/article/007445.htm",
+            "https://www.webmd.com/cold-and-flu/children-and-flu-influenza"
+        ]
+    },
+    {
+        "scenario": "A homeowner is preparing for an outdoor event and needs accurate weather information. They check Weather Underground for hyper-local forecasts, AccuWeather for hourly updates, and the National Weather Service for official weather alerts. Each API provides unique data that ensures they are prepared for any weather conditions, and losing one would leave them at risk.",
+        "urls": [
+            "https://www.wunderground.com/pws/overview",
+            "https://www.weather.gov/enterprise/fi-app-2d",
+            "https://www.wunderground.com/hourly/id/jakarta",
+            "https://www.weather.gov/",
+            "https://www.weather.gov/alerts",
+            "https://www.wunderground.com/"
+        ]
+    },
+    {
+        "scenario": "An investor is researching potential stocks to add to their portfolio. They begin with Yahoo Finance to track stock prices and news updates about companies they are interested in. They then read articles on Investopedia to understand the fundamentals of stock investing and market analysis. Lastly, they check Morningstar for in-depth ratings and performance data of the stocks. This combination of APIs provides a comprehensive approach to stock research, covering real-time data, educational resources, and analytical insights.",
+        "urls": [
+            "https://finance.yahoo.com/",
+            "https://www.morningstar.com/markets",
+            "https://www.investopedia.com/articles/basics/04/100804.asp",
+            "https://finance.yahoo.com/topic/stock-market-news/",
+            "https://www.morningstar.com/markets",
+            "https://www.investopedia.com/news-4427706",
+            "https://www.investopedia.com/terms/f/fundamentalanalysis.asp",
+            "https://finance.yahoo.com/news/fundamental-analysis-investing-120000441.html",
+            "https://www.morningstar.com/news/marketwatch/20251114304/this-chart-shows-why-the-bull-market-deserves-the-benefit-of-the-doubt-as-tech-stocks-rebound"
+        ]
+    },
+    {
+        "scenario": "A farmer needs to plan the irrigation schedule for his crops. He uses the Weather Underground API to get hyperlocal forecasts, AccuWeather for hourly updates, and the National Weather Service for severe weather alerts to ensure safe farming practices. Each API provides unique insights that together inform his agricultural decisions.",
+        "urls": [
+            "https://www.weather.gov/enterprise/cwf-general-weather-4a",
+            "https://www.wunderground.com/",
+            "https://www.wunderground.com/hourly/ke/mwea-irrigation-scheme/date/2017-09-26",
+            "https://www.weather.gov/gld/AgricultureAndClimate",
+            "https://www.weather.gov/apx/ag"
+        ]
+    },
+    {
+        "scenario": "A public health researcher is analyzing the current state of vaccination rates in various demographics. They start with the CDC for statistical data and guidelines, then check the WHO for global vaccination initiatives and recommendations. Finally, they refer to Healthline for consumer-friendly health information related to vaccine safety and efficacy, providing a complete overview for their study.",
+        "urls": [
+            "https://www.cdc.gov/nchs/fastats/immunize.htm",
+            "https://www.who.int/initiatives/the-global-vaccine-safety-initiative",
+            "https://www.healthline.com/health/vaccinations"
+        ]
+    },
+    {
+        "scenario": "A student looking to improve their academic skills would use Coursera and edX for high-quality, university-level courses and Khan Academy for supplementary practice and learning resources. Each serves a different educational purpose, and without one, the student would miss out on part of their learning experience.",
+        "urls": [
+            "https://www.coursera.org/",
+            "https://www.edx.org/",
+            "https://www.khanacademy.org/",
+            "https://www.khanacademy.org/",
+            "https://www.coursera.org/courses?query=free",
+            "https://www.edx.org/",
+            "https://www.coursera.org/specializations/academic-skills",
+            "https://www.khanacademy.org/college-careers-more",
+            "https://www.edx.org/learn/professional-skills"
+        ]
+    },
+    {
+        "scenario": "A medical researcher is investigating the efficacy of a new drug for treating diabetes. They start with PubMed to find published studies and reviews on the drug's effects. Next, they consult ClinicalTrials.gov to look for ongoing or completed clinical trials related to the drug. Finally, they visit the Cleveland Clinic website for expert opinions and additional research articles from a reputable medical institution.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/38066653/",
+            "https://my.clevelandclinic.org/-/scassets/files/org/heart/cardiac-consult/cardiac-consult-2023-issue-1.pdf?la=en",
+            "https://pubmed.ncbi.nlm.nih.gov/38183334/",
+            "https://my.clevelandclinic.org/health/articles/12070-oral-diabetes-medications",
+            "https://pubmed.ncbi.nlm.nih.gov/40457780/",
+            "https://my.clevelandclinic.org/departments/bariatric/medical-professionals/stampede"
+        ]
+    },
+    {
+        "scenario": "A consumer considering a major purchase would consult Consumer Reports for unbiased product reviews, Amazon for price comparisons and availability, and Trustpilot for customer reviews and ratings. Each API provides a unique perspective, and without one, the consumer would lack crucial information to make an informed decision.",
+        "urls": [
+            "https://www.consumerreports.org/",
+            "https://www.amazon.com/Books-Consumer-Reports/s?rh=n%3A283155%2Cp_27%3AConsumer%2BReports",
+            "https://www.trustpilot.com/review/www.consumerreports.org?page=4",
+            "https://www.amazon.com/Compare-Prices-Offers-Online-Shopping/dp/B07FXMPCNJ",
+            "https://www.consumerreports.org/money/sales-promotions/best-sales-under-50-amazon-prime-big-deal-days-a6974680113/",
+            "https://www.trustpilot.com/review/camelcamelcamel.co.uk",
+            "https://www.trustpilot.com/",
+            "https://www.consumerreports.org/"
+        ]
+    },
+    {
+        "scenario": "A healthcare researcher is studying the efficacy of a new drug treatment. The Lancet provides peer-reviewed studies, Mayo Clinic offers expert insights on treatment protocols, and Drugs.com supplies detailed drug information and potential side effects. This combination is essential for ensuring evidence-based conclusions.",
+        "urls": [
+            "https://www.mayoclinic.org/diseases-conditions/drug-addiction/diagnosis-treatment/drc-20365113",
+            "https://www.drugs.com/",
+            "https://www.drugs.com/sfx/",
+            "https://www.mayoclinic.org/diseases-conditions/drug-allergy/symptoms-causes/syc-20371835"
+        ]
+    },
+    {
+        "scenario": "A couple is looking to buy their first home. They use Zillow to browse listings for available properties, Trulia to read neighborhood reviews and check local amenities, and Redfin to see real-time home prices and schedule tours. Each platform offers different features that help in making an informed home-buying decision.",
+        "urls": [
+            "https://www.zillow.com/agents/first-time-home-buyer-checklist/",
+            "https://www.redfin.com/blog/common-first-time-homebuyer-questions/",
+            "https://www.trulia.com/guides/buying-a-house-timeline/",
+            "https://www.trulia.com/neighborhoods/",
+            "https://www.zillow.com/",
+            "https://www.redfin.com/news/data-center/",
+            "https://www.redfin.com/us-housing-market",
+            "https://www.zillow.com/research/home-value-sales-forecast-33822/",
+            "https://www.trulia.com/"
+        ]
+    },
+    {
+        "scenario": "A movie buff wants to decide which film to watch next. They use IMDb to check the cast and crew, Rotten Tomatoes for critic and audience scores, and Metacritic for aggregated reviews across multiple platforms to make an informed choice.",
+        "urls": [
+            "https://www.rottentomatoes.com/theaters",
+            "https://www.imdb.com/year/2022",
+            "https://www.metacritic.com/browse/movie/all/all/all-time/new/",
+            "https://www.rottentomatoes.com/m/details/cast-and-crew",
+            "https://www.imdb.com/",
+            "https://www.rottentomatoes.com/",
+            "https://www.metacritic.com/"
+        ]
+    },
+    {
+        "scenario": "A medical researcher needs to gather the latest studies and articles related to a specific health condition. They first use Google Scholar to identify a wide range of scholarly literature, then narrow down to specific articles in PubMed for biomedical topics. To ensure the credibility of their sources, they access articles from high-impact journals like Science Magazine and The Lancet, which are known for their rigorous peer-review process.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/",
+            "https://www.science.org/journal/stm",
+            "https://pubmed.ncbi.nlm.nih.gov/",
+            "https://www.science.org/journal/stm",
+            "https://pubmed.ncbi.nlm.nih.gov/"
+        ]
+    },
+    {
+        "scenario": "An entrepreneur is developing a new technology and wants to ensure they aren't infringing on existing patents. They start with the WIPO database to get an overview of international patents, then check the USPTO for U.S.-specific patents, and finally use Espacenet to explore European patents, ensuring comprehensive coverage of existing intellectual property.",
+        "urls": [
+            "https://www.wipo.int/en/web/patentscope",
+            "https://www.uspto.gov/patents/search",
+            "https://worldwide.espacenet.com/",
+            "https://www.wipo.int/en/web/patentscope",
+            "https://www.uspto.gov/patents/search",
+            "https://worldwide.espacenet.com/",
+            "https://www.uspto.gov/patents/search",
+            "https://www.wipo.int/en/web/patentscope",
+            "https://worldwide.espacenet.com/"
+        ]
+    },
+    {
+        "scenario": "A sailing enthusiast is planning a weekend trip. They use the National Weather Service for official forecasts, AccuWeather for detailed weather insights, and Windy for visual wind patterns, ensuring safe sailing conditions.",
+        "urls": [
+            "https://www.weather.gov/marine/",
+            "https://www.windy.com/",
+            "https://www.weather.gov/marine/",
+            "https://www.windy.com/",
+            "https://www.weather.gov/marine/point",
+            "https://www.windy.com/"
+        ]
+    },
+    {
+        "scenario": "A commuter is traveling to a new location and wants to avoid traffic. They use Waze for real-time traffic updates and alternate routes, Google Maps for directions and estimated arrival time, and OpenStreetMap for detailed map views of the area.",
+        "urls": [
+            "https://www.waze.com/discuss/t/avoiding-neighborhood-cut-throughs/236828",
+            "https://www.openstreetmap.org/user/Archit%20Rathod/diary/406815",
+            "https://www.openstreetmap.org/user/Archit%20Rathod/diary/406815",
+            "https://www.openstreetmap.org/user/barefootstache/diary_comments"
+        ]
+    },
+    {
+        "scenario": "An artisan is looking to promote their handmade crafts. They use Etsy to set up a shop, Goodreads to find books related to craft making for inspiration, and Pinterest to create boards showcasing their work for social sharing, thus reaching a broader audience.",
+        "urls": [
+            "https://www.etsy.com/sell",
+            "https://www.pinterest.com/pin/how-to-promote-your-etsy-shop--84935142961511782/",
+            "https://www.pinterest.com/beezeeart/craft-show-artist-alley-table-display-ideas/"
+        ]
+    },
+    {
+        "scenario": "A medical researcher is conducting a literature review on a specific health topic. They leverage ScienceDirect for comprehensive scientific articles, PubMed for medical references and abstracts, and JAMA Network to access high-level clinical studies and journals.",
+        "urls": [
+            "https://pubmed.ncbi.nlm.nih.gov/40130532/",
+            "https://www.sciencedirect.com/science/article/pii/S0148296319304564",
+            "https://jamanetwork.com/journals/jama",
+            "https://pubmed.ncbi.nlm.nih.gov/",
+            "https://jamanetwork.com/journals/jama",
+            "https://www.sciencedirect.com/journal/public-health",
+            "https://pubmed.ncbi.nlm.nih.gov/clinical/",
+            "https://jamanetwork.com/journals/jama",
+            "https://www.sciencedirect.com/topics/pharmacology-toxicology-and-pharmaceutical-science/clinical-research"
+        ]
+    },
+    {
+        "scenario": "A political analyst is preparing a report on the upcoming elections. They consult Politico for in-depth news and analysis on candidates, RealClearPolitics for polling data, and The Guardian for international perspectives on the election's impact, ensuring a comprehensive overview of the political landscape.",
+        "urls": [
+            "https://www.politico.com/live-updates/2024/11/06/2024-election-results-live-coverage-updates-analysis",
+            "https://www.realclearpolitics.com/epolls/latest_polls/"
+        ]
+    },
+    {
+        "scenario": "A journalist is following breaking news in real time. They use Twitter/X to track live updates and reactions, Google News for comprehensive coverage from various sources, and BuzzFeed News for in-depth analyses and unique angles on trending stories.",
+        "urls": [
+            "https://news.google.com/__i/rss/rd/articles/CBMiK2h0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9WnRjSEFvdjgxVmPSAQA?oc=5",
+            "https://www.netflix.com/tudum/squid-game",
+            "https://news.google.com/",
+            "https://www.netflix.com/tudum/articles/wwe-raw-netflix-release-date-news",
+            "https://www.buzzfeednews.com/",
+            "https://news.google.com/home/sections/read/CBMi5wFBVV95cUxPMU1QeXJxTkhya3pHWDhKWGNZeGU5OWFjSW5aa0txQzJyUVRhdU9BQVBLeVpCOF9nR0I0WUdXS3piREY3WExEVGNYMWM0S0xBQ0VRUEVLY3RSRjQ5M0Rwbm43cnJlV2hhbE5vbTBuZlNGM19vRW1yak80OXM5a3l1QmNjeFEzYzdWRldyaGtmd1ljTzA0dlFVd2ExbnVVOXFLYnBHN2NqWmJFbUd5OU5xYXJLNmt0YlZGb3RvMUZod09JN3o5a1FDYnpxdjVsTlNvMUttV2RBaWk0b0RjbkExT2VyVC1FZFE?hl=en-US&gl=US&ceid=US%3Aen"
+        ]
+    },
+    {
+        "scenario": "An academic is writing a thesis on machine learning algorithms. They use Google Scholar for broad literature searches, IEEE Xplore for engineering-specific papers, and the ACM Digital Library for articles focused on computing and technology.",
+        "urls": [
+            "https://dl.acm.org/doi/10.1007/s42979-021-00592-x",
+            "https://ieeexplore.ieee.org/document/10146676/",
+            "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning",
+            "https://ieeexplore.ieee.org/document/10951821/",
+            "https://dl.acm.org/journal/jmlr"
+        ]
+    },
+    {
+        "scenario": "An investor is analyzing potential stocks to purchase. They utilize Yahoo Finance for real-time stock data, Investopedia to understand investment concepts and terminology, and MarketWatch for the latest financial news affecting the markets, thus making informed investment decisions.",
+        "urls": [
+            "https://finance.yahoo.com/",
+            "https://www.marketwatch.com/",
+            "https://www.investopedia.com/financial-term-dictionary-4769738",
+            "https://finance.yahoo.com/"
+        ]
+    },
+    {
+        "scenario": "A foodie is planning a special dinner and wants to make a reservation. They use OpenTable to secure a table, Yelp to read reviews and check restaurant ratings, and the Michelin Guide to ensure they are choosing a high-quality dining option.",
+        "urls": [
+            "https://www.yelp.com/questions/rooftop-is-this-a-good-place-for-anniversary/7Al1P9AbxvJtKV3C7zV2mQ",
+            "https://www.opentable.com/",
+            "https://guide.michelin.com/ca/en/ontario/toronto/restaurants",
+            "https://www.opentable.com/blog/michelin-star-restaurants-california/"
+        ]
+    },
+    {
+        "scenario": "A music lover wants to create a diverse playlist. They use Apple Music to discover exclusive tracks and artists, Spotify for its curated playlists, and YouTube Music to find official music videos and live performances, allowing them to compile a rich musical experience.",
+        "urls": [
+            "https://music.apple.com/us/artist/exclusive-content/908850921",
+            "https://open.spotify.com/playlist/3mbFWxQz8zYFV0YzdBHQ9L",
+            "https://music.youtube.com/podcast/G4R7W9NreCA",
+            "https://open.spotify.com/playlist/0OLCESUYzhIboDmPv9XRGf",
+            "https://music.apple.com/ca/curator/best-playlists-ever/1494209940",
+            "https://music.youtube.com/channel/UC7wj7TVRcF8VUvpIU_5xHNQ",
+            "https://music.youtube.com/new_releases/videos",
+            "https://open.spotify.com/playlist/4iARkObEs9TEb3uUFTDqCQ",
+            "https://music.apple.com/us/new"
+        ]
+    },
+    {
+        "scenario": "A student researching space exploration needs reliable and comprehensive information. They access NASA's API for official data and mission details, use Space.com for engaging articles on space news, and Wikipedia for general overviews of topics related to their research.",
+        "urls": [
+            "https://www.nasa.gov/missions/",
+            "https://en.wikipedia.org/wiki/List_of_NASA_missions",
+            "https://www.space.com/",
+            "https://www.nasa.gov/",
+            "https://en.wikipedia.org/wiki/2025_in_spaceflight",
+            "https://en.wikipedia.org/wiki/Space_exploration",
+            "https://www.nasa.gov/specials/60counting/spaceflight.html"
+        ]
+    },
+    {
+        "scenario": "A healthcare professional is tasked with preparing a public health campaign about recent health trends and vaccinations. They use the CDC API for official statistics and guidelines, MedlinePlus for accessible patient education materials, and WebMD to understand common public misconceptions and questions related to the topic.",
+        "urls": [
+            "https://www.cdc.gov/nchs/products/databriefs/db521.htm",
+            "https://www.cdc.gov/vaccines/hcp/imz-schedules/index.html",
+            "https://medlineplus.gov/ency/article/002024.htm",
+            "https://medlineplus.gov/vaccines.html",
+            "https://www.cdc.gov/respiratory-viruses/data/vaccination-trends.html",
+            "https://www.webmd.com/vaccines/covid-19-vaccine/covid-19-vaccine",
+            "https://medlineplus.gov/vaccines.html"
+        ]
+    },
+    {
+        "scenario": "A homebuyer is looking to purchase a new home. They use Zillow to view property listings, Trulia to gather insights about neighborhood amenities, and Redfin to check real estate prices and market trends.",
+        "urls": [
+            "https://www.trulia.com/CA/Rancho_Cucamonga/",
+            "https://www.trulia.com/neighborhoods/",
+            "https://www.redfin.com/blog/condo-amenities/",
+            "https://www.redfin.com/state/California/housing-market",
+            "https://www.trulia.com/guides/when-to-buy-a-house/"
+        ]
+    },
+    {
+        "scenario": "A movie enthusiast is looking for a new film to watch. They start by searching for movie ratings and reviews on IMDb, then check Rotten Tomatoes for critic reviews to confirm the movie's quality. Finally, they visit YouTube to watch trailers and behind-the-scenes videos to decide if they want to see the film.",
+        "urls": [
+            "https://www.imdb.com/list/ls576754431/",
+            "https://www.rottentomatoes.com/browse/movies_at_home/affiliates:netflix~audience:upright~critics:fresh~genres:crime~sort:popular",
+            "https://www.rottentomatoes.com/",
+            "https://music.youtube.com/channel/UCTCjFFoX1un-j7ni4B6HJ3Q",
+            "https://www.imdb.com/trailers/",
+            "https://www.rottentomatoes.com/browse/movies_at_home/audience:upright~critics:fresh~sort:newest",
+            "https://music.youtube.com/podcast/ngqQsdzf-Lc"
+        ]
+    },
+    {
+        "scenario": "A college student wants to enhance their programming skills during the summer. They turn to Coursera for comprehensive courses, Khan Academy for supplemental educational resources, and Codecademy for interactive coding exercises, ensuring a well-rounded learning experience.",
+        "urls": [
+            "https://www.coursera.org/courses?query=programming",
+            "https://www.codecademy.com/",
+            "https://www.khanacademy.org/about/our-content-specialists?k%2F%2F%2F%2F",
+            "https://www.khanacademy.org/computing/computer-programming",
+            "https://www.codecademy.com/forum_questions/535430287c82cac7f30024bd",
+            "https://www.coursera.org/learn/python-data-visualization",
+            "https://www.codecademy.com/code-challenges",
+            "https://www.khanacademy.org/computing/computer-programming",
+            "https://www.coursera.org/learn/bioinformatics"
+        ]
+    },
+    {
+        "scenario": "A foodie is looking to try a new restaurant for dinner. They use OpenTable to make a reservation, Yelp to read reviews and find local options, and Food Network for inspiration on trending dishes and what to expect from the restaurant's menu.",
+        "urls": [
+            "https://www.foodnetwork.com/restaurants/ca",
+            "https://www.foodnetwork.com/restaurants/photos/most-popular-dish-at-americas-top-chain-restaurants",
+            "https://www.yelp.com/article/best-new-restaurants-of-2025",
+            "https://www.opentable.com/metro/us/new-york-city-restaurants",
+            "https://www.yelp.com/nearme/restaurants",
+            "https://www.foodnetwork.com/restaurants/no-state/ottawa"
+        ]
+    },
+    {
+        "scenario": "A job seeker is looking to find a new position in their field. They utilize LinkedIn to network and search for job openings, then turn to ZipRecruiter to apply for positions with tailored applications, and finally check Glassdoor for company reviews and salary insights to prepare for interviews.",
+        "urls": [
+            "https://www.ziprecruiter.com/",
+            "https://www.linkedin.com/jobs",
+            "https://www.linkedin.com/pulse/few-job-hunt-networking-tips-ive-compiled-over-two-year-tim-andes-tzetf",
+            "https://www.ziprecruiter.com/blog/linkedin-for-your-career-and-business/"
+        ]
+    },
+    {
+        "scenario": "A traveler is planning a weekend trip and wants to book accommodations. They use Booking.com to find and compare hotels. To ensure pleasant weather during their stay, they check the forecasts on Weather Underground and The Weather Channel, thus ensuring they pick the right time for outdoor activities.",
+        "urls": [
+            "https://www.booking.com/",
+            "https://www.wunderground.com/blog/weatherhistorian/japanese-record-snowfalls.html"
+        ]
+    },
+    {
+        "scenario": "A sports enthusiast wants to prepare for an upcoming NFL game by gathering precise statistics, player injuries, and game previews. They use NFL.com for official stats, ESPN for expert analyses, Yahoo Sports for player updates, and CBS Sports for live game coverage and updates.",
+        "urls": [
+            "https://www.espn.com/nfl/",
+            "https://www.nfl.com/scores/",
+            "https://sports.yahoo.com/nfl/scoreboard/",
+            "https://www.espn.com/nfl/injuries",
+            "https://sports.yahoo.com/fantasy/article/nfl-injury-report-tracking-latest-news-updates-on-drake-london-josh-jacobs-and-more-for-fantasy-football-in-week-12-171444648.html",
+            "https://sports.yahoo.com/nfl/betting/article/week-12-nfl-picks-against-the-spread-predictions-for-every-game-cowboys-can-prove-themselves-vs-eagles-134839556.html"
+        ]
+    },
+    {
+        "scenario": "A traveler is planning a trip to a new city and needs to book accommodations, make dinner reservations, and discover local dining options. They use Booking.com for hotel bookings, OpenTable to reserve tables at popular restaurants, and Zomato to explore food reviews and restaurant menus. Each API fulfills a specific requirement in their travel planning.",
+        "urls": [
+            "https://www.booking.com/city/us/new-city.html",
+            "https://www.opentable.com/metro/us/new-york-city-restaurants",
+            "https://www.zomato.com/spoonback?u=http%253A%252F%252Fwww.financefoodie.com%252F2010%252F02%252Foak-room-plaza-hotel-new-york.html&r=8796121&to=20707785&k=f10d883df67f55d97b74f081007d9e2a",
+            "https://www.opentable.com/",
+            "https://www.zomato.com/restaurants-near-me",
+            "https://www.booking.com/city/ca/toronto.html"
+        ]
+    },
+    {
+        "scenario": "A sports analyst is preparing for the upcoming NFL season. They need NFL.com for official stats and schedules, ESPN for expert analysis, CBS Sports for player news and injury updates, and Yahoo Sports for fantasy football insights. Each API provides unique and critical information that is essential for comprehensive analysis.",
+        "urls": [
+            "https://www.espn.com/nfl/scoreboard/_/week/1/year/2023/seasontype/2",
+            "https://www.cbssports.com/nfl/news/2023-nfl-schedule-date-times-tv-live-stream-matchups-for-all-272-games-of-regular-season/",
+            "https://www.nfl.com/news/2023-nfl-schedule-release-cowboys-giants-lions-chiefs-bills-jets-highlight-week-",
+            "https://sports.yahoo.com/every-nfl-team-2023-schedule-002905878.html",
+            "https://www.nfl.com/standings/league/2023/reg",
+            "https://www.espn.com/nfl/standings",
+            "https://www.cbssports.com/nfl/standings/",
+            "https://sports.yahoo.com/nfl/stats/",
+            "https://www.espn.com/nfl/injuries",
+            "https://sports.yahoo.com/fantasy/article/nfl-injury-report-tracking-latest-news-updates-on-drake-london-josh-jacobs-and-more-for-fantasy-football-in-week-12-171444648.html",
+            "https://www.espn.com/nfl/story/_/id/36180804/2023-nfl-draft-analysis-every-selection",
+            "https://sports.yahoo.com/espn-matt-miller-ranks-100-183806060.html",
+            "https://www.nfl.com/news/2023-nfl-draft-bucky-brooks-pick-by-pick-analysis-for-round-1",
+            "https://www.cbssports.com/nfl/stats/",
+            "https://www.cbssports.com/fantasy/football/players/news/all/",
+            "https://sports.yahoo.com/article/nfl-fans-angry-over-cbs-175547624.html",
+            "https://www.nfl.com/news/nfl-players-association-executive-jc-tretter-resigning-amid-union-overhaul",
+            "https://www.espn.com/nfl/story/_/id/44685958/travis-hunter-quit-football-play-ways",
+            "https://sports.yahoo.com/fantasy-football-cheat-sheet-last-minute-draft-strategy-tips-2023-nfl-season-120219202.html",
+            "https://www.cbssports.com/fantasy/football/news/2023-fantasy-football-draft-prep-the-worst-values-in-espn-yahoo-and-cbs-based-on-average-draft-position/",
+            "https://www.espn.com/fantasy/football/story/_/page/FFCheatSheetCent25-44507555/2025-fantasy-football-rankings-cheat-sheet-depth-charts-ppr",
+            "https://www.nfl.com/"
+        ]
+    },
+    {
+        "scenario": "A software developer is learning a new programming language. They utilize GitHub to find open-source projects for hands-on learning, Stack Overflow for troubleshooting coding issues, and Codecademy for structured lessons. Each API contributes unique resources essential for effective learning and development.",
+        "urls": [
+            "https://github.com/Grow-with-Open-Source/Python-Projects",
+            "https://stackoverflow.com/questions/14462268/recommendations-for-introductory-open-source-projects-for-a-second-year-computer",
+            "https://www.codecademy.com/catalog/language/python",
+            "https://www.codecademy.com/resources/blog/python-code-challenges-for-beginners",
+            "https://stackoverflow.com/questions/30056244/how-to-troubleshoot-very-slow-python-code",
+            "https://github.com/ProgrammingHero1/100-plus-python-coding-problems-with-solutions",
+            "https://www.codecademy.com/catalog/language/python",
+            "https://github.com/Asabeneh/30-Days-Of-Python",
+            "https://stackoverflow.com/questions/4463098/where-can-i-find-a-good-online-python-course"
+        ]
+    },
+    {
+        "scenario": "A public health researcher is compiling a report on obesity trends across countries. They use the OECD for economic data related to health spending, the WHO for global health guidelines, the CDC for U.S. specific data and statistics, and the NIH for recent health research and funding opportunities. Each API adds a different perspective necessary for a thorough analysis.",
+        "urls": [
+            "https://www.oecd.org/en/publications/health-at-a-glance-2023_7a7afb35-en/full-report/overweight-and-obesity_590d3909.html",
+            "https://pubmed.ncbi.nlm.nih.gov/21646363/",
+            "https://www.cdc.gov/pcd/issues/2018/18_0217.htm",
+            "https://www.who.int/news/item/20-04-2023-who-releases-the-largest-global-collection-of-health-inequality-data",
+            "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "https://pubmed.ncbi.nlm.nih.gov/38296655/",
+            "https://www.cdc.gov/obesity/php/about/obesity-strategies-what-can-be-done.html",
+            "https://www.oecd.org/en/publications/the-heavy-burden-of-obesity_67450d67-en.html",
+            "https://www.cdc.gov/nchs/products/databriefs/db508.htm",
+            "https://pubmed.ncbi.nlm.nih.gov/39808758/",
+            "https://www.who.int/health-topics/obesity",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/10/the-heavy-burden-of-obesity_0beeff1b/67450d67-en.pdf",
+            "https://pubmed.ncbi.nlm.nih.gov/40196933/",
+            "https://www.cdc.gov/nchs/products/databriefs/db508.htm",
+            "https://www.who.int/health-topics/obesity",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/10/the-heavy-burden-of-obesity_0beeff1b/67450d67-en.pdf",
+            "https://www.oecd.org/en/data/indicators/health-spending.html",
+            "https://pubmed.ncbi.nlm.nih.gov/33622950/",
+            "https://www.who.int/docs/default-source/ncds/uniatf-oecd-trifold-print-070920.pdf",
+            "https://www.cdc.gov/pcd/collections/pdf/health_disparities_collection_2018.pdf",
+            "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "https://www.cdc.gov/obesity/adult-obesity-facts/index.html",
+            "https://pubmed.ncbi.nlm.nih.gov/19136980/",
+            "https://www.oecd.org/en/publications/the-heavy-burden-of-obesity_67450d67-en.html"
+        ]
+    }
+]

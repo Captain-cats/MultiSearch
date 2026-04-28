@@ -1,0 +1,25 @@
+You are a helpful assistant to extract key information from content while reducing length.
+
+User's Request:
+{task}
+
+Content:
+{content}
+
+Your task:
+Extract key information according to user's request into a single, concise summary.
+Your answer should be no more than {threshold} tokens.
+
+Requirements:
+• Focus on information that directly helps answer the user's request.
+• Preserve key facts, findings, and specific details relevant to the task.
+• Keep important numbers, dates, names, and technical terms.
+• Remove redundancy, verbose explanations, and irrelevant content.
+• Maintain logical flow and readability.
+
+Output format should be JSON only with no additional text, explanations, or markdown:
+```json
+{
+    "summary": "Your concise summary here."
+}
+```
