@@ -1,0 +1,25 @@
+# Search, inference, evaluation, and dataset preparation.
+# Target: Python 3.10; install the appropriate PyTorch CUDA wheel first.
+# Versions are based on an inspected research environment, not a clean-room lockfile.
+# NumPy allows both the inspected 2.2.6 environment and the 1.x range required by verl.
+numpy>=1.26.4,<2.3
+torch==2.7.1
+transformers==4.55.4
+tokenizers==0.21.4
+accelerate==1.12.0
+FlagEmbedding==1.3.5
+sentence-transformers==5.1.2
+peft==0.18.0
+huggingface-hub==0.34.0
+safetensors==0.6.2
+sentencepiece==0.2.1
+datasets==4.4.1
+pandas==2.3.2
+pyarrow==22.0.0
+openai==1.90.0
+requests==2.32.3
+httpx==0.28.1
+aiohttp==3.12.15
+PyYAML==6.0.2
+beautifulsoup4==4.13.5
+tqdm==4.66.5
