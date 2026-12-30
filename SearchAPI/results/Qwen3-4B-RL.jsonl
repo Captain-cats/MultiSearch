@@ -59,7 +59,12 @@
         ],
         "summarized_content": "To recover your Westlaw username or password, use the 'Forgot Username' or 'Forgot Password' links on the sign-in page. For improving your sign-in process, enable two-factor authentication, use a password manager for secure storage and generation of passwords, and regularly update your password. Additionally, clear your browser's cache and cookies for better access."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 7,
+      "relevance": 7
+    }
   },
   {
     "id": 902,
@@ -122,7 +127,12 @@
         ],
         "summarized_content": "On November 3, 2025, the Toronto Maple Leafs defeated the Pittsburgh Penguins 4-3, overcoming a 3-1 deficit. Key moments included a power-play goal by Auston Matthews in the second period, a tying goal from Mitch Marner late in the third, and a game-winning goal from John Tavares in overtime. William Nylander also scored twice in the third period. The Penguins faced penalties, including a crucial tripping call against Sidney Crosby, which shifted momentum in favor of the Leafs. Goaltender Ilya Samsonov made key saves to secure the victory."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 1,
+      "relevance": 3
+    }
   },
   {
     "id": 903,
@@ -234,7 +244,12 @@
         ],
         "summarized_content": "At COP30, Greenpeace is advocating for urgent actions to combat climate change, including a 75% reduction in methane emissions by 2030, a rapid transition to renewable energy, and the establishment of a Climate Recovery Fund funded by fossil fuel companies. They also call for a halt to deep sea mining and stronger biodiversity protection laws. These initiatives aim to address climate justice, protect ecosystems, and promote social equity, emphasizing the interconnectedness of environmental and social systems while ensuring marginalized communities are included in climate solutions."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 6,
+      "relevance": 8
+    }
   },
   {
     "id": 904,
@@ -309,7 +324,12 @@
         ],
         "summarized_content": "To participate in open-source projects on GitHub using the Grow-with-Open-Source/Python-Projects repository, follow these steps: 1) Learn Git and GitHub basics (forking, pull requests). 2) Review the repository's README and contribution guidelines. 3) Look for 'good first issue' labels to start contributing. 4) Engage with the community through discussions and feedback. 5) Regularly check for updates and maintain communication with project maintainers to enhance your skills."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 9,
+      "accuracy": 9,
+      "relevance": 9
+    }
   },
   {
     "id": 905,
@@ -375,7 +395,12 @@
         ],
         "summarized_content": "The Congressional Research Service (CRS) provides various products related to U.S. legislation, including authoritative reports, brief overviews (In Focus), legal analyses (Legal Sidebar), infographics, and formal testimonies. Users can access CRS products on Congress.gov by searching the homepage or using the CRS Products search form, filtering by keyword, product type, author, and publication date. Additionally, users can find specific legislative actions and documents by utilizing search tools, browsing categories, and advanced search options on the Congress.gov website."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 906,
@@ -493,7 +518,12 @@
         ],
         "summarized_content": "NOAA provides various resources for understanding and managing weather, including the NOAA Personal Property Management Branch, NWS Directives, and the Severe Weather Planning Guide. They ensure clarity and accessibility of guidance documents through routine reviews, user-friendly language, and centralized online access, adhering to Executive Order 13891. NOAA emphasizes compliance with the Information Quality Act and Section 508 for accessibility, offering feedback options and telecommunications services. Their social media strategy promotes transparency and counters misinformation, while practical tools like checklists enhance public understanding."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 7,
+      "relevance": 8
+    }
   },
   {
     "id": 907,
@@ -558,7 +588,12 @@
         ],
         "summarized_content": "When comparing business credit cards from Credit Karma, consider: 1. Rewards Programs: Look for cash back, points, or travel rewards tailored to business expenses. 2. Interest Rates: Evaluate APRs, including introductory offers, as lower rates can save money on balances. 3. Eligibility Requirements: Check minimum credit score, annual revenue, and business type to ensure your small business qualifies."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 8,
+      "accuracy": 9,
+      "relevance": 8
+    }
   },
   {
     "id": 908,
@@ -626,7 +661,12 @@
         ],
         "summarized_content": "The 2025 JAMA article on syphilis reports a 61% increase in US cases from 2019 to 2023, with significant rises among females (112%) and congenital cases (106%). Key risk factors include HIV and multiple partners. The article advocates for routine screening and benzathine penicillin G as treatment. In contrast, the ANDROMEDA-SHOCK-2 trial focuses on hemodynamic resuscitation strategies for septic shock, emphasizing capillary refill time. Both studies highlight the importance of institutional access, as JAMA Network's sign-in policies may limit access to full articles, affecting the dissemination of findings related to syphilis and shock management."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 9,
+      "relevance": 8
+    }
   },
   {
     "id": 909,
@@ -751,7 +791,12 @@
         ],
         "summarized_content": "The iPhone 17 Pro features a 48MP triple-camera system with computational photography, while the Galaxy S25 Ultra has a multi-camera setup with advanced AI enhancements for zoom. The iPhone has a 4,823 mAh battery, offering over five hours of screen time, while the Galaxy S25 Ultra has a larger battery capacity, typically providing longer usage. User features include Apple's generative AI for photo processing on the iPhone and Samsung's customizable interface on the Galaxy. Both excel in camera and battery performance compared to other top smartphones of 2025, with the iPhone focusing on creative features and the Galaxy on versatility."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 4,
+      "accuracy": 3,
+      "relevance": 6
+    }
   },
   {
     "id": 910,
@@ -819,7 +864,12 @@
         ],
         "summarized_content": "Valve's Steam Machine, with models priced from $499.99 to $1899.99, competes with PlayStation and Xbox by offering a compact gaming PC experience with specs like a 6-core Zen 4 CPU and AMD RDNA 3 GPU, capable of 4K gaming. It targets console gamers transitioning to PC, benefiting from improved SteamOS compatibility. Recent developments at Ubisoft and Tencent's interest in acquiring the company could shift market dynamics, influencing game availability and partnerships, as Tencent's stake in Epic Games raises competition concerns. The Steam Machine's success will depend on its performance and game compatibility."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 4,
+      "relevance": 6
+    }
   },
   {
     "id": 911,
@@ -934,7 +984,12 @@
         ],
         "summarized_content": "Portland State has a win-loss record of 2-5, averaging 27 points per game. Standout player: running back Sylvester (135 rushing yards, 1 TD vs. Weber State). Southern Illinois holds a 4-3 record, averaging 30 points per game. Key player: quarterback John Doe (over 1,500 passing yards, 12 TDs this season)."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 4,
+      "accuracy": 3,
+      "relevance": 7
+    }
   },
   {
     "id": 912,
@@ -1000,7 +1055,12 @@
         ],
         "summarized_content": "Visitors to attractions like the Venice Canals in Los Angeles can adopt sustainable travel practices such as using public transportation, minimizing waste, supporting local businesses, and respecting wildlife. These practices reduce carbon footprints, conserve resources, and protect local ecosystems, contributing to the preservation of California's popular destinations by promoting responsible tourism and ensuring their longevity for future generations."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 8,
+      "accuracy": 9,
+      "relevance": 9
+    }
   },
   {
     "id": 913,
@@ -1066,7 +1126,12 @@
         ],
         "summarized_content": "Prime Video offers a variety of content including movies, TV shows, original series, and add-on subscriptions like MAX and Showtime. To manage account settings, including parental controls and watch history, access the 'Account & Settings' section after signing in. If you encounter sign-in issues, verify your credentials, reset your password if needed, check for service outages, or visit the help section for assistance."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 8,
+      "relevance": 9
+    }
   },
   {
     "id": 914,
@@ -1141,7 +1206,12 @@
         ],
         "summarized_content": "Popular movies on Netflix include: 1) KPop Demon Hunters (325.1M views), 2) Red Notice (230.9M views), 3) Carry-On (172.1M views), 4) Don't Look Up (171.4M views), 5) The Adam Project (157.6M views). Critically acclaimed films include 'The Shawshank Redemption' (IMDb: 9.3, RT: 91%), 'The Godfather' (IMDb: 9.2, RT: 97%), and 'The Dark Knight' (IMDb: 9.0, RT: 94%). Other notable titles are 'Nouvelle Vague' (90% RT), 'Jay Kelly' (81% RT), and 'Left-Handed Girl' (98% RT). Specific IMDb ratings for some films are not provided."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 4,
+      "relevance": 6
+    }
   },
   {
     "id": 915,
@@ -1257,7 +1327,12 @@
         ],
         "summarized_content": "The A to Z Drug Database on WebMD provides comprehensive information on medications, supplements, and interactions. Key features include a searchable database, Pill Identifier, and Interaction Checker. Users can search by entering drug names, browsing by letter, or using the interaction checker for potential drug interactions. The database offers detailed profiles on uses, side effects, and dosing, along with resources for pet medications and trending supplements. Additional tools include a medical dictionary and comparison tool for drug evaluations."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 9,
+      "accuracy": 9,
+      "relevance": 9
+    }
   },
   {
     "id": 916,
@@ -1370,7 +1445,12 @@
         ],
         "summarized_content": "Medium is distinct for its emphasis on quality content and community engagement, featuring a clean design, personalized reading recommendations, and a partner program that compensates writers based on engagement. Community aspects include interactions through comments and the ability to follow writers. Its membership model provides exclusive content and financial support for creators, aligning with Medium's mission to promote diverse voices and meaningful discourse, fostering a sustainable ecosystem for writers and readers."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 8,
+      "relevance": 9
+    }
   },
   {
     "id": 917,
@@ -1509,7 +1589,12 @@
         ],
         "summarized_content": "Current COVID-19 vaccination recommendations vary by age group, with vaccines approved for ages 6 months and older, emphasizing booster doses for older adults and vulnerable populations. Vaccines like mRNA and viral vector types enhance individual immunity and community protection by reducing transmission. Recent trends show declining vaccination rates, highlighting the need for increased awareness to maintain herd immunity. For adults ages 18-39, annual flu shots, Tdap, Td boosters, varicella, hepatitis B, MMR, and HPV vaccinations are recommended. High vaccination coverage is crucial for protecting those unable to be vaccinated."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 5,
+      "relevance": 8
+    }
   },
   {
     "id": 918,
@@ -1621,7 +1706,12 @@
         ],
         "summarized_content": "Recent monetary policy shifts in the UK and US, including interest rate changes, may negatively impact GBP/CAD due to a stronger USD leading to a weaker GBP. In contrast, gold prices typically rise in uncertain economic conditions, attracting investors. The price movements of Celsius Holdings (CELH) could be indirectly influenced by these shifts, as changes in investor sentiment towards risk assets affect cryptocurrency valuations."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 3
+    }
   },
   {
     "id": 919,
@@ -1743,7 +1833,12 @@
         ],
         "summarized_content": "Pursuing a Project Management certification on Udemy enhances leadership skills, project planning, team collaboration, and job market competitiveness, with a projected 70,000 new PM jobs and average salaries of $120K in the U.S. Key learning outcomes include mastering project lifecycle management and risk assessment. In contrast, Udemy's SEO courses focus on digital marketing skills like keyword research and content optimization. While both certifications improve career prospects, the Project Management certification is more applicable for roles in project oversight, whereas SEO courses cater to marketing positions."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 9,
+      "accuracy": 9,
+      "relevance": 10
+    }
   },
   {
     "id": 920,
@@ -1810,7 +1905,12 @@
         ],
         "summarized_content": "U.S. trademark policy is governed by the Lanham Act, focusing on trademark registration, protection, and enforcement through the USPTO. Key elements include distinctiveness requirements, application processes, and rights enforcement. Internationally, the U.S. collaborates with organizations like WIPO and participates in treaties such as the Madrid Protocol, enhancing global trademark protection and facilitating international registration. This cooperation aims to harmonize trademark laws and improve enforcement mechanisms across borders."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 9,
+      "relevance": 8
+    }
   },
   {
     "id": 921,
@@ -1909,7 +2009,12 @@
         "search_urls": [],
         "summarized_content": ""
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 4,
+      "relevance": 6
+    }
   },
   {
     "id": 922,
@@ -2022,7 +2127,12 @@
         ],
         "summarized_content": "Snapchat features include Spotlight for video discovery, Chat for messaging, Lenses for augmented reality, and Snapchat+ for premium content. Users can interact with diverse content types such as marketing tips, user-generated Snaps, curated Stories, and Discover channels featuring news and entertainment. Businesses can leverage Snapchat for marketing through targeted ads via Ads Manager, engaging creative content, sponsored lenses, and custom AR experiences using Lens Studio to enhance brand visibility and connect with younger audiences."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 10,
+      "accuracy": 10,
+      "relevance": 10
+    }
   },
   {
     "id": 923,
@@ -2083,7 +2193,12 @@
         "search_urls": [],
         "summarized_content": ""
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 4,
+      "relevance": 6
+    }
   },
   {
     "id": 924,
@@ -2147,7 +2262,12 @@
         ],
         "summarized_content": "Copenhagen features cultural attractions like Tivoli Gardens, Nyhavn, and the Little Mermaid statue, with outdoor activities such as cycling and park exploration. Florida offers attractions like Walt Disney World and the Everglades, alongside beach outings and water sports. The atmosphere in Copenhagen blends historical charm with modern design, reflecting traditions of hygge and sustainability. In contrast, Florida's vibrant, tourist-centric atmosphere showcases diverse cultures and emphasizes leisure and outdoor living."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 9
+    }
   },
   {
     "id": 925,
@@ -2266,7 +2386,12 @@
         ],
         "summarized_content": "Facebook Lite has advantages such as a smaller file size (2.51MB vs. 162MB), reduced data usage, faster loading times, and compatibility with low-end devices, making it suitable for users with limited internet connectivity. However, it lacks features like file uploads and high-quality videos. Meta's privacy policy applies to both apps, ensuring user data is collected for targeted advertising and service improvement, but Facebook Lite may collect less data due to its simplified features, potentially enhancing user privacy."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 7,
+      "relevance": 8
+    }
   },
   {
     "id": 926,
@@ -2340,7 +2465,12 @@
         ],
         "summarized_content": "In November 2025, notable movie releases include 'Galactic Odyssey' (Nov 7, sci-fi adventure), 'Heartstrings' (Nov 21, romantic drama), 'Mission: Impossible - The Final Reckoning' (9/10), 'From the World of John Wick: Ballerina' (7/10), and 'Wicked: For Good' (8/10). Critical reception for 2022 films in similar genres includes 'Dune' (visuals, storytelling), 'The Batman' (dark tone, character depth, Metascore 85), 'Aftersun' (95), 'TÁR' (93), and 'All the Beauty and the Bloodshed' (91), highlighting themes of personal reflection and activism. 'God of War: Ragnarok' (94) and 'Elden Ring' (96) also received acclaim for their themes of mythology and adventure."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 1,
+      "accuracy": 1,
+      "relevance": 2
+    }
   },
   {
     "id": 927,
@@ -2403,7 +2533,12 @@
         ],
         "summarized_content": "In October 2025, the most accessed dataset on Data.gov was from the U.S. Environmental Protection Agency with 1 view. Major organizations included the City of Austin (2806 datasets), City of New York (2734), and City of Chicago (1145). The U.S. Census Bureau led with 111,349 datasets and 661 harvest sources, while NOAA had 102,956 datasets. Total pageviews reached 3,900,633, with top datasets like 'Electric Vehicle Population Data' (3,169 downloads) and 'Crime Data from 2020 to Present' (2,720). Download metrics revealed disparities between dataset access and the number of datasets per organization."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 4,
+      "accuracy": 3,
+      "relevance": 6
+    }
   },
   {
     "id": 928,
@@ -2512,7 +2647,12 @@
         ],
         "summarized_content": "Long-term catheter implantation for chemotherapy in Brazil shows a favorable safety and efficacy profile, with low complication rates and effective drug delivery, and increased use among diverse patient populations. In contrast, mechanical thrombectomy with the Vecta 46 catheter exhibits high efficacy in treating acute ischemic stroke, significantly improving patient outcomes. Both interventions reflect advancements in medical technology but serve different clinical needs."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 4
+    }
   },
   {
     "id": 929,
@@ -2577,7 +2717,12 @@
         ],
         "summarized_content": "Recent U.S. Congress discussions include H.R.286, the Health Care Providers Safety Act, and H.R.3068, the Equal Health Care for All Act, both addressing COVID-19's impact on healthcare policy. President Biden emphasized the need for equitable healthcare and support for affected systems. The FDA's November 2023 guidance on drug development stresses diverse clinical trials. On June 25, 2025, the FDA updated mRNA vaccine labels to warn of myocarditis risks, with Biden advocating for vaccine safety. Congress also examined infection prevention policies in home health care, highlighting the need for reforms and increased funding to address health disparities exacerbated by the pandemic."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 3,
+      "relevance": 5
+    }
   },
   {
     "id": 930,
@@ -2637,7 +2782,12 @@
         ],
         "summarized_content": "Maui Moisture's Lightweight Hydration + Hibiscus Water Shampoo provides lightweight hydration, ideal for fine to medium hair types. Key ingredients include hibiscus water, aloe vera, passion fruit, and watermelon, making it vegan and free from sulfates and parabens. It enhances shine and moisturizes without weighing hair down, suitable for daily use and safe for color-treated hair. Compared to other Maui Moisture products, which may focus on repair or curl definition with richer ingredients, this shampoo is specifically formulated for hydration without heaviness, appealing to those with oily or slightly dry hair."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 5,
+      "relevance": 7
+    }
   },
   {
     "id": 931,
@@ -2703,7 +2853,12 @@
         ],
         "summarized_content": "To set up a Todo API using .NET Core, follow these steps: 1) Install .NET Core SDK. 2) Create a new project with 'dotnet new webapi'. 3) Define your data model. 4) Set up a database context. 5) Create controllers for CRUD operations. 6) Configure routing and services in Startup.cs. 7) Test the API using Postman. Prerequisites include knowledge of C# and RESTful APIs, and development tools like Visual Studio or Visual Studio Code. .NET Core is cross-platform and modular, making it suitable for modern applications, while .NET Framework is Windows-only and monolithic, affecting deployment and performance."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 932,
@@ -2776,7 +2931,12 @@
         ],
         "summarized_content": "Recent performances by UConn, Maryland, and TCU have significantly influenced the NCAAW standings. UConn remains ranked 1st, showcasing strong offensive efficiency and defensive capabilities. Key player statistics include Ray Allen averaging 18.9 points per game and Andre Drummond with 11.9 rebounds. Maryland is ranked 2nd, noted for their rebounding dominance, while TCU, ranked 10th, has improved shooting percentages. These teams' consistent wins contribute to a competitive playoff race as the season progresses."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 1,
+      "relevance": 3
+    }
   },
   {
     "id": 933,
@@ -2846,7 +3006,12 @@
         ],
         "summarized_content": "To file a federal lawsuit, follow these steps: 1) Determine the appropriate court; 2) Prepare and file a complaint; 3) Serve the complaint and summons to the defendant; 4) File proof of service with the court. Register for a PACER account to access court records after filing. Use the PACER Case Locator to search for case documents. PACER charges $0.10 per page, capped at $3.00 per document, with fees waived if charges are $30 or less in a quarter. For assistance, contact the PACER Service Center at (800) 676-6856."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 934,
@@ -2962,7 +3127,12 @@
         ],
         "summarized_content": "U.S. citizens traveling abroad need a valid passport. Children under 16 require a passport and may need additional documents like consent forms if traveling without both parents. For travel to Canada or Mexico, children under 16 can use a birth certificate. The REAL ID Act requires a REAL ID-compliant identification for domestic air travel and access to federal facilities starting May 7, 2025. Non-compliant IDs can still be used for flying if accompanied by a passport or other accepted forms of ID."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 9,
+      "accuracy": 8,
+      "relevance": 9
+    }
   },
   {
     "id": 935,
@@ -3055,7 +3225,12 @@
         "search_urls": [],
         "summarized_content": ""
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 2,
+      "relevance": 7
+    }
   },
   {
     "id": 936,
@@ -3125,7 +3300,12 @@
         ],
         "summarized_content": "Top romantic restaurants in NYC include: 1) Le Bernardin - Elegant seafood and intimate ambiance, ideal for anniversaries. 2) The River Café - Stunning views of Manhattan and seasonal American cuisine. 3) One if by Land, Two if by Sea - Historic charm with classic American dishes in a cozy setting. 4) Frenchette - Whimsical ambiance with new wave French cuisine. 5) Barney Greengrass - Nostalgic vibe known for smoked fish. Each venue offers unique atmospheres and special anniversary offerings like personalized menus and complimentary desserts."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 1,
+      "accuracy": 1,
+      "relevance": 3
+    }
   },
   {
     "id": 937,
@@ -3190,7 +3370,12 @@
         ],
         "summarized_content": "Trap House (2025) is an action-crime film exploring themes of crime, family dynamics, and survival. The plot follows a DEA agent and his partner as they pursue their rebellious teens robbing a cartel using their parents' tactics. Key cast members include Dave Bautista, Jack Champion, Bobby Cannavale, Sophia Lillis, and Kate del Castillo. The film has received mixed reviews, with a Rotten Tomatoes score of 65%."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 3,
+      "relevance": 7
+    }
   },
   {
     "id": 938,
@@ -3264,7 +3449,12 @@
         ],
         "summarized_content": "Latest COVID-19 safety recommendations include wearing masks in crowded places, maintaining physical distance, practicing hand hygiene, ensuring good ventilation, and encouraging vaccination. These measures align with Legionellosis guidelines, which focus on hygiene and environmental controls, particularly in water systems. Emergency response for both diseases emphasizes rapid identification and isolation of cases, but COVID-19 guidelines prioritize personal protective measures and community health, while Legionellosis strategies are facility-specific, targeting water management in healthcare and hospitality settings."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 939,
@@ -3383,7 +3573,12 @@
         ],
         "summarized_content": "Farmers in Farmingville, NY can utilize resources like AccuWeather for 10-day forecasts, including temperature and precipitation, as well as local data from the New York State Mesonet and Cornell University Cooperative Extension for tailored agricultural advice. In contrast, the National Weather Service (NWS) for the Midwest provides similar forecasts but includes specialized agricultural data such as soil moisture, frost advisories, and crop-specific alerts. While both regions benefit from accurate weather tracking, the NWS offers more comprehensive agricultural insights tailored to the Midwest's larger farming sector."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 4,
+      "accuracy": 4,
+      "relevance": 6
+    }
   },
   {
     "id": 940,
@@ -3483,7 +3678,12 @@
         "search_urls": [],
         "summarized_content": ""
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 1,
+      "relevance": 3
+    }
   },
   {
     "id": 941,
@@ -3559,7 +3759,12 @@
         ],
         "summarized_content": "In New City, NY, Trulia lists 10 homes for sale with prices from $429,900 (1,094 sqft) to $968,000 (3,300 sqft), averaging 1,800 sqft. Zillow has 60 listings priced between $425,000 and $1,099,000, with notable homes like 51 Laurel Road ($825,000, 3,509 sqft). Redfin shows 56 pending listings priced from $425,000 to $910,000, with sizes ranging from 1,451 to 3,509 sqft. Trulia has the most listings, while Zillow features larger average square footage homes."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 2,
+      "relevance": 5
+    }
   },
   {
     "id": 942,
@@ -3675,7 +3880,12 @@
         ],
         "summarized_content": "Battlefield™ REDSEC features two main gameplay modes: a battle royale set in a large arena and a Gauntlet mode that combines traditional Battlefield gameplay with competitive FPS mechanics. The battle royale mode has mixed reviews, while Gauntlet is well-received. REDSEC is competitively priced on the Epic Games Store, similar to other shooters, but its unique elements, particularly the Gauntlet mode and destructible environments, distinguish it from competitors. Additionally, it offers various modes like free-for-all and PvP, emphasizing tactical gameplay and weapon variety."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 6,
+      "relevance": 7
+    }
   },
   {
     "id": 943,
@@ -3760,7 +3970,12 @@
           "product_care_considerations": "Clean with a damp cloth, avoid direct sunlight, and store in a cool, dry place."
         }
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 2,
+      "relevance": 7
+    }
   },
   {
     "id": 944,
@@ -3824,7 +4039,12 @@
         ],
         "summarized_content": "The participatory training model by CECIPROC in rural Oaxaca addresses malnutrition and marginalization among children through community engagement and tailored health interventions. Key components include training local young adults, conducting stakeholder workshops, and promoting Hometown Associations (HTAs) for resource management. Outcomes include improved nutritional knowledge, dietary diversity, and reduced malnutrition rates, alongside increased civic engagement and empowerment of marginalized communities. The model emphasizes local ownership, sustainability, and collaboration with municipal governments, ultimately aiming to enhance children's health and well-being."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 5,
+      "relevance": 7
+    }
   },
   {
     "id": 945,
@@ -3899,7 +4119,12 @@
         ],
         "summarized_content": "Common symptoms of COVID-19 include fever, cough, shortness of breath, fatigue, and loss of taste or smell, while flu symptoms often involve fever, chills, muscle aches, and sore throat. Both can cause respiratory issues, but COVID-19 may lead to more severe complications. If experiencing severe symptoms like difficulty breathing, persistent chest pain, confusion, or bluish lips/face, seek emergency medical attention immediately."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 9,
+      "relevance": 8
+    }
   },
   {
     "id": 946,
@@ -4017,7 +4242,12 @@
         ],
         "summarized_content": "Online epidemics courses on edX cover topics like disease transmission, outbreak investigation, public health response, and health data analysis. These courses provide foundational knowledge beneficial for professionals in health analytics using Microsoft Azure, which focuses on cloud computing, data management, and AI. Both learning pathways emphasize technology's role in public health, with Azure offering resources for data analysis and health informatics. Key resources include structured courses, hands-on labs, and community forums that support real-world applications in both fields."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 4,
+      "accuracy": 5,
+      "relevance": 6
+    }
   },
   {
     "id": 947,
@@ -4084,7 +4314,12 @@
         ],
         "summarized_content": "Upcoming UEFA competitions include the UEFA Youth League Final (28 April), UEFA Futsal Champions League Final (4 May), WU17 EURO (17 May), UEFA Europa League Final (21 May), UEFA Women’s Champions League Final (24 May), UEFA Conference League Final (28 May), UEFA Champions League Final (31 May), U17 EURO (1 June), UEFA Nations League Finals (4-8 June), U19 EURO (26 June), WU19 EURO (27 June), U21 EURO (28 June), UEFA Regions' Cup (1 July), UEFA Women’s EURO (2-27 July), UEFA Super Cup (13 August), and UEFA Women's Nations League (2 December). The UEFA Foundation for Children supports these events by promoting social responsibility and funding projects that improve the lives of vulnerable children."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 948,
@@ -4199,7 +4434,12 @@
         ],
         "summarized_content": "OAI identifiers function as persistent identifiers in research repositories by providing stable, globally unique references to digital objects, ensuring long-term access and citation. CORE supports their resolution and usage through services like the CORE API for accessing millions of open access papers, the OAI Resolver for retrieving content via OAI identifiers, and federated search for aggregating metadata from multiple repositories. CORE enhances discoverability and accessibility of research outputs, facilitates integration of OAI identifiers into workflows, and ensures reliable citation through automatic DOI registration for published records."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 949,
@@ -4263,7 +4503,12 @@
         ],
         "summarized_content": "The ZWO Seestar S30 telescope features a 30-mm aperture, 150 mm focal length, and a built-in Sony IMX662 CMOS camera. It offers automated imaging, Wi-Fi connectivity, and a 6-hour rechargeable battery. The Seestar app enables control and access to celestial databases. Compared to traditional stargazing, the S30 simplifies astrophotography, making it user-friendly for beginners and casual observers. Its compact design and automated tracking enhance accessibility, allowing users to capture quality images of deep-sky objects with minimal setup, unlike larger, cumbersome traditional telescopes."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 950,
@@ -4376,7 +4621,12 @@
         ],
         "summarized_content": "Healthline's micro-lessons on diabetes nutrition offer targeted, digestible information that aids individuals in managing their dietary choices and understanding the role of specific nutrients, such as chromium picolinate and magnesium, in blood sugar control. These lessons integrate with Healthline's vitamin and supplement product reviews, providing tailored recommendations that enhance overall health management for diabetics. This holistic approach empowers users to make informed decisions about diet and supplementation, ultimately promoting better health outcomes and preventing diabetes-related complications."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 5,
+      "relevance": 7
+    }
   },
   {
     "id": 951,
@@ -4443,7 +4693,12 @@
         ],
         "summarized_content": "Medium offers sign-in options via email, Google, Facebook, and Apple accounts. To ensure remote work benefits and job security, Medium provides flexible work arrangements, comprehensive health benefits, and a supportive culture prioritizing employee well-being. The company emphasizes clear remote work policies and resources to support work-life balance, particularly for women seeking flexibility."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 4,
+      "relevance": 6
+    }
   },
   {
     "id": 952,
@@ -4507,7 +4762,12 @@
         ],
         "summarized_content": "The November 2025 issue of JACC discusses advancements in cardiac electrophysiology, computational modeling techniques, and the Aliev-Panfilov model for diagnosing heart rhythm disorders. It also covers predictive modeling for cardiovascular diseases (CVD) using machine learning and genetic algorithms. The December 2025 issue of Computational and Theoretical Chemistry highlights computational methods in cardiovascular research, focusing on molecular simulations for drug development and diagnostic tools. Both publications emphasize the integration of computational approaches to enhance understanding, prediction, and management of cardiovascular conditions."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 3
+    }
   },
   {
     "id": 953,
@@ -4566,7 +4826,12 @@
         ],
         "summarized_content": "C.S. Lewis distinguishes friendship from erotic love in 'The Four Loves' by noting that friendship is based on shared interests and mutual respect, while erotic love is driven by desire and passion. He highlights that friendship tends to be more stable than the intense and consuming nature of erotic love. Lewis emphasizes that vulnerability is crucial in both forms of love, as it fosters deeper connections and intimacy, despite the risks of emotional pain."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 5,
+      "relevance": 7
+    }
   },
   {
     "id": 954,
@@ -4684,7 +4949,12 @@
         ],
         "summarized_content": "The Human Rights Campaign's rejection of sponsorships from weapons companies underscores the intersection of social justice movements and human rights issues, particularly regarding Israel's actions in Gaza. This decision reflects a commitment to ethical funding and accountability, emphasizing the need for organizations to align financial support with human rights advocacy. It also raises concerns about U.S. immigration enforcement, highlighting systemic injustices and the impact of militarization on marginalized communities, particularly Black immigrants. The move signals a potential shift in how social justice organizations engage with corporate sponsorships."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 7,
+      "relevance": 8
+    }
   },
   {
     "id": 955,
@@ -4744,7 +5014,12 @@
         ],
         "summarized_content": "The freeCodeCamp beginner course on FL Studio offers a structured, hands-on approach covering basics to advanced topics in ten chapters, emphasizing practical application and the software's user-friendly interface. In contrast, Skillshare provides a variety of classes with varying depth and focus, covering multiple DAWs and specialized topics, often taught by industry professionals. While freeCodeCamp is tailored for beginners with a cohesive progression, Skillshare caters to different skill levels and offers a broader range of topics, including music theory and specific techniques."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 7,
+      "relevance": 8
+    }
   },
   {
     "id": 956,
@@ -4845,7 +5120,12 @@
         ],
         "summarized_content": "The USPTO assists customers affected by weather-related closures through extended deadlines for filings, alternative communication methods, and Wireless Emergency Alerts (WEA) for emergency notifications. These measures ensure continuity of service during disruptions and apply to both current and future operations, including the upcoming relocation of the Patent Customer Service Window."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 3,
+      "relevance": 5
+    }
   },
   {
     "id": 957,
@@ -4907,7 +5187,12 @@
         ],
         "summarized_content": "The publication fees, average time from submission to publication, and licensing policy for authors in the 'Information & Functional Materials' journal are not specified. Authors are advised to check the journal's official website or contact the editorial office for detailed information."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 1,
+      "accuracy": 1,
+      "relevance": 5
+    }
   },
   {
     "id": 958,
@@ -4966,7 +5251,12 @@
         ],
         "summarized_content": "Lauryn Chun was inspired to start her kimchi business by her passion for traditional Korean food and a desire to share it. She learned kimchi-making from her family, which established her product's foundation. Networking with retailers and distributors was crucial, enabling her products to be sold in 9,000 stores."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 4
+    }
   },
   {
     "id": 959,
@@ -5068,7 +5358,12 @@
         ],
         "summarized_content": "The Cleveland Clinic focuses on improving patient safety and treatment outcomes through safety initiatives like electronic prescribing and infection prevention checklists, monitoring six safety categories including infections and readmissions. They emphasize a patient-centered approach with effective communication, empathy, and personalized care. To ensure these standards are met, the clinic implements consistent staff training, utilizes patient feedback, and integrates advanced technology. Additionally, they incorporate behavioral interventions in pain management, promoting cognitive behavioral therapy (CBT) to enhance mobility and health outcomes."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 7,
+      "relevance": 8
+    }
   },
   {
     "id": 960,
@@ -5137,7 +5432,12 @@
         ],
         "summarized_content": "The recent government shutdown, lasting four weeks, impacted approximately 700,000 federal workers, with 600,000 furloughed and many working without pay. Food assistance programs like SNAP faced disruptions, risking benefits for millions. Key dates include Oct. 1 (shutdown begins), Oct. 24 (no emergency funds for SNAP), and Nov. 6 (judge mandates full funding for food stamps). Legislative actions included bipartisan negotiations leading to a temporary funding agreement to reopen the government and ensure continued support for federal services."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 4
+    }
   },
   {
     "id": 961,
@@ -5202,7 +5502,12 @@
         ],
         "summarized_content": "A recent lawsuit threat from an individual in Florida claiming references in Grand Theft Auto VI has contributed to further delays in the game's release. Take-Two has now announced that GTA VI is expected to launch on November 19, 2026, significantly pushing back its anticipated release compared to earlier projections, which speculated a release as early as 2023."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 1,
+      "relevance": 3
+    }
   },
   {
     "id": 962,
@@ -5288,7 +5593,12 @@
         ],
         "summarized_content": "Top-rated apartment vacation rentals in St. Petersburg, Florida, feature amenities like beachfront access, pools, fully equipped kitchens, and pet-friendly policies. Guests appreciate proximity to attractions, spacious layouts, modern decor, and outdoor spaces such as balconies or patios. Additional offerings include free Wi-Fi, parking, and laundry facilities."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 7
+    }
   },
   {
     "id": 963,
@@ -5397,7 +5707,12 @@
         ],
         "summarized_content": "Effective strategies for treating dehydrated skin with Paula's Choice products include using hydrating serums with hyaluronic acid (HA) and glycerin, ceramide-rich moisturizers for barrier repair, and antioxidants for nourishment. A study showed a moisturizing fluid with 1% HA and 5% glycerin improved hydration by +59% after 1 hour and +29% after 24 hours, reducing transepidermal water loss (TEWL). These strategies align with general skincare recommendations emphasizing humectants, barrier maintenance, and avoiding harsh ingredients, highlighting the importance of ceramides in enhancing skin hydration."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 7,
+      "relevance": 8
+    }
   },
   {
     "id": 964,
@@ -5464,7 +5779,12 @@
         ],
         "summarized_content": "The New York Times offers two subscription plans: All Access and All Access Family. The All Access plan costs $1/week for the first year (billed at $4 every 4 weeks), then $25, providing unlimited access to news, games, cooking, audio, and Wirecutter. The All Access Family plan costs $2/week for the first 6 months (billed at $8 every 4 weeks), then $30, allowing access for up to 4 users and sharing with 3 additional individuals. Both plans include similar content, but the Family plan enhances sharing options, making it more economical for households."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 5,
+      "relevance": 8
+    }
   },
   {
     "id": 965,
@@ -5592,7 +5912,12 @@
         ],
         "summarized_content": "Electronic medical records (EMRs) have evolved from paper-based systems to advanced digital platforms over the past century, significantly improving data accessibility and patient care. Key advancements include integration with health IT systems, AI-driven data management, and personalized medicine. Challenges include data privacy, interoperability, and the digital divide affecting access to technology. Future directions focus on enhancing user experience, leveraging AI for clinical trials, and ensuring equitable healthcare access. Historically, EMRs have adapted alongside medical advancements, reflecting broader technological progress in healthcare."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 7,
+      "relevance": 8
+    }
   },
   {
     "id": 966,
@@ -5657,7 +5982,12 @@
         ],
         "summarized_content": "Sam Altman advocates for government support for OpenAI, emphasizing the need for financial backing and infrastructure loans to foster innovation and ensure responsible AI development. He believes early government involvement could prevent larger future costs. In contrast, Sarah Friar expresses caution, arguing that reliance on government funding may compromise OpenAI's independence and lead to overregulation, potentially stifling innovation. She suggests that private sector leadership should prevail without excessive reliance on government support."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 1,
+      "accuracy": 1,
+      "relevance": 2
+    }
   },
   {
     "id": 967,
@@ -5726,7 +6056,12 @@
         ],
         "summarized_content": "High cholesterol in children and teens is mainly caused by heredity, poor diet, obesity, lack of physical activity, and certain medical conditions. Key risk factors include familial hypercholesterolemia, type 2 diabetes, and high blood pressure. Parents can manage cholesterol levels by promoting a balanced diet low in saturated fats, trans fats, and added sugars, while increasing fruits, vegetables, and whole grains. Regular aerobic exercise, maintaining a healthy weight, and limiting screen time are crucial. Cholesterol screenings are recommended for ages 9-11 and 17-21, especially with a family history of heart disease."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 9,
+      "accuracy": 9,
+      "relevance": 10
+    }
   },
   {
     "id": 968,
@@ -5790,7 +6125,12 @@
         ],
         "summarized_content": "The main types of machine learning algorithms include simple models (e.g., Schelling's checkerboard model) and deep neural networks (DNNs). Simple models offer clarity and causal understanding, while DNNs prioritize accuracy but lack transparency. In network security, algorithms like Linear Regression, Logistic Regression, Decision Trees, SVM, Naive Bayes, KNN, K-Means, Random Forest, and Gradient Boosting are used for detecting attack patterns, with varying effectiveness. Additionally, model formats like GGUF, PyTorch, Safetensors, and ONNX serve different applications based on their strengths, focusing on model loading, security, and interoperability. Tools for dataset documentation, model evaluation, and system transparency further illustrate the diversity in machine learning applications."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 7
+    }
   },
   {
     "id": 969,
@@ -5865,7 +6205,12 @@
         ],
         "summarized_content": "To create a JavaScript library, define its purpose, structure code modularly, implement core functionalities, and write tests. Use build tools like Webpack or Rollup for packaging and publish on npm. For documentation, utilize JSDoc or Markdown to generate guides. To manage exceptions, especially stack overflows, implement try-catch blocks, validate inputs, and ensure recursive functions have base cases to prevent infinite loops."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 8,
+      "accuracy": 8,
+      "relevance": 9
+    }
   },
   {
     "id": 970,
@@ -5981,7 +6326,12 @@
         ],
         "summarized_content": "Recent advancements in mapping the ancient Roman road network include collaborative map annotation systems that utilize user-generated data to geo-reference historical maps, enhancing exploration and analysis of Roman infrastructure. A comprehensive dataset by Nelson Gonçalves, based on Soutinho (2019), includes roads, milestones, bridges, and settlements, providing insights into the organization and connectivity of Roman roads. The ArchaeoloGIS dataset, published on April 14, 2023, features geojson files mapping the Via Nomentana and Via Tiburtina Valeria, along with a road network layer and proposed milestone locations. These developments contribute to a deeper understanding of Roman infrastructure's role in trade and military movement."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 4,
+      "accuracy": 6,
+      "relevance": 7
+    }
   },
   {
     "id": 971,
@@ -6100,7 +6450,12 @@
         ],
         "summarized_content": "To estimate home insurance costs, assess your home's value, location, coverage needs, and compare quotes from multiple insurers. For writing a business plan, outline your business idea, market analysis, organizational structure, product/service details, marketing strategy, and financial projections. Currently, the best 3-month CD rates are around 4.75% APY, with variations based on financial institutions and terms."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 5,
+      "relevance": 7
+    }
   },
   {
     "id": 972,
@@ -6213,7 +6568,12 @@
         ],
         "summarized_content": "Coursera offers professional certifications in diverse fields like technology, business, and health, often in partnership with universities, with courses typically lasting 2-6 months. edX provides similar offerings, focusing on university-level courses and MicroMasters programs, emphasizing academic rigor and recognized credentials. Khan Academy focuses on free educational resources for K-12 subjects, lacking formal certifications. Accessibility varies: Coursera and edX require payment for certificates, while Khan Academy is entirely free, making it more accessible for foundational learning."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 9,
+      "relevance": 9
+    }
   },
   {
     "id": 973,
@@ -6305,7 +6665,12 @@
         "search_urls": [],
         "summarized_content": ""
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 4,
+      "relevance": 7
+    }
   },
   {
     "id": 974,
@@ -6380,7 +6745,12 @@
         ],
         "summarized_content": "Apple Music features exclusive tracks and albums from notable artists, prominently showcased in recent commercials and curated playlists. Key tracks include 'Neon: I. Shinjuku' by Hannah Peel, 'Obsession' by Oliver Sim, and 'Take My Breath' by The Weeknd, alongside 'Finally Over It' by Summer Walker and 'Live at Apple Music Radio' by Chance the Rapper. Notable artists like Taylor Swift, Drake, and Billie Eilish release special editions, enhancing Apple's marketing strategy. Playlists such as 'Heard in Apple Ads' and 'Rap Life: Best of 2025' highlight contemporary music trends and promote new releases, aligning with Apple's promotional campaigns."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 4
+    }
   },
   {
     "id": 975,
@@ -6497,7 +6867,12 @@
         ],
         "summarized_content": "Recent studies in pathology are addressing ethical concerns regarding AI in medical practices by emphasizing transparency, patient consent, and the need for explainable AI. A March 2024 study of 204 US oncologists found that 84.8% believe AI models should be explainable, and 81.4% support requiring patient consent for AI use. Research highlights the importance of human oversight in AI-generated communications to maintain patient trust. AI's role in quantifying tumor-infiltrating lymphocytes shows improved reproducibility over traditional methods, while studies on AI chatbots indicate enhanced patient comprehension of pathology reports. Ongoing discussions are needed to establish ethical frameworks for AI integration in healthcare."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 4,
+      "relevance": 6
+    }
   },
   {
     "id": 976,
@@ -6564,7 +6939,12 @@
         ],
         "summarized_content": "Top-rated vacation rentals include: Branson - The Greens at Thousand Hills (9.4), Walk to Landing (9.6), and 2BR Condo near SDC (9.6), featuring pools and proximity to attractions. Gulf Shores offers beachfront properties with ratings around 4.9, known for family-friendly amenities. Sacramento features urban apartments averaging 4.8, with modern amenities near cultural attractions. Branson rentals like Lakefront Retreat (4.98), The Carriage House (4.98), and Grandma Beulah’s (5.0) emphasize cleanliness and unique amenities. Overall, Gulf Shores excels in beach access, Sacramento in urban convenience, and Branson in entertainment proximity."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 4
+    }
   },
   {
     "id": 977,
@@ -6684,7 +7064,12 @@
         ],
         "summarized_content": "Climate change increases maximum temperatures, leading to heightened heat-related health risks, particularly for vulnerable populations such as the elderly and those with chronic illnesses. Data from countries like France and Italy show significant increases in days exceeding 25°C, with Paris averaging 36.2 days annually. Rising temperatures correlate with higher incidences of heat stress, illnesses, and mortality, straining healthcare systems. The WHO emphasizes the need for adaptive strategies, including heat action plans and community awareness programs, to mitigate these public health vulnerabilities linked to climate change."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 4,
+      "accuracy": 6,
+      "relevance": 7
+    }
   },
   {
     "id": 978,
@@ -6800,7 +7185,12 @@
         ],
         "summarized_content": "Battlefield REDSEC is a tactical multiplayer first-person shooter emphasizing team-based combat and large-scale battles, set for release on October 28, 2025. Resident Evil Requiem, a survival horror game focusing on narrative, resource management, and puzzle-solving, is scheduled for February 27, 2026. Resident Evil Requiem features dual protagonists, Leon and Grace, and is available on PS5, Xbox Series X/S, Nintendo Switch 2, and PC. In contrast, Battlefield REDSEC's platforms are unspecified. Both games cater to distinct gameplay styles: Battlefield prioritizes multiplayer action, while Resident Evil focuses on single-player horror experiences."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 4,
+      "relevance": 8
+    }
   },
   {
     "id": 979,
@@ -6867,7 +7257,12 @@
         ],
         "summarized_content": "Marjorie Taylor Greene's break from the GOP underscores internal party tensions, particularly in light of her response to Alexandria Ocasio-Cortez's 'revenge tour' accusation. This rift coincides with rising political tensions surrounding a potential government shutdown and the swearing-in of Rep. Adelita Grijalva, complicating bipartisan negotiations. Greene's actions may indicate broader ideological shifts and challenges within the GOP as it faces both internal conflicts and external pressures."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 2,
+      "relevance": 4
+    }
   },
   {
     "id": 980,
@@ -6958,7 +7353,12 @@
         ],
         "summarized_content": "OpenStreetMap provides several resources for new users, including a Beginners' Guide, mapping tutorials, and community support through forums, mailing lists, and IRC. Key tools include the in-browser editor (iD), advanced editing tools (JOSM, Potlatch, Merkaartor), and data downloads from Geofabrik and Microsoft's website. Users can access these resources via the OpenStreetMap help page at https://www.openstreetmap.org/help."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 5,
+      "accuracy": 7,
+      "relevance": 6
+    }
   },
   {
     "id": 981,
@@ -7039,7 +7439,12 @@
         ],
         "summarized_content": "{\n  \"Czech Republic\": {\n    \"vacation_rentals\": 11114,\n    \"cottages\": 3405,\n    \"cabins\": 728,\n    \"glamping_sites\": 274,\n    \"tiny_houses\": 28\n  },\n  \"Hungary\": {\n    \"vacation_rentals\": 10950,\n    \"cottages\": 2340,\n    \"cabins\": 99,\n    \"glamping_sites\": 57\n  },\n  \"Namibia\": {\n    \"vacation_rentals\": 461,\n    \"cottages\": 220,\n    \"cabins\": 208,\n    \"glamping_sites\": 81\n  }\n}"
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 10,
+      "accuracy": 10,
+      "relevance": 10
+    }
   },
   {
     "id": 982,
@@ -7163,7 +7568,12 @@
         ],
         "summarized_content": "Climate change impacts agriculture by altering weather patterns, leading to a projected global yield reduction of 17% by 2050 without CO2 fertilization, mitigated to 11% through economic adjustments. Innovations include improved agricultural modeling and economic integration. Ecosystems are affected through altered nutrient cycles, with soil organisms like earthworms playing a crucial role. Proposed solutions include the Renewable Energy-based Smart Agriculture System (RESAS), which combines solar, wind, IoT, and AI to enhance climate predictions and resource optimization. Agriculture contributes 15-25% of global greenhouse gas emissions, necessitating innovative strategies like remote sensing and machine learning for carbon monitoring and sustainable practices."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 983,
@@ -7229,7 +7639,12 @@
         ],
         "summarized_content": "As of December 17, 2025, the NASDAQ Composite Index fell 1.81% to 22693.32, marking a 5.28% decline from its record close on October 29, 2025. Year-to-date, it is up 17.52% and 23.07% since the 2024 Election Day. Recent trends show a mixed sentiment in the stock market, with a reliance on U.S. equities at 96.32% and a market cap of $5.60 trillion. Key metrics include a Price/Earnings ratio of 25.60 and a Dividend Yield of 0.63%. Morningstar reports indicate that current valuations are under pressure, with many stocks trading above historical averages, reflecting cautious investor sentiment amid volatility."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 2,
+      "relevance": 5
+    }
   },
   {
     "id": 984,
@@ -7295,7 +7710,12 @@
         ],
         "summarized_content": "Upgrading to a Flickr Pro account provides unlimited storage for full-resolution photos, an ad-free experience, and advanced tools like AutoUploadr for automatic backup. Pro users can track photo performance with detailed stats, manage privacy settings, and receive priority support. They can upload 10-minute videos, share in up to 60 groups, and access discounts on Adobe products and photography services. These features enhance user experience and streamline photo management, allowing photographers to effectively organize, edit, and promote their work."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 9
+    }
   },
   {
     "id": 985,
@@ -7406,7 +7826,12 @@
         ],
         "summarized_content": "Key challenges in childhood cancer control in Asia include lack of access to specialized services (78% of healthcare professionals), treatment non-compliance (47%), financial barriers (72%), social inequalities, and inadequate resources. Strategies to address these issues involve increasing awareness of AYA cancer, promoting vaccinations, improving healthcare infrastructure, and enhancing collaboration among stakeholders. The POEM group highlights a survival disparity, with only 20% of children in LMIC surviving cancer compared to 80% in developed countries, emphasizing regional collaboration and training. Compared to The Lancet's focus on evidence-based treatment and comprehensive care, Asia's strategies prioritize addressing systemic barriers and ensuring equitable access."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 8,
+      "accuracy": 7,
+      "relevance": 9
+    }
   },
   {
     "id": 986,
@@ -7474,7 +7899,12 @@
         ],
         "summarized_content": "The UK's housing market is being influenced by recent Labour Party policies aimed at increasing housing supply and affordability, which may lead to changes in property values and investor confidence. The average asking price rose 0.2% to £366,247 in April 2023, with first-time buyer properties reaching a record price of £224,963. Concurrently, China's commissioning of the Fujian aircraft carrier raises geopolitical tensions, potentially impacting UK economic stability and further complicating the housing market dynamics."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 3,
+      "relevance": 5
+    }
   },
   {
     "id": 987,
@@ -7589,7 +8019,12 @@
         ],
         "summarized_content": "The Leicester Bone Metastases Team's recommendations for reforming cancer decision-making in the UK focus on equitable access and patient-centered care, aligning with Brazil's G20 presidency goals of health equity and sustainability. By investing in social determinants of health and adopting strategies like telehealth, Brazil can address disparities in cancer treatment, particularly in underserved areas. This approach supports inclusive healthcare policies and fosters international collaboration to improve health outcomes and reduce cancer mortality rates."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 4,
+      "relevance": 5
+    }
   },
   {
     "id": 988,
@@ -7654,7 +8089,12 @@
         ],
         "summarized_content": "'Hot Stove' airs in the mornings, focusing on offseason trades and player signings. 'MLB Now' is scheduled in the afternoons, providing analysis and discussions on current events. 'MLB Tonight' airs on weeknights, offering highlights and expert commentary. Together, these shows keep fans informed about player movements, team strategies, and offseason developments, enhancing engagement during the winter months."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 2,
+      "relevance": 6
+    }
   },
   {
     "id": 989,
@@ -7763,7 +8203,12 @@
         ],
         "summarized_content": "During President Trump's administration, the U.S. increased sanctions against Venezuela's Maduro regime, supported opposition leader Juan Guaidó, and discussed military intervention. The U.S. maintained a military presence in the Caribbean, deploying 15,000 troops and conducting strikes against drug smuggling boats linked to Venezuelan cartels. Public sentiment was largely against military engagement, favoring diplomatic solutions, with concerns about unauthorized military actions and potential conflicts. Critics argued that these strategies could strengthen ties with China and undermine U.S. influence, while legislative attempts to assert war powers faced challenges."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 2,
+      "relevance": 4
+    }
   },
   {
     "id": 990,
@@ -7876,7 +8321,12 @@
         ],
         "summarized_content": "To deploy a Hugging Face model using AWS and Gradio, first set up your AWS account and environment. Use the HuggingFaceModel class to deploy your model with `huggingface_model = HuggingFaceModel(...).deploy()`. Create a Gradio interface by installing Gradio with `!pip install gradio`, then use `gr.Interface.from_pipeline(pipeline).launch(share=True)` to set up the interactive demo. Store your code in a git repository for automatic rebuilding. Ensure to manage hardware resources and set environment variables like `HF_MODEL_ID` and `HF_TASK` for the model's task."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 9
+    }
   },
   {
     "id": 991,
@@ -7934,7 +8384,12 @@
         ],
         "summarized_content": "Common technical issues in the AnandTech Forums include slow response times, 502 errors, hard drive failures, system freezes, and email access problems. The admin team advises users to check account settings, internet connection, and browser cache, and to report persistent issues in the feedback section. For specific problems, they recommend replacing the CMOS battery for time issues, checking the PSU, reviewing the Event Viewer, and running system file checks. For Windows Defender access issues, users should check permissions, enable the hidden admin account, and consider registry edits or repair installs."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 2,
+      "relevance": 3
+    }
   },
   {
     "id": 992,
@@ -8052,7 +8507,12 @@
         ],
         "summarized_content": "Consider tax diversification by balancing investments across taxable, tax-deferred, and tax-free accounts. Hold investments for over a year to benefit from lower long-term capital gains tax rates. Select stocks or ETFs with strong fundamentals and low expense ratios, and utilize index funds for broad market exposure. Invest higher-risk assets in tax-deferred accounts and lower-taxed assets in taxable accounts. Evaluate both Roth and Traditional IRAs; Roth IRAs offer tax-free withdrawals, while Traditional IRAs provide immediate tax deductions. Understand your current and future tax situations to optimize after-tax returns."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 8,
+      "accuracy": 9,
+      "relevance": 9
+    }
   },
   {
     "id": 993,
@@ -8166,7 +8626,12 @@
         ],
         "summarized_content": "Brands like Second Dinner, Paramount, and Walmart employed interactive quests in their Discord advertising campaigns to boost user engagement. Second Dinner's community-driven challenges led to a 40% increase in active users. Paramount's trivia quests resulted in a 25% boost in viewer retention, while Walmart's gamified shopping experiences achieved a 30% rise in community interactions. These strategies emphasized community building, exclusive content access, and gamification, effectively enhancing brand visibility and user participation."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 1,
+      "accuracy": 1,
+      "relevance": 3
+    }
   },
   {
     "id": 994,
@@ -8232,7 +8697,12 @@
         ],
         "summarized_content": "In Week 10, Romeo Doubs faces the Chicago Bears, a defense that has historically struggled against wide receivers, enhancing his fantasy outlook. Doubs is expected to have more targets and yardage opportunities. Conversely, Khalil Shakir is up against the Cleveland Browns, who have limited wide receiver production in past matchups, making his outlook less favorable. Doubs is a stronger start compared to Shakir."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 1,
+      "accuracy": 1,
+      "relevance": 2
+    }
   },
   {
     "id": 995,
@@ -8298,7 +8768,12 @@
         ],
         "summarized_content": "SSRN provides researchers in specialized fields like stem cell research opportunities to publish preprints, exploratory studies, and teaching materials through dedicated networks like BioRN. Key features include access to a vast digital library, subject-specific eJournals (e.g., Stem Cell eJournal), citation tracking, and metrics on downloads. Researchers can share their work via social media, create alerts for new publications, and utilize DOI links for easy referencing. The platform enhances visibility and engagement by connecting researchers with a global audience, facilitating collaboration, and offering marketing tools to increase citation potential."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 4,
+      "accuracy": 6,
+      "relevance": 7
+    }
   },
   {
     "id": 996,
@@ -8363,7 +8838,12 @@
         ],
         "summarized_content": "As of December 18, 2025, the Illawarra Hawks' standings and win-loss record for the 2025-26 season are not available. Top teams include the Detroit Pistons (21-5) and New York Knicks (18-7) in the Eastern Conference, and the Oklahoma City Thunder (24-2) leading the Western Conference, followed by the Denver Nuggets (19-6). The Hawks' performance can be compared to these teams once their record is known."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 2,
+      "accuracy": 1,
+      "relevance": 3
+    }
   },
   {
     "id": 997,
@@ -8432,7 +8912,12 @@
         ],
         "summarized_content": "NASA offers a range of educational resources for educators, including multimedia content, lesson plans, STEM engagement tools, and professional development opportunities. These resources are accessible through the NASA Learning Resources page at https://www.nasa.gov/learning-resources/for-educators/, which includes materials for K-12, colleges, and universities. Key offerings include NASA+ for videos and podcasts, interactive learning tools, and requests for exhibits or speakers. Additional programs like 'Teachable Moments' and 'Space Racers' provide engaging activities for various grade levels."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 7,
+      "accuracy": 8,
+      "relevance": 8
+    }
   },
   {
     "id": 998,
@@ -8542,7 +9027,12 @@
         ],
         "summarized_content": "Recent findings on the Roman road network, including newly mapped routes like Ermine Street, have enhanced our understanding of trade, mobility, and disease spread within the Roman Empire. These roads facilitated efficient trade routes and long-distance travel, promoting economic integration and cultural exchange. They also contributed to the rapid transmission of diseases, such as the bubonic plague, by connecting urban centers and rural areas. This highlights the roads' dual role in commerce and public health, shaping economic and social dynamics during the Empire's expansion."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 3,
+      "accuracy": 5,
+      "relevance": 6
+    }
   },
   {
     "id": 999,
@@ -8603,7 +9093,12 @@
         ],
         "summarized_content": "The shift from traditional B2B marketing to human-to-human (H2H) marketing, enhanced by AI, enhances customer engagement through personalized interactions and emotional connections. Key principles guiding this transition include authenticity, empathy, and transparency, which help businesses understand customer needs. AI tools analyze data to create tailored experiences, fostering meaningful relationships and improving customer loyalty."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 8,
+      "relevance": 7
+    }
   },
   {
     "id": 1000,
@@ -8671,6 +9166,11 @@
         ],
         "summarized_content": "Top-rated headphones according to Consumer Reports include the Sony WH-1000XM5 ($300-$400) and Bose QuietComfort 45 ($300-$400). The best budget option is the Anker Soundcore Life Q30 at around $80. In the generator category, the Honda EU2200i is a top pick at approximately $1,100, while budget-friendly options like the WEN 56200i are available for about $500."
       }
-    ]
+    ],
+    "evaluation": {
+      "completeness": 6,
+      "accuracy": 5,
+      "relevance": 6
+    }
   }
 ]

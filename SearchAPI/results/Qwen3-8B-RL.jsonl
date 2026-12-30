@@ -52,9 +52,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 5
         }
     },
     {
@@ -117,9 +117,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 6,
+            "relevance": 8
         }
     },
     {
@@ -180,9 +180,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 10,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 6,
+            "relevance": 8
         }
     },
     {
@@ -297,9 +297,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
+            "completeness": 9,
             "accuracy": 10,
-            "relevance": 10
+            "relevance": 9
         }
     },
     {
@@ -405,9 +405,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
-            "accuracy": 10,
-            "relevance": 10
+            "completeness": 8,
+            "accuracy": 9,
+            "relevance": 9
         }
     },
     {
@@ -513,9 +513,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 4,
+            "accuracy": 3,
+            "relevance": 6
         }
     },
     {
@@ -583,8 +583,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
+            "completeness": 7,
+            "accuracy": 8,
             "relevance": 9
         }
     },
@@ -654,9 +654,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 5
         }
     },
     {
@@ -778,9 +778,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
-            "accuracy": 10,
-            "relevance": 10
+            "completeness": 7,
+            "accuracy": 6,
+            "relevance": 8
         }
     },
     {
@@ -894,9 +894,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 6
         }
     },
     {
@@ -972,9 +972,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 7,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 4,
+            "relevance": 8
         }
     },
     {
@@ -1073,8 +1073,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 10,
+            "completeness": 8,
+            "accuracy": 9,
             "relevance": 9
         }
     },
@@ -1146,9 +1146,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
-            "accuracy": 10,
-            "relevance": 10
+            "completeness": 8,
+            "accuracy": 9,
+            "relevance": 9
         }
     },
     {
@@ -1277,9 +1277,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 7,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 6
         }
     },
     {
@@ -1340,9 +1340,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 7,
+            "accuracy": 6,
+            "relevance": 8
         }
     },
     {
@@ -1454,9 +1454,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 6,
+            "relevance": 8
         }
     },
     {
@@ -1583,8 +1583,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 8,
+            "completeness": 8,
+            "accuracy": 7,
             "relevance": 9
         }
     },
@@ -1688,9 +1688,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 8
+            "completeness": 2,
+            "accuracy": 1,
+            "relevance": 2
         }
     },
     {
@@ -1753,7 +1753,7 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
+            "completeness": 8,
             "accuracy": 9,
             "relevance": 9
         }
@@ -1854,7 +1854,7 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
+            "completeness": 8,
             "accuracy": 9,
             "relevance": 9
         }
@@ -1961,9 +1961,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 2,
+            "relevance": 4
         }
     },
     {
@@ -2144,9 +2144,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 10,
-            "relevance": 9
+            "completeness": 4,
+            "accuracy": 5,
+            "relevance": 7
         }
     },
     {
@@ -2214,8 +2214,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
+            "completeness": 7,
+            "accuracy": 8,
             "relevance": 9
         }
     },
@@ -2324,9 +2324,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 7,
+            "relevance": 8
         }
     },
     {
@@ -2394,9 +2394,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 6
         }
     },
     {
@@ -2501,9 +2501,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 6,
-            "accuracy": 5,
-            "relevance": 7
+            "completeness": 1,
+            "accuracy": 1,
+            "relevance": 3
         }
     },
     {
@@ -2601,9 +2601,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 1,
+            "accuracy": 1,
+            "relevance": 3
         }
     },
     {
@@ -2708,9 +2708,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 8,
-            "relevance": 9
+            "completeness": 4,
+            "accuracy": 6,
+            "relevance": 5
         }
     },
     {
@@ -2814,8 +2814,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
+            "completeness": 8,
+            "accuracy": 8,
             "relevance": 9
         }
     },
@@ -2927,9 +2927,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 7,
+            "accuracy": 8,
+            "relevance": 8
         }
     },
     {
@@ -3024,9 +3024,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 2,
+            "accuracy": 2,
+            "relevance": 4
         }
     },
     {
@@ -3135,9 +3135,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
-            "accuracy": 10,
-            "relevance": 10
+            "completeness": 7,
+            "accuracy": 7,
+            "relevance": 8
         }
     },
     {
@@ -3344,9 +3344,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 5,
-            "accuracy": 5,
-            "relevance": 6
+            "completeness": 1,
+            "accuracy": 1,
+            "relevance": 3
         }
     },
     {
@@ -3456,9 +3456,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 10
+            "completeness": 1,
+            "accuracy": 1,
+            "relevance": 7
         }
     },
     {
@@ -3519,9 +3519,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 4,
-            "accuracy": 3,
-            "relevance": 5
+            "completeness": 1,
+            "accuracy": 1,
+            "relevance": 2
         }
     },
     {
@@ -3641,8 +3641,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
+            "completeness": 6,
+            "accuracy": 8,
             "relevance": 9
         }
     },
@@ -3746,9 +3746,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 8
+            "completeness": 4,
+            "accuracy": 4,
+            "relevance": 6
         }
     },
     {
@@ -3835,9 +3835,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 4,
+            "accuracy": 5,
+            "relevance": 6
         }
     },
     {
@@ -3959,9 +3959,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 7,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 2,
+            "relevance": 6
         }
     },
     {
@@ -4073,9 +4073,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 2,
+            "relevance": 5
         }
     },
     {
@@ -4168,9 +4168,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 7,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 2,
+            "relevance": 6
         }
     },
     {
@@ -4262,9 +4262,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 4,
+            "accuracy": 3,
+            "relevance": 6
         }
     },
     {
@@ -4335,9 +4335,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
+            "completeness": 7,
             "accuracy": 9,
-            "relevance": 9
+            "relevance": 8
         }
     },
     {
@@ -4454,9 +4454,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 6,
+            "relevance": 7
         }
     },
     {
@@ -4519,7 +4519,7 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
+            "completeness": 8,
             "accuracy": 9,
             "relevance": 9
         }
@@ -4580,9 +4580,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 8,
+            "relevance": 8
         }
     },
     {
@@ -4675,9 +4675,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 7,
+            "relevance": 8
         }
     },
     {
@@ -4739,9 +4739,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 5
         }
     },
     {
@@ -4803,9 +4803,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 6
         }
     },
     {
@@ -4909,9 +4909,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 2,
+            "accuracy": 2,
+            "relevance": 4
         }
     },
     {
@@ -4969,9 +4969,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 6,
+            "relevance": 7
         }
     },
     {
@@ -5077,9 +5077,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 6,
+            "relevance": 6
         }
     },
     {
@@ -5142,8 +5142,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
+            "completeness": 7,
+            "accuracy": 8,
             "relevance": 9
         }
     },
@@ -5249,9 +5249,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 6,
+            "relevance": 7
         }
     },
     {
@@ -5360,8 +5360,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 7,
+            "completeness": 7,
+            "accuracy": 5,
             "relevance": 9
         }
     },
@@ -5455,9 +5455,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 5,
+            "relevance": 7
         }
     },
     {
@@ -5528,9 +5528,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 6,
+            "relevance": 7
         }
     },
     {
@@ -5602,9 +5602,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 6,
+            "relevance": 8
         }
     },
     {
@@ -5672,9 +5672,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 7,
-            "accuracy": 6,
-            "relevance": 8
+            "completeness": 4,
+            "accuracy": 3,
+            "relevance": 5
         }
     },
     {
@@ -5742,9 +5742,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 10
+            "completeness": 5,
+            "accuracy": 6,
+            "relevance": 8
         }
     },
     {
@@ -5806,9 +5806,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 6,
+            "relevance": 7
         }
     },
     {
@@ -5912,9 +5912,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 7,
-            "accuracy": 6,
-            "relevance": 8
+            "completeness": 2,
+            "accuracy": 2,
+            "relevance": 5
         }
     },
     {
@@ -6033,9 +6033,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 7,
+            "relevance": 8
         }
     },
     {
@@ -6134,9 +6134,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 6,
-            "accuracy": 6,
-            "relevance": 7
+            "completeness": 2,
+            "accuracy": 1,
+            "relevance": 3
         }
     },
     {
@@ -6245,7 +6245,7 @@
         "evaluation": {
             "completeness": 9,
             "accuracy": 9,
-            "relevance": 10
+            "relevance": 9
         }
     },
     {
@@ -6316,9 +6316,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
-            "accuracy": 10,
-            "relevance": 10
+            "completeness": 6,
+            "accuracy": 7,
+            "relevance": 7
         }
     },
     {
@@ -6396,8 +6396,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
+            "completeness": 7,
+            "accuracy": 8,
             "relevance": 9
         }
     },
@@ -6505,9 +6505,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
-            "accuracy": 10,
-            "relevance": 10
+            "completeness": 4,
+            "accuracy": 5,
+            "relevance": 6
         }
     },
     {
@@ -6629,9 +6629,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 7,
+            "accuracy": 7,
+            "relevance": 8
         }
     },
     {
@@ -6723,9 +6723,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 7,
+            "accuracy": 8,
+            "relevance": 8
         }
     },
     {
@@ -6741,9 +6741,9 @@
         "final_answer": "To effectively use MathSciNet to find articles authored by a specific professor from a particular institution while filtering by publication year, follow these steps: \n\n1. **Access MathSciNet**: Go to [https://mathscinet.ams.org](https://mathscinet.ams.org) and log in if necessary. \n\n2. **Use Advanced Search**: Click on the 'Advanced Search' option to access filtering tools. \n\n3. **Search by Author**: In the 'Author' field, enter the professor's name. Use quotes for exact matches (e.g., \"John Doe\") or wildcards (e.g., \"John D*\") if needed. \n\n4. **Filter by Affiliation**: In the 'Affiliation' field, input the institution's exact name (e.g., \"University of XYZ\"). Ensure the search includes the institution's full official name to avoid mismatches. \n\n5. **Set Publication Year Range**: Use the 'Publication Year' filter to specify a range (e.g., 2010-2020) or a single year. This is typically found under the 'Publication Date' section. \n\n6. **Combine Filters**: Use boolean operators (e.g., AND, OR) to refine results further. For example: \"author:John Doe\" AND \"affiliation:University of XYZ\" AND \"year:2020\". \n\n7. **Refine Results**: After applying filters, review the results. Use the 'Sort by' option to prioritize relevance or publication date. \n\n8. **Check Author Profiles**: For additional accuracy, search for the professor’s name in the 'Author' directory to confirm their affiliated institutions and verify the correct spelling of their name. \n\n9. **Export or Save**: Once satisfied with the results, export the list or save searches for future reference. \n\n**Tips**: \n- Use exact institution names to avoid ambiguous matches. \n- If the professor has multiple affiliations, refine the search further using the 'Affiliation' field. \n- MathSciNet’s 'Publication Year' filter may require entering a range (e.g., 2010-2020) rather than a single year. \n- For older publications, check if the institution’s name has changed over time. \n\nBy systematically applying these filters, you can efficiently locate the desired articles. For further assistance, consult MathSciNet’s help documentation or contact their support team.",
         "history_log": [],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 4,
+            "relevance": 7
         }
     },
     {
@@ -6865,9 +6865,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 2,
+            "accuracy": 2,
+            "relevance": 4
         }
     },
     {
@@ -6985,9 +6985,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 6
         }
     },
     {
@@ -7089,9 +7089,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 2,
+            "accuracy": 2,
+            "relevance": 6
         }
     },
     {
@@ -7207,9 +7207,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 6,
+            "relevance": 7
         }
     },
     {
@@ -7309,9 +7309,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 7,
-            "accuracy": 6,
-            "relevance": 8
+            "completeness": 3,
+            "accuracy": 2,
+            "relevance": 6
         }
     },
     {
@@ -7422,9 +7422,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 8
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 5
         }
     },
     {
@@ -7515,9 +7515,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 7,
+            "relevance": 7
         }
     },
     {
@@ -7669,9 +7669,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 4,
-            "accuracy": 3,
-            "relevance": 6
+            "completeness": 1,
+            "accuracy": 1,
+            "relevance": 5
         }
     },
     {
@@ -7794,7 +7794,7 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
+            "completeness": 8,
             "accuracy": 9,
             "relevance": 9
         }
@@ -7865,9 +7865,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 6,
+            "relevance": 7
         }
     },
     {
@@ -7966,9 +7966,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
-            "accuracy": 10,
-            "relevance": 10
+            "completeness": 6,
+            "accuracy": 7,
+            "relevance": 8
         }
     },
     {
@@ -8074,9 +8074,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 7,
+            "relevance": 8
         }
     },
     {
@@ -8188,9 +8188,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 8
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 6
         }
     },
     {
@@ -8255,9 +8255,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 3,
+            "accuracy": 4,
+            "relevance": 5
         }
     },
     {
@@ -8355,9 +8355,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 7,
-            "accuracy": 8,
-            "relevance": 9
+            "completeness": 2,
+            "accuracy": 2,
+            "relevance": 4
         }
     },
     {
@@ -8467,9 +8467,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 7,
-            "relevance": 9
+            "completeness": 5,
+            "accuracy": 4,
+            "relevance": 6
         }
     },
     {
@@ -8571,9 +8571,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 10,
-            "accuracy": 10,
-            "relevance": 10
+            "completeness": 7,
+            "accuracy": 8,
+            "relevance": 9
         }
     },
     {
@@ -8671,9 +8671,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 7,
-            "accuracy": 8,
-            "relevance": 8
+            "completeness": 4,
+            "accuracy": 3,
+            "relevance": 5
         }
     },
     {
@@ -8801,8 +8801,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
+            "completeness": 7,
+            "accuracy": 8,
             "relevance": 9
         }
     },
@@ -8907,9 +8907,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 7,
+            "accuracy": 6,
+            "relevance": 8
         }
     },
     {
@@ -8982,9 +8982,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 6,
-            "accuracy": 7,
-            "relevance": 8
+            "completeness": 2,
+            "accuracy": 2,
+            "relevance": 4
         }
     },
     {
@@ -9090,9 +9090,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 7,
+            "relevance": 7
         }
     },
     {
@@ -9211,9 +9211,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 3,
-            "accuracy": 2,
-            "relevance": 5
+            "completeness": 1,
+            "accuracy": 1,
+            "relevance": 2
         }
     },
     {
@@ -9315,8 +9315,8 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
+            "completeness": 6,
+            "accuracy": 7,
             "relevance": 8
         }
     },
@@ -9382,9 +9382,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
-            "accuracy": 9,
-            "relevance": 10
+            "completeness": 4,
+            "accuracy": 5,
+            "relevance": 7
         }
     },
     {
@@ -9498,9 +9498,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 9,
+            "completeness": 7,
             "accuracy": 9,
-            "relevance": 9
+            "relevance": 8
         }
     },
     {
@@ -9577,9 +9577,9 @@
             }
         ],
         "evaluation": {
-            "completeness": 8,
-            "accuracy": 9,
-            "relevance": 9
+            "completeness": 6,
+            "accuracy": 7,
+            "relevance": 8
         }
     }
 ]
