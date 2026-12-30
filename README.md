@@ -77,13 +77,13 @@ The manuscript reports the **Final Answer Average Score**, ranging from 0 to 1 a
 
 | Method | Qwen3-4B | Qwen3-8B | Qwen3-14B |
 | :--- | :---: | :---: | :---: |
-| Single Search | 0.6570 | 0.6150 | 0.6157 |
-| Multi Search Full | 0.5420 | 0.4690 | 0.4743 |
-| Multi Search Filter | 0.5707 | 0.5247 | 0.5533 |
-| Search-o1-Qwen3 | 0.7447 | 0.6123 | 0.7270 |
-| WebThinker-Qwen3 | — | 0.6257 | 0.6060 |
-| MultiSearch-R Base | 0.7140 | 0.8290 | 0.7240 |
-| **MultiSearch-R** | **0.8754** | **0.8623** | **0.8507** |
+| Single Search | 0.4363 | 0.4407 | 0.4410 |
+| Multi Search Full | 0.3543 | 0.3243 | 0.3197 |
+| Multi Search Filter | 0.3820 | 0.3790 | 0.3830 |
+| Search-o1-Qwen3 | 0.4373 | 0.3990 | 0.4577 |
+| WebThinker-Qwen3 | — | 0.3627 | 0.3760 |
+| MultiSearch-R Base | 0.4397 | 0.5567 | 0.5160 |
+| **MultiSearch-R** | **0.5543** | **0.5677** | **0.5300** |
 
 MultiSearch-R improves over its Base counterpart at all three scales. The experiments also highlight a **“High Recall, Low Quality”** phenomenon: stronger reference-tool matching does not necessarily translate into better final answers. Source selection needs to be evaluated together with evidence acquisition and synthesis.
 
